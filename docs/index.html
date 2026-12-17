@@ -336,6 +336,9 @@ a.pop:active,.btn:active,button.pop:active,.iconbtn:active{transform:translate(3
 .lstory h3{font-size:24px}
 .lstory .b{margin:0 0 12px}
 .lstory .sources{margin:0}
+.lfig{margin:0 0 16px}
+.lfig img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:var(--b);border-radius:14px;background:var(--yellow)}
+.lfig figcaption{font-size:15px;line-height:1.4;color:var(--soft);margin-top:8px;overflow-wrap:anywhere}
 .ldo{background:#FFF6CC}
 .towns{display:flex;flex-wrap:wrap;gap:12px}
 .towns button{background:var(--c);color:var(--k);font-family:var(--head);font-weight:700;font-size:18px;padding:12px 18px;min-height:48px;cursor:pointer}
@@ -518,6 +521,7 @@ footer p{margin:0 0 6px;max-width:75ch}
     return '<a class="otdh lban pop" href="#local" style="--c:var(--yellow);--k:var(--ink)"><em aria-hidden="true">'+(a?a.emoji:'📍')+'</em><div><b>📍 Near Me'+(a?' · '+esc(placeName()):'')+'</b><h3>'+esc(s?s.headline:'What is happening where you live?')+'</h3><p>'+(a?'News and things to do in your area.':'Pick your town or city to see local news.')+'</p></div><span class="go" aria-hidden="true">→</span></a>';
   }
   function srcs(l){return '<p class="sources">Sources: '+l.map(function(s){return '<a href="'+esc(s.url)+'" rel="noopener">'+esc(s.name)+'</a>'}).join(', ')+'</p>'}
+  function limg(s){var m=s.image; return m&&m.src?'<figure class="lfig"><img src="'+esc(m.src)+'" alt="'+esc(m.alt||'')+'" loading="lazy"'+(m.pos?' style="object-position:'+esc(m.pos)+'"':'')+'><figcaption><span>'+(/made with AI/i.test(m.credit||'')?'🎨':'📸')+' '+esc(m.caption||'')+'</span> <span>'+esc(m.credit||'')+'</span></figcaption></figure>':''}
   function localView(){
     var a=area(), o=!a&&area(areaOpen), h=bar('local');
     function hero(t,p,b){return '<header class="hero"><div class="wrap"><div><h1>'+t+'</h1><p>'+p+'</p></div>'+(b||'')+'</div></header><main class="wrap local">'}
@@ -532,7 +536,7 @@ footer p{margin:0 0 6px;max-width:75ch}
       var now=new Date(), ymd=now.getFullYear()+'-'+('0'+(now.getMonth()+1)).slice(-2)+'-'+('0'+now.getDate()).slice(-2);
       var todo=localSort(a.todo.filter(function(x){return !x.until||x.until>=ymd})), l=localSort(a.stories), mine=l.some(function(s){return s.town===place.t})||!place.t;
       h+=hero(a.emoji+' '+esc(placeName()),mine?'Here is what is happening near you.':'No story from '+esc(placeName())+' this week, so here is the best of '+esc(a.name)+'.','<button type="button" class="btn w" data-area="">📍 Change my place</button>');
-      h+=l.map(function(s){return '<article class="lstory pop"><span class="stk" '+cs(a)+'>📍 '+esc(s.town||a.name)+'</span><h2>'+esc(s.headline)+'</h2>'+s.body.map(function(p){return '<p class="b">'+esc(p)+'</p>'}).join('')+srcs(s.sources)+'</article>'}).join('');
+      h+=l.map(function(s){return '<article class="lstory pop">'+limg(s)+'<span class="stk" '+cs(a)+'>📍 '+esc(s.town||a.name)+'</span><h2>'+esc(s.headline)+'</h2>'+s.body.map(function(p){return '<p class="b">'+esc(p)+'</p>'}).join('')+srcs(s.sources)+'</article>'}).join('');
       if(todo.length) h+='<div class="sec"><h2>🎟️ <mark>Things to do</mark></h2></div>'+todo.map(function(x){return '<article class="lstory ldo pop"><span class="stk y">📍 '+esc(x.town||a.name)+'</span><h3>'+esc(x.head)+'</h3><p class="b">'+esc(x.text)+'</p><p class="b"><b>Ask a grown-up to check the details before you go.</b></p>'+srcs(x.sources)+'</article>'}).join('');
       if(a.fact) h+='<div class="boxes"><div class="box fct pop"><h4>🤯 Local fact</h4><p>'+esc(a.fact)+'</p></div></div>';
     }

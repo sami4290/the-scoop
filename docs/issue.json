@@ -1344,7 +1344,14 @@
         "name": "Smithsonian Magazine",
         "url": "https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-london-1.jpg",
+       "alt": "The old roof of a Victorian market building, held up by green iron beams",
+       "caption": "Part of the old Victorian market at Smithfield, photographed while it was being turned into the London Museum.",
+       "credit": "Photo: Matt Brown / Wikimedia Commons, CC BY 2.0",
+       "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_future_Museum_of_London_Smithfield_Market.jpg"
+      }
      },
      {
       "town": "Central London",
@@ -1358,7 +1365,14 @@
         "name": "Visit London",
         "url": "https://www.visitlondon.com/things-to-do/whats-on/christmas/budget-christmas-in-london"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-london-2.jpg",
+       "alt": "A wooden elf figure seen from behind, looking at a glowing Christmas tree in a city square",
+       "caption": "An elf looks out over a Christmas square. The real trail statues look different.",
+       "credit": "Illustration made with AI",
+       "pos": "center 60%"
+      }
      }
     ],
     "todo": [
@@ -1411,7 +1425,14 @@
         "name": "RailAdvent",
         "url": "https://www.railadvent.co.uk/2026/12/brompton-bikes-come-to-hertfordshire-railway-station.html"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-herts-1.jpg",
+       "alt": "A teal folding bike, folded up beside grey lockers with a solar panel outside a small brick station",
+       "caption": "How a folding bike and solar-powered lockers might look. This is not Hertford East station.",
+       "credit": "Illustration made with AI",
+       "pos": "center 70%"
+      }
      },
      {
       "town": "Stevenage",
@@ -1425,7 +1446,13 @@
         "name": "The Comet",
         "url": "https://www.thecomet.net/news/26818908.stevenage-house-unveils-elaborate-christmas-lights-display/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-herts-2.jpg",
+       "alt": "A house, garden and car covered in thousands of colourful fairy lights at night",
+       "caption": "A house and car wrapped in lights, drawn from our imagination. This is not the real Stevenage house.",
+       "credit": "Illustration made with AI"
+      }
      }
     ],
     "todo": [
@@ -1484,7 +1511,14 @@
         "name": "Visit Norfolk",
         "url": "https://visitnorfolk.co.uk/articles/live-camera-offers-a-close-up-view-of-blakeney-points-grey-seals-as-pupping-season-begins"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-east-1.jpg",
+       "alt": "A fluffy white seal pup lying on a sandy beach by long grass",
+       "caption": "Grey seal pups are born with fluffy white coats.",
+       "credit": "Illustration made with AI",
+       "pos": "center 55%"
+      }
      },
      {
       "town": "",
@@ -1498,7 +1532,14 @@
         "name": "AOL / National Trust",
         "url": "https://www.aol.com/news/record-number-seal-pups-born-052948652.html"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-east-2.jpg",
+       "alt": "Grey seals and white pups resting on a pebbly beach beside the sea",
+       "caption": "Grey seals and their pups resting on a pebbly beach.",
+       "credit": "Illustration made with AI",
+       "pos": "center 70%"
+      }
      }
     ],
     "todo": [
@@ -1564,7 +1605,14 @@
         "name": "Oxfordshire Guardian",
         "url": "https://oxfordshireguardian.co.uk/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-southeast-1.jpg",
+       "alt": "A museum gallery with lit display cases and an old painted pub sign",
+       "caption": "The main gallery of the Museum of Oxford, after its refurbishment in 2021.",
+       "credit": "Photo: The History Wizard of Cambridge / Wikimedia Commons, CC0",
+       "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Oxford_main_gallery.jpg"
+      }
      },
      {
       "town": "Oxford",
@@ -1578,7 +1626,14 @@
         "name": "The Oxford Clarion",
         "url": "https://oxfordclarion.uk/the-clarion-8-december-2026/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-southeast-2.jpg",
+       "alt": "Three tall woven figures standing along a path in a school garden",
+       "caption": "Sculptures in a school garden, as we imagined them. The real ones look different.",
+       "credit": "Illustration made with AI",
+       "pos": "center 5%"
+      }
      }
     ],
     "todo": [],
@@ -1622,7 +1677,14 @@
         "name": "CornishStuff",
         "url": "https://cornishstuff.com/newquay/newquay-zoo-welcomes-ziggy-and-amber-two-endangered-black-lemurs/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-southwest-1.jpg",
+       "alt": "A jet-black lemur and a reddish-brown lemur with white ear tufts side by side on a branch",
+       "caption": "Spot the difference: the male black lemur is on the left and the female is on the right.",
+       "credit": "Illustration made with AI",
+       "pos": "center 10%"
+      }
      },
      {
       "town": "",
@@ -1636,7 +1698,13 @@
         "name": "CornishStuff",
         "url": "https://cornishstuff.com/category/cornwall-wildlife-trust/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-southwest-2.jpg",
+       "alt": "A bushy tuft of bright golden threads growing on a mossy branch",
+       "caption": "Golden hair lichen looks like a tuft of bright, tangled hair.",
+       "credit": "Illustration made with AI"
+      }
      }
     ],
     "todo": [
@@ -1692,7 +1760,14 @@
         "name": "Twycross Zoo",
         "url": "https://twycrosszoo.org/latest-news/new-beginnings-for-our-sumatran-tigers/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-eastmids-1.jpg",
+       "alt": "A tiger with a pale ruff walking through green plants",
+       "caption": "A Sumatran tiger. This is not a picture of Geram.",
+       "credit": "Illustration made with AI",
+       "pos": "center 25%"
+      }
      }
     ],
     "todo": [
@@ -1755,7 +1830,14 @@
         "name": "Gigantum",
         "url": "https://gigantum.net/article/news/world/745bfe144adb8e"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-westmids-1.jpg",
+       "alt": "A huge dinosaur skeleton standing inside a cathedral, with visitors walking past",
+       "caption": "Dippy on tour at Norwich Cathedral. This photo was taken there, not in Coventry.",
+       "credit": "Photo: Keith Edkins / Wikimedia Commons, CC BY-SA 2.0",
+       "page": "https://commons.wikimedia.org/wiki/File:Dippy_on_Tour,_Norwich_Cathedral_-_geograph.org.uk_-_6957156.jpg"
+      }
      }
     ],
     "todo": [
@@ -1814,7 +1896,14 @@
         "name": "Time Out",
         "url": "https://www.timeout.com/uk/news/dippy-the-diplodocus-scunthorpe-2027-121526"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-yorkshire-1.jpg",
+       "alt": "A Victorian church with a tall clock tower beside a paved square",
+       "caption": "The former Church of St John in Scunthorpe, now the 20-21 Visual Arts Centre, where Dippy will go on show.",
+       "credit": "Photo: Gareth James / Wikimedia Commons, CC BY-SA 2.0",
+       "page": "https://commons.wikimedia.org/wiki/File:Former_Church_of_St_John_in_Scunthorpe_-_geograph.org.uk_-_5841306.jpg"
+      }
      },
      {
       "town": "York",
@@ -1828,7 +1917,14 @@
         "name": "Days Out Yorkshire",
         "url": "https://www.daysoutyorkshire.com/yorkshire-events/whats-on-december"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-yorkshire-2.jpg",
+       "alt": "The front of a stone museum building with tall columns and a green door, behind a lawn and flower beds",
+       "caption": "The Yorkshire Museum in York's Museum Gardens.",
+       "credit": "Photo: Benjamin Smith / Wikimedia Commons, CC BY-SA 4.0",
+       "page": "https://commons.wikimedia.org/wiki/File:York_-_Yorkshire_Museum_-_2.jpg"
+      }
      }
     ],
     "todo": [
@@ -1893,7 +1989,14 @@
         "name": "Cumbria Crack",
         "url": "https://cumbriacrack.com/2026/10/13/five-year-250000-project-launched-to-safeguard-native-red-squirrels/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-northwest-1.jpg",
+       "alt": "A giant red squirrel sculpture painted with bright swirls beside a beach",
+       "caption": "What a squirrel sculpture could look like. The trail is only an idea so far.",
+       "credit": "Illustration made with AI",
+       "pos": "center 5%"
+      }
      }
     ],
     "todo": [
@@ -1942,7 +2045,14 @@
         "name": "High Life North",
         "url": "https://highlifenorth.com/2026/12/17/christmas-charity-appeals-north-east"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-northeast-1.jpg",
+       "alt": "A long table set for Christmas dinner with crackers and paper hats, with a football pitch outside",
+       "caption": "Christmas dinner with a pitch outside the window. This is not the real room at St James' Park.",
+       "credit": "Illustration made with AI",
+       "pos": "center 75%"
+      }
      }
     ],
     "todo": [
@@ -2000,7 +2110,14 @@
         "name": "Cardiff Christmas guide",
         "url": "https://cityguides360.com/uk/cardiff/guides/christmas-in-cardiff-2026/"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-wales-1.jpg",
+       "alt": "An old black-and-white photo of the Mari Lwyd, a decorated horse's skull carried under a white sheet, beside a man in a top hat",
+       "caption": "The Mari Lwyd at Llangynwyd in Glamorgan, photographed between 1904 and 1910.",
+       "credit": "Photo: Frederic Evans / Wikimedia Commons, public domain",
+       "page": "https://commons.wikimedia.org/wiki/File:Mari_Lwyd_at_Llangynwyd_in_the_early_20th_century.jpg"
+      }
      }
     ],
     "todo": [
@@ -2064,7 +2181,14 @@
         "name": "STV News",
         "url": "https://news.stv.tv/east-central/lion-cubs-born-at-edinburgh-zoo-confirmed-as-boy-and-girl-in-first-health-check"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-scotland-1.jpg",
+       "alt": "Two fluffy lion cubs standing close together in autumn leaves",
+       "caption": "Two lion cubs in the autumn leaves. These are not the real Edinburgh cubs.",
+       "credit": "Illustration made with AI",
+       "pos": "center 5%"
+      }
      }
     ],
     "todo": [
@@ -2115,7 +2239,14 @@
         "name": "Ulster Wildlife",
         "url": "https://www.ulsterwildlife.org/news/bounty-barn-owl-chicks-sparks-appeal-sightings-west"
        }
-      ]
+      ],
+      "image": {
+       "src": "img/local-ni-1.jpg",
+       "alt": "Five young barn owls in a row looking out of a wooden nest box",
+       "caption": "Five young barn owls in a nest box, the same number each pair raised.",
+       "credit": "Illustration made with AI",
+       "pos": "center 40%"
+      }
      }
     ],
     "todo": [
