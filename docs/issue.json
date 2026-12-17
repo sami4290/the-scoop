@@ -1308,5 +1308,832 @@
    },
    "answer": "Gran"
   }
+ },
+ "local": {
+  "areas": [
+   {
+    "id": "london",
+    "name": "London",
+    "color": "vermilion",
+    "emoji": "🎡",
+    "towns": [
+     "Central London",
+     "North London",
+     "East London",
+     "South London",
+     "West London"
+    ],
+    "stories": [
+     {
+      "town": "Central London",
+      "headline": "The museum where real trains rumble past",
+      "body": [
+       "London has a huge new museum, and it is free. The London Museum opened at Smithfield on 28 November inside an old Victorian market building, after ten years of work.",
+       "It holds seven million objects, from Roman mosaics to glittering jewels. Down in the basement, a window six metres wide lets you watch real trains thunder past."
+      ],
+      "sources": [
+       {
+        "name": "London Museum",
+        "url": "https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/"
+       },
+       {
+        "name": "ICOM UK",
+        "url": "https://uk.icom.museum/icom-uks-first-look-inside-the-london-museums-reimagined-smithfield-site/"
+       },
+       {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/"
+       }
+      ]
+     },
+     {
+      "town": "Central London",
+      "headline": "Twelve elves are hiding at famous landmarks",
+      "body": [
+       "Twelve of Santa's scout elves have been spotted around central London. They are statues on a free Christmas trail, and they turn up at places including Buckingham Palace and Trafalgar Square.",
+       "You do not need a ticket. Follow the trail with a grown-up and see if you can find all twelve."
+      ],
+      "sources": [
+       {
+        "name": "Visit London",
+        "url": "https://www.visitlondon.com/things-to-do/whats-on/christmas/budget-christmas-in-london"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "South London",
+      "head": "Winter Solstice Family Festival",
+      "text": "Dancing, lantern making, storytelling and telescopes at the National Maritime Museum in Greenwich. Saturday 19 December, 10.30am to 5pm. Free.",
+      "until": "2026-12-19",
+      "sources": [
+       {
+        "name": "Royal Museums Greenwich",
+        "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/winter-solstice-festival"
+       }
+      ]
+     }
+    ],
+    "fact": "The London Museum's new home was once a meat market."
+   },
+   {
+    "id": "herts",
+    "name": "Hertfordshire",
+    "color": "emerald",
+    "emoji": "🦌",
+    "towns": [
+     "St Albans",
+     "Watford",
+     "Stevenage",
+     "Hemel Hempstead",
+     "Welwyn Garden City",
+     "Hatfield",
+     "Hertford",
+     "Bishop's Stortford",
+     "Hitchin",
+     "Letchworth"
+    ],
+    "stories": [
+     {
+      "town": "Hertford",
+      "headline": "The bikes that fold up and live in a locker",
+      "body": [
+       "There is a new way to get around from Hertford East station: a folding bike that lives in a solar-powered locker. The station now has a unit with eight bays, and a second one is nearly ready at Ware station.",
+       "People hire the bikes with an app for £5 a day. The council hopes it will make it easier to finish a train journey without a car."
+      ],
+      "sources": [
+       {
+        "name": "East Herts Council",
+        "url": "https://www.eastherts.gov.uk/latest-news/2026/new-brompton-bike-hire-scheme-launches-hertford-and-ware-railway-stations"
+       },
+       {
+        "name": "RailAdvent",
+        "url": "https://www.railadvent.co.uk/2026/12/brompton-bikes-come-to-hertfordshire-railway-station.html"
+       }
+      ]
+     },
+     {
+      "town": "Stevenage",
+      "headline": "Even the car is covered in fairy lights",
+      "body": [
+       "One house in Stevenage goes bigger with its Christmas lights every year. This time there are inflatable characters, a festive archway and even a car wrapped in fairy lights.",
+       "It is all for a good cause. The display is raising money for Great Ormond Street Hospital, which looks after seriously ill children."
+      ],
+      "sources": [
+       {
+        "name": "The Comet",
+        "url": "https://www.thecomet.net/news/26818908.stevenage-house-unveils-elaborate-christmas-lights-display/"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "St Albans",
+      "head": "Make a Roman-style bauble",
+      "text": "Verulamium Museum in St Albans has a craft session inspired by its famous dahlia mosaic. 19 and 20 December, 10am to 3.30pm. Included with museum admission.",
+      "until": "2026-12-20",
+      "sources": [
+       {
+        "name": "St Albans Museums",
+        "url": "https://www.stalbansmuseums.org.uk/whats-on/family-weekends-verulamium-museum"
+       }
+      ]
+     }
+    ],
+    "fact": "St Albans was once a Roman city called Verulamium."
+   },
+   {
+    "id": "east",
+    "name": "East of England",
+    "color": "sky",
+    "emoji": "🦭",
+    "towns": [
+     "Cambridge",
+     "Peterborough",
+     "Ely",
+     "Norwich",
+     "King's Lynn",
+     "Great Yarmouth",
+     "Ipswich",
+     "Bury St Edmunds",
+     "Lowestoft",
+     "Chelmsford",
+     "Colchester",
+     "Southend-on-Sea",
+     "Basildon",
+     "Harlow",
+     "Luton",
+     "Bedford"
+    ],
+    "stories": [
+     {
+      "town": "",
+      "headline": "Seal-cam: thousands of fluffy pups, live",
+      "body": [
+       "It is baby season on the Norfolk coast. Blakeney Point is home to England's largest grey seal colony, and around 9,000 pups are born there each winter.",
+       "Seals like to be left alone, so the National Trust has set up a live camera. You can watch the pups from your sofa without disturbing them."
+      ],
+      "sources": [
+       {
+        "name": "National Trust",
+        "url": "https://nationaltrust.org.uk/blakeney-national-nature-reserve/news/record-breaking-year-seals-30-years-of-breeding-success-at-blakeney-point"
+       },
+       {
+        "name": "Visit Norfolk",
+        "url": "https://visitnorfolk.co.uk/articles/live-camera-offers-a-close-up-view-of-blakeney-points-grey-seals-as-pupping-season-begins"
+       }
+      ]
+     },
+     {
+      "town": "",
+      "headline": "The brand-new seal town in Suffolk",
+      "body": [
+       "Grey seals only arrived at Orford Ness in Suffolk in 2021. Last winter rangers counted 430 pups there, which was a record and 88 per cent more than the winter before.",
+       "The seals first came when there were far fewer visitors about. It shows how quickly wildlife can move in when it finds a quiet spot."
+      ],
+      "sources": [
+       {
+        "name": "AOL / National Trust",
+        "url": "https://www.aol.com/news/record-number-seal-pups-born-052948652.html"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Ipswich",
+      "head": "Meet the amazing animals",
+      "text": "Rabbits, hedgehogs, sugar gliders and more at Christchurch Mansion, Ipswich. Monday 21 December, sessions from 10.30am. For ages three and over, with a grown-up.",
+      "until": "2026-12-21",
+      "sources": [
+       {
+        "name": "Ipswich Life",
+        "url": "https://ipswichlife.com/whats-on/amazing-animals-christmas-christchurch-mansion-ipswich-2026-12-21"
+       }
+      ]
+     }
+    ],
+    "fact": "More than one in ten of the UK's grey seal pups is born at Blakeney Point."
+   },
+   {
+    "id": "southeast",
+    "name": "South East",
+    "color": "violet",
+    "emoji": "⛵",
+    "towns": [
+     "Brighton and Hove",
+     "Chichester",
+     "Worthing",
+     "Crawley",
+     "Eastbourne",
+     "Hastings",
+     "Canterbury",
+     "Maidstone",
+     "Medway",
+     "Dover",
+     "Ashford",
+     "Tunbridge Wells",
+     "Guildford",
+     "Woking",
+     "Reading",
+     "Slough",
+     "Windsor",
+     "Oxford",
+     "Banbury",
+     "Milton Keynes",
+     "Aylesbury",
+     "High Wycombe",
+     "Southampton",
+     "Portsmouth",
+     "Winchester",
+     "Basingstoke",
+     "Isle of Wight"
+    ],
+    "stories": [
+     {
+      "town": "Oxford",
+      "headline": "A whole city gets into its museum free",
+      "body": [
+       "If you live in Oxford, the Museum of Oxford is about to cost you nothing. People who live in the city can visit free from Monday 4 January until 31 March 2027.",
+       "The museum tells the story of Oxford itself."
+      ],
+      "sources": [
+       {
+        "name": "Oxfordshire Guardian",
+        "url": "https://oxfordshireguardian.co.uk/"
+       }
+      ]
+     },
+     {
+      "town": "Oxford",
+      "headline": "The school with its own museum and sculpture trail",
+      "body": [
+       "Three sculptures have left Cornwall's Eden Project for a surprising new home: a school. They now stand on a new sculpture trail at Cheney School in Oxford.",
+       "Cheney was already unusual. It has its own museum, called the Rumble Museum, inside the school."
+      ],
+      "sources": [
+       {
+        "name": "The Oxford Clarion",
+        "url": "https://oxfordclarion.uk/the-clarion-8-december-2026/"
+       }
+      ]
+     }
+    ],
+    "todo": [],
+    "fact": "Oxford's Cheney School is home to three sculptures that used to stand at the Eden Project."
+   },
+   {
+    "id": "southwest",
+    "name": "South West",
+    "color": "teal",
+    "emoji": "🏄",
+    "towns": [
+     "Bristol",
+     "Bath",
+     "Wells",
+     "Taunton",
+     "Gloucester",
+     "Cheltenham",
+     "Swindon",
+     "Salisbury",
+     "Bournemouth",
+     "Poole",
+     "Weymouth",
+     "Exeter",
+     "Plymouth",
+     "Torquay",
+     "Barnstaple",
+     "Truro",
+     "Falmouth",
+     "Penzance"
+    ],
+    "stories": [
+     {
+      "town": "",
+      "headline": "Two black lemurs, but only one is black",
+      "body": [
+       "Newquay Zoo in Cornwall has two new arrivals called Ziggy and Amber. They are black lemurs from Madagascar, but only one of them looks the part.",
+       "In this species only the males have jet-black fur. Females are reddish-brown with pale tufts on their ears. Black lemurs are endangered because their forests are disappearing."
+      ],
+      "sources": [
+       {
+        "name": "CornishStuff",
+        "url": "https://cornishstuff.com/newquay/newquay-zoo-welcomes-ziggy-and-amber-two-endangered-black-lemurs/"
+       }
+      ]
+     },
+     {
+      "town": "",
+      "headline": "Golden hair found in a Cornish rainforest",
+      "body": [
+       "Yes, Cornwall has rainforest, and something rare has turned up in it. Golden hair lichen has been found growing on a branch in a woodland near Looe.",
+       "Lichens are living things that look a bit like plants, but they are really a fungus and tiny algae living as a team."
+      ],
+      "sources": [
+       {
+        "name": "CornishStuff",
+        "url": "https://cornishstuff.com/category/cornwall-wildlife-trust/"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Bristol",
+      "head": "Wild Lights",
+      "text": "A glowing trail after dark at Bristol Zoo Project, with giant lit-up animals. Until 23 December. You must book, and tickets are selling fast.",
+      "until": "2026-12-23",
+      "sources": [
+       {
+        "name": "Bristol Zoo Project",
+        "url": "https://bristolzoo.org.uk/events/wild-lights"
+       }
+      ]
+     }
+    ],
+    "fact": "Black lemurs help plant forests: they spread seeds as they feed."
+   },
+   {
+    "id": "eastmids",
+    "name": "East Midlands",
+    "color": "amber",
+    "emoji": "🐅",
+    "towns": [
+     "Nottingham",
+     "Mansfield",
+     "Derby",
+     "Chesterfield",
+     "Buxton",
+     "Leicester",
+     "Loughborough",
+     "Lincoln",
+     "Boston",
+     "Grantham",
+     "Northampton",
+     "Kettering",
+     "Corby"
+    ],
+    "stories": [
+     {
+      "town": "Leicester",
+      "headline": "Meet Geram, the new tiger in town",
+      "body": [
+       "Twycross Zoo in Leicestershire has a new resident: a tiger called Geram. There is already a possible partner waiting for him.",
+       "Earlier this year the zoo said it wanted to bring in a new pair of Sumatran tigers and hoped they would have cubs one day. Sumatran tigers are critically endangered, so every cub counts."
+      ],
+      "sources": [
+       {
+        "name": "Stuck in the Middle",
+        "url": "https://stuckinthemiddle.co.uk/new-bars-now-open-east-midlands/"
+       },
+       {
+        "name": "Twycross Zoo",
+        "url": "https://twycrosszoo.org/latest-news/new-beginnings-for-our-sumatran-tigers/"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Derby",
+      "head": "Christmas at Calke",
+      "text": "Festive fun at Calke Abbey, near Derby. Until 23 December. Children £4, adults £8, under-fives free.",
+      "until": "2026-12-23",
+      "sources": [
+       {
+        "name": "Off Out Nottingham",
+        "url": "https://offoutnottingham.com/christmas-and-winter-light-trails-in-the-east-midlands/"
+       }
+      ]
+     }
+    ],
+    "fact": "Zoos swap animals to keep families healthy, using a kind of dating service that matches them by their genes."
+   },
+   {
+    "id": "westmids",
+    "name": "West Midlands",
+    "color": "brick",
+    "emoji": "🦕",
+    "towns": [
+     "Birmingham",
+     "Coventry",
+     "Wolverhampton",
+     "Solihull",
+     "Dudley",
+     "Walsall",
+     "West Bromwich",
+     "Stoke-on-Trent",
+     "Stafford",
+     "Lichfield",
+     "Worcester",
+     "Hereford",
+     "Shrewsbury",
+     "Telford",
+     "Warwick and Leamington Spa",
+     "Rugby"
+    ],
+    "stories": [
+     {
+      "town": "Coventry",
+      "headline": "Last chance to say goodbye to Dippy",
+      "body": [
+       "Dippy the Diplodocus is packing his bags. The 26-metre dinosaur has lived at the Herbert Art Gallery and Museum in Coventry for four years, and he leaves on 21 February 2027.",
+       "More than half a million people have visited the Herbert in that time. On his last Saturday night, children aged six to 12 can join a sleepover called Doze Under Dippy."
+      ],
+      "sources": [
+       {
+        "name": "Time Out",
+        "url": "https://www.timeout.com/uk/news/dippy-the-diplodocus-scunthorpe-2027-121526"
+       },
+       {
+        "name": "Natural History Museum",
+        "url": "https://www.nhm.ac.uk/press-office/press-releases.html"
+       },
+       {
+        "name": "Gigantum",
+        "url": "https://gigantum.net/article/news/world/745bfe144adb8e"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Stoke-on-Trent",
+      "head": "Winter Light Trail",
+      "text": "A walk through the lights at the Trentham Estate in Stoke-on-Trent. Until 2 January. Book ahead.",
+      "until": "2027-01-02",
+      "sources": [
+       {
+        "name": "Travel SOS",
+        "url": "https://www.travelsos.co.uk/christmas-days-out-west-midlands/"
+       }
+      ]
+     }
+    ],
+    "fact": "Dippy is not real bone. He is a plaster copy that first went on show in London in 1905."
+   },
+   {
+    "id": "yorkshire",
+    "name": "Yorkshire and the Humber",
+    "color": "cobalt",
+    "emoji": "🏰",
+    "towns": [
+     "Leeds",
+     "Bradford",
+     "Wakefield",
+     "Huddersfield",
+     "Halifax",
+     "Sheffield",
+     "Doncaster",
+     "Rotherham",
+     "Barnsley",
+     "York",
+     "Harrogate",
+     "Ripon",
+     "Scarborough",
+     "Hull",
+     "Grimsby",
+     "Scunthorpe"
+    ],
+    "stories": [
+     {
+      "town": "Scunthorpe",
+      "headline": "A giant dinosaur is moving to Scunthorpe",
+      "body": [
+       "Scunthorpe is getting a very big new neighbour. Dippy the Diplodocus, a 26-metre dinosaur skeleton, goes on show at the 20-21 Visual Arts Centre on 20 March 2027.",
+       "The centre is inside an old church, so Dippy will stand in the middle of it. He is staying until September 2028, and it will be free to visit him."
+      ],
+      "sources": [
+       {
+        "name": "Natural History Museum",
+        "url": "https://www.nhm.ac.uk/press-office/press-releases.html"
+       },
+       {
+        "name": "Time Out",
+        "url": "https://www.timeout.com/uk/news/dippy-the-diplodocus-scunthorpe-2027-121526"
+       }
+      ]
+     },
+     {
+      "town": "York",
+      "headline": "Chariots and treasure at the Yorkshire Museum",
+      "body": [
+       "A huge haul of buried treasure is on show in York. The Melsonby Hoard is at the Yorkshire Museum in an exhibition called Chariots, Treasure and Power.",
+       "You have plenty of time to see it. The exhibition runs until summer 2027."
+      ],
+      "sources": [
+       {
+        "name": "Days Out Yorkshire",
+        "url": "https://www.daysoutyorkshire.com/yorkshire-events/whats-on-december"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Leeds",
+      "head": "Elf Trail",
+      "text": "Hunt for elves at Leeds City Museum. Until 31 December. Give what you can.",
+      "until": "2026-12-31",
+      "sources": [
+       {
+        "name": "Yorkshire Tots to Teens",
+        "url": "https://yorkshiretots.com/twixmas-yorkshire/"
+       }
+      ]
+     }
+    ],
+    "fact": "A hoard is a collection of valuable things that someone buried or hid."
+   },
+   {
+    "id": "northwest",
+    "name": "North West",
+    "color": "magenta",
+    "emoji": "🐿️",
+    "towns": [
+     "Manchester",
+     "Salford",
+     "Bolton",
+     "Stockport",
+     "Oldham",
+     "Rochdale",
+     "Wigan",
+     "Liverpool",
+     "Birkenhead",
+     "St Helens",
+     "Southport",
+     "Chester",
+     "Warrington",
+     "Crewe",
+     "Preston",
+     "Blackpool",
+     "Blackburn",
+     "Burnley",
+     "Lancaster",
+     "Carlisle",
+     "Kendal",
+     "Barrow-in-Furness"
+    ],
+    "stories": [
+     {
+      "town": "Southport",
+      "headline": "Could giant red squirrels take over Southport?",
+      "body": [
+       "The Sefton Coast is one of the few places in England where you can still spot a red squirrel. Now there is an idea to celebrate them with a public art trail.",
+       "It is only a plan so far. It sits alongside work to protect the real ones, which are squeezed out by grey squirrels and can catch a deadly virus called squirrel pox."
+      ],
+      "sources": [
+       {
+        "name": "Stand Up For Southport",
+        "url": "https://standupforsouthport.com/new-red-squirrel-art-trail-plan-to-celebrate-rare-wildlife-with-calls-to-strengthen-legal-protections/"
+       },
+       {
+        "name": "Cumbria Crack",
+        "url": "https://cumbriacrack.com/2026/10/13/five-year-250000-project-launched-to-safeguard-native-red-squirrels/"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Chester",
+      "head": "Lanterns and Light",
+      "text": "Glowing puppets and a new route at Chester Zoo after dark. Until 3 January. Children £19.50, adults £27.50, so book first.",
+      "until": "2027-01-03",
+      "sources": [
+       {
+        "name": "The Manc",
+        "url": "https://themanc.com/whats-on-manchester/chester-zoos-spectacular-light-trail-returns-this-winter-with-a-new-route-and-new-animals-for-2026/"
+       }
+      ]
+     }
+    ],
+    "fact": "There are thought to be about 287,000 red squirrels left in Britain. There used to be millions."
+   },
+   {
+    "id": "northeast",
+    "name": "North East",
+    "color": "orange",
+    "emoji": "🌉",
+    "towns": [
+     "Newcastle",
+     "Gateshead",
+     "Sunderland",
+     "South Shields",
+     "Durham",
+     "Darlington",
+     "Middlesbrough",
+     "Hartlepool",
+     "Stockton-on-Tees",
+     "Berwick-upon-Tweed"
+    ],
+    "stories": [
+     {
+      "town": "Newcastle",
+      "headline": "Christmas dinner at a football stadium",
+      "body": [
+       "St James' Park is usually full of football fans. This Christmas it is also serving dinner. Newcastle United and its charity are giving 250 free Christmas meals to local families at the ground.",
+       "Players are visiting children in hospital too, and staff are helping out at the local foodbank."
+      ],
+      "sources": [
+       {
+        "name": "High Life North",
+        "url": "https://highlifenorth.com/2026/12/17/christmas-charity-appeals-north-east"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Newcastle",
+      "head": "The Great Festive Dinosaur Show",
+      "text": "Dinosaurs and their animal friends at the Great North Museum: Hancock, Newcastle. 19 to 23 and 28 to 31 December. Check tickets first.",
+      "until": "2026-12-31",
+      "sources": [
+       {
+        "name": "Newcastle Christmas guide",
+        "url": "https://www.stephaniefox.co.uk/newcastle-christmas-guide/"
+       },
+       {
+        "name": "North East Museums",
+        "url": "https://www.northeastmuseums.org.uk/news/north-east-museums-reveals-its-christmas-2026-line-up"
+       }
+      ]
+     }
+    ],
+    "fact": "St James' Park is the home of Newcastle United."
+   },
+   {
+    "id": "wales",
+    "name": "Wales",
+    "color": "forest",
+    "emoji": "🐉",
+    "towns": [
+     "Cardiff",
+     "Swansea",
+     "Newport",
+     "Wrexham",
+     "Bangor",
+     "St Asaph",
+     "St Davids",
+     "Barry",
+     "Merthyr Tydfil",
+     "Bridgend",
+     "Llanelli",
+     "Carmarthen",
+     "Aberystwyth",
+     "Llandudno",
+     "Rhyl"
+    ],
+    "stories": [
+     {
+      "town": "Cardiff",
+      "headline": "The horse that knocks at your door",
+      "body": [
+       "Imagine opening the door to a horse's skull. That is the Mari Lwyd, a Welsh midwinter custom where the skull is carried from house to house.",
+       "St Fagans National Museum of History, on the edge of Cardiff, brought the old tradition back to life for visitors this month. It is meant to be spooky and silly at the same time."
+      ],
+      "sources": [
+       {
+        "name": "Cardiff Christmas guide",
+        "url": "https://cityguides360.com/uk/cardiff/guides/christmas-in-cardiff-2026/"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Cardiff",
+      "head": "Christmas Magic by the Bay",
+      "text": "Free family activities, crafts and a Christmas trail at Mermaid Quay in Cardiff Bay. Until Sunday 20 December.",
+      "until": "2026-12-20",
+      "sources": [
+       {
+        "name": "Brit Brief",
+        "url": "https://britbrief.co.uk/entertainment/festivals/10-best-christmas-2026-events-near-cardiff-and-swansea.html"
+       }
+      ]
+     }
+    ],
+    "fact": "Wales has seven cities. St Davids is one of them, and it is tiny."
+   },
+   {
+    "id": "scotland",
+    "name": "Scotland",
+    "color": "indigo",
+    "emoji": "🦁",
+    "towns": [
+     "Edinburgh",
+     "Glasgow",
+     "Aberdeen",
+     "Dundee",
+     "Inverness",
+     "Perth",
+     "Stirling",
+     "Dunfermline",
+     "Paisley",
+     "East Kilbride",
+     "Livingston",
+     "Falkirk",
+     "Kirkcaldy",
+     "Ayr",
+     "Kilmarnock",
+     "Dumfries",
+     "Fort William",
+     "Oban",
+     "Stornoway",
+     "Kirkwall",
+     "Lerwick"
+    ],
+    "stories": [
+     {
+      "town": "Edinburgh",
+      "headline": "One boy, one girl: the lion cubs see the vet",
+      "body": [
+       "Edinburgh Zoo's two lion cubs have had their first check-up, and the vets had news. One is a boy and the other is a girl.",
+       "The Asiatic lion cubs were born in October to mum Bindee and dad Jay. They were weighed, given their first jabs and fitted with microchips. They did not have names yet when the zoo announced the news on 9 December."
+      ],
+      "sources": [
+       {
+        "name": "Edinburgh Zoo",
+        "url": "https://www.edinburghzoo.org.uk/news/one-each-edinburgh-zoo-reveals-sexes-lion-cubs-following-first-health-check"
+       },
+       {
+        "name": "STV News",
+        "url": "https://news.stv.tv/east-central/lion-cubs-born-at-edinburgh-zoo-confirmed-as-boy-and-girl-in-first-health-check"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Edinburgh",
+      "head": "Giant Lanterns",
+      "text": "More than 600 space-themed lanterns light up Edinburgh Zoo after dark. Until 21 February. Tickets needed.",
+      "until": "2027-02-21",
+      "sources": [
+       {
+        "name": "What's On In Edinburgh",
+        "url": "https://www.whatsoninedinburgh.co.uk/event/153072-edinburgh-zoo-giant-lanterns/"
+       }
+      ]
+     }
+    ],
+    "fact": "Scotland has eight cities. Dunfermline is the newest."
+   },
+   {
+    "id": "ni",
+    "name": "Northern Ireland",
+    "color": "lime",
+    "emoji": "🦉",
+    "towns": [
+     "Belfast",
+     "Derry/Londonderry",
+     "Lisburn",
+     "Newry",
+     "Armagh",
+     "Bangor",
+     "Newtownabbey",
+     "Craigavon",
+     "Ballymena",
+     "Coleraine",
+     "Omagh",
+     "Enniskillen"
+    ],
+    "stories": [
+     {
+      "town": "",
+      "headline": "Ten baby owls and some very happy people",
+      "body": [
+       "There are thought to be fewer than 30 pairs of barn owls breeding in Northern Ireland. So this year's good news was a big deal: two pairs in County Fermanagh raised five chicks each.",
+       "The charity Ulster Wildlife works with farmers to put up nest boxes. If you spot a barn owl, it would like to hear from you."
+      ],
+      "sources": [
+       {
+        "name": "Ulster Wildlife",
+        "url": "https://www.ulsterwildlife.org/news/bounty-barn-owl-chicks-sparks-appeal-sightings-west"
+       }
+      ]
+     }
+    ],
+    "todo": [
+     {
+      "town": "Belfast",
+      "head": "Meet Takabuti",
+      "text": "The Ulster Museum in Belfast has dinosaurs and an Egyptian mummy called Takabuti. Usually open Tuesday to Sunday, 10am to 5pm. Free. Check Christmas opening times first.",
+      "until": "",
+      "sources": [
+       {
+        "name": "Connolly Cove",
+        "url": "https://www.connollycove.com/things-to-do-in-northern-ireland-for-families/"
+       }
+      ]
+     }
+    ],
+    "fact": "Takabuti the mummy arrived in Belfast in 1834."
+   }
+  ]
  }
 }

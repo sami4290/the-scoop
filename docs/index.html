@@ -328,6 +328,21 @@ a.pop:active,.btn:active,button.pop:active,.iconbtn:active{transform:translate(3
 .result{margin-top:26px;background:var(--yellow);padding:20px;text-align:center}
 .result h2{font-size:clamp(30px,6vw,52px)} .result p{margin:6px 0 14px;font-weight:700;font-size:19px}
 
+/* near me */
+.local{padding-top:26px}
+.lban{margin-top:18px}
+.lstory{background:#fff;padding:20px;margin:0 0 22px;max-width:760px}
+.lstory h2,.lstory h3{font-family:var(--head);line-height:1.12;margin:12px 0 10px;font-size:clamp(24px,5vw,32px)}
+.lstory h3{font-size:24px}
+.lstory .b{margin:0 0 12px}
+.lstory .sources{margin:0}
+.ldo{background:#FFF6CC}
+.towns{display:flex;flex-wrap:wrap;gap:12px}
+.towns button{background:var(--c);color:var(--k);font-family:var(--head);font-weight:700;font-size:18px;padding:12px 18px;min-height:48px;cursor:pointer}
+.towns .all{background:#fff;color:var(--ink)}
+.lnote{margin:24px 0 0;font-weight:700}
+.local .pick .go{margin-left:auto}
+.hero h1:focus{outline:none}
 /* bottom nav */
 .nav{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:0 12px calc(12px + env(safe-area-inset-bottom,0px));pointer-events:none}
 .nav div{pointer-events:auto;max-width:640px;margin:0 auto;display:grid;grid-template-columns:auto repeat(5,1fr) auto;gap:3px;background:var(--ink);border-radius:24px;padding:7px;box-shadow:0 10px 24px -8px rgba(20,18,58,.6)}
@@ -353,14 +368,14 @@ footer p{margin:0 0 6px;max-width:75ch}
 <div id="app"><div class="wrap msg">Loading this week's issue…</div></div>
 <script>
 (function(){
-  var PKEY='compass.picks.v1', RKEY='youngtimes.read.v1', VKEY='youngtimes.votes.v1', XKEY='youngtimes.react.v1', QKEY='youngtimes.quiz.v1', GKEY='scoop.games.v1';
+  var PKEY='compass.picks.v1', RKEY='youngtimes.read.v1', VKEY='youngtimes.votes.v1', XKEY='youngtimes.react.v1', QKEY='youngtimes.quiz.v1', GKEY='scoop.games.v1', LKEY='scoop.place.v1';
   var PAL={cobalt:['#2B59FF','#fff'],vermilion:['#FF5436','#14123A'],emerald:['#1FCF8E','#14123A'],amber:['#FFC21A','#14123A'],violet:['#7B3FF2','#fff'],
     teal:['#12C4C4','#14123A'],magenta:['#F0249B','#fff'],forest:['#178A4A','#fff'],sky:['#4CC3FF','#14123A'],rose:['#FF7EB6','#14123A'],
     coral:['#FF7A59','#14123A'],orange:['#FF9416','#14123A'],indigo:['#4B3BDB','#fff'],plum:['#A3168F','#fff'],lilac:['#B79CFF','#14123A'],brick:['#C2410C','#fff'],aqua:['#19B5F5','#14123A'],lime:['#B6E32B','#14123A']};
   var EMO={world:'🌍',uk:'🇬🇧',money:'💷',moneysmart:'🐷',science:'🚀',tech:'📱',sport:'⚽',planet:'🐾',health:'💪',style:'✨',feelgood:'💛',funny:'🤪',culture:'🎬',books:'📚',philosophy:'💭',history:'🏛️',onthisday:'📅',experiments:'🧪'};
   var REACT=[['wow','😮','Wow'],['hmm','🤔','Hmm'],['lol','😂','LOL'],['love','💛','Love it'],['no','😤','Not fair']];
   var app=document.getElementById('app');
-  var issue=null, picks=[], read={}, votes={}, reacts={}, quizState={}, total=0, G={}, dir=0, sudLv='easy', sudSel=-1, cwW=0, cwPos=0, gmsg='';
+  var issue=null, picks=[], read={}, votes={}, reacts={}, quizState={}, total=0, G={}, dir=0, sudLv='easy', sudSel=-1, cwW=0, cwPos=0, gmsg='', place=null, areaOpen='';
   var ICON={
     cover:'<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6"/></svg>',
     home:'<svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>',
@@ -382,19 +397,19 @@ footer p{margin:0 0 6px;max-width:75ch}
   function nstories(t){var n=t.articles.length;return n+(n===1?' story':' stories')}
   function href(t,i){return '#'+t.id+'-'+(i+1)}
   function thref(t){return '#'+t.id}
-  function pages(){var p=['cover','home'];issue.topics.forEach(function(t){p.push(t.id)});if(issue.games) p.push('games');p.push('quiz');return p}
+  function pages(){var p=['cover','home'];if(issue.local) p.push('local');issue.topics.forEach(function(t){p.push(t.id)});if(issue.games) p.push('games');p.push('quiz');return p}
   function curId(){return (location.hash||'').replace(/^#/,'')||'cover'}
   function sid(id){var m=id.match(/^(.+)-(\d+)$/); return (m&&topic(m[1]))?m[1]:id}
   function pageNo(id){return pages().indexOf(sid(id))+1}
   function target(d){var p=pages(),id=sid(curId()),k=p.indexOf(id);
     if(k>-1) return p[k+d]||null;
     if(id.indexOf('game-')===0) return d>0?'quiz':'games';
-    return d>0?p[2]:'home';
+    return d>0?issue.topics[0].id:'home';
   }
   function turn(d){var x=target(d); if(!x) return; dir=d; location.hash='#'+x}
   function tabs(cur){
     var on=function(k){return cur===k?' aria-current="true"':''};
-    return '<nav class="tabs" id="tabs" aria-label="Sections"><a href="#home" style="--c:#fff;--k:var(--ink)"'+on('home')+'>🏠 Contents</a>'+issue.topics.map(function(t){
+    return '<nav class="tabs" id="tabs" aria-label="Sections"><a href="#home" style="--c:#fff;--k:var(--ink)"'+on('home')+'>🏠 Contents</a>'+(issue.local?'<a href="#local" style="--c:var(--yellow);--k:var(--ink)"'+on('local')+'>📍 Near Me</a>':'')+issue.topics.map(function(t){
       return '<a href="#'+esc(t.id)+'" '+cs(t)+on(t.id)+'>'+emo(t)+' '+esc(t.name)+'</a>'}).join('')+
       (issue.games?'<a href="#games" style="--c:var(--pink);--k:#fff"'+on('games')+'>🎮 Games</a>':'')+'<a href="#quiz" style="--c:var(--ink);--k:#fff"'+on('quiz')+'>🏆 Quiz</a></nav>';
   }
@@ -420,7 +435,7 @@ footer p{margin:0 0 6px;max-width:75ch}
   }
   function foot(){
     var pn=pageNo(curId());
-    return (pn?'<div class="folio"><span>The Scoop · Issue '+esc(issue.issue)+'</span><b>Page '+pn+' of '+pages().length+'</b></div>':'')+'<footer><p>The Scoop comes out every Monday. Every story lists the sources it was checked against, and anything worked out by our own team is labelled as analysis.</p><p>Your favourite topics, votes, reactions, game progress and reading progress are saved on this device only. Nobody else can see them.</p></footer>';
+    return (pn?'<div class="folio"><span>The Scoop · Issue '+esc(issue.issue)+'</span><b>Page '+pn+' of '+pages().length+'</b></div>':'')+'<footer><p>The Scoop comes out every Monday. Every story lists the sources it was checked against, and anything worked out by our own team is labelled as analysis.</p><p>Your favourite topics, the place you picked, votes, reactions, game progress and reading progress are saved on this device only. Nobody else can see them.</p></footer>';
   }
   function voteBlock(t,i,link){
     var a=t.articles[i], d=a.debate, k=rk(t,i), v=votes[k];
@@ -477,6 +492,7 @@ footer p{margin:0 0 6px;max-width:75ch}
     for(var s=0;s<total;s++) h+='<i'+(s<n?' class="on"':'')+'></i>';
     h+='</div></div></div></header><main class="wrap">';
     var o=otd(); if(o) h+='<a class="otdh pop" href="'+href(o.t,o.i)+'" '+cs(o.t)+'><em>'+esc(o.year)+'</em><div><b>📅 On this day · '+esc(o.date)+'</b><h3>'+esc(o.title.charAt(0).toUpperCase()+o.title.slice(1))+'</h3><p>'+esc(o.text)+'</p></div><span class="go" aria-hidden="true">→</span></a>';
+    h+=localBanner();
     h+='<div class="sec"><h2><mark>Your top picks</mark></h2></div>';
     if(fav.length) h+='<div class="favs">'+fav.map(function(t,i){return favCard(t,fav.length%2===1&&i===0)}).join('')+'</div>';
     else h+='<div class="empty"><p>You have not chosen any favourite topics yet.</p><a class="btn" href="#topics">Choose my topics</a></div>';
@@ -492,6 +508,36 @@ footer p{margin:0 0 6px;max-width:75ch}
     h+='<a class="quizcta pop" href="#quiz"><div><h2>🏆 Quiz time!</h2><p>'+(qd?'Your score so far: '+qs+' out of '+qd+'.':issue.quiz.length+' questions. Were you paying attention?')+'</p></div><span class="go" aria-hidden="true">→</span></a></div>';
     h+=foot()+'</main>'+nav('home');
     app.innerHTML=h; document.title='Home · The Scoop';
+  }
+  function area(id){var k=id||(place&&place.a), l=issue.local&&issue.local.areas||[]; for(var i=0;i<l.length;i++) if(l[i].id===k) return l[i]; return null}
+  function focusTop(){var el=app.querySelector('.hero h1'); if(el){el.tabIndex=-1; el.focus({preventScroll:true})}}
+  function placeName(){var a=area(); return a?(place.t&&a.towns.indexOf(place.t)>-1?place.t:a.name):''}
+  function localSort(l){var t=place&&place.t; return l.slice().sort(function(x,y){return (y.town===t?1:0)-(x.town===t?1:0)})}
+  function localBanner(){
+    if(!issue.local) return ''; var a=area(), s=a&&localSort(a.stories)[0];
+    return '<a class="otdh lban pop" href="#local" style="--c:var(--yellow);--k:var(--ink)"><em aria-hidden="true">'+(a?a.emoji:'📍')+'</em><div><b>📍 Near Me'+(a?' · '+esc(placeName()):'')+'</b><h3>'+esc(s?s.headline:'What is happening where you live?')+'</h3><p>'+(a?'News and things to do in your area.':'Pick your town or city to see local news.')+'</p></div><span class="go" aria-hidden="true">→</span></a>';
+  }
+  function srcs(l){return '<p class="sources">Sources: '+l.map(function(s){return '<a href="'+esc(s.url)+'" rel="noopener">'+esc(s.name)+'</a>'}).join(', ')+'</p>'}
+  function localView(){
+    var a=area(), o=!a&&area(areaOpen), h=bar('local');
+    function hero(t,p,b){return '<header class="hero"><div class="wrap"><div><h1>'+t+'</h1><p>'+p+'</p></div>'+(b||'')+'</div></header><main class="wrap local">'}
+    if(!a&&!o){
+      h+=hero('Near Me 📍','Where do you live? Pick your part of the UK.')+'<div class="choose">'+issue.local.areas.map(function(x){
+        return '<button type="button" class="pick pop" '+cs(x)+' data-area="'+esc(x.id)+'"><span class="em" aria-hidden="true">'+x.emoji+'</span><span><b>'+esc(x.name)+'</b><small>'+esc(x.towns.slice(0,3).join(', '))+' and more</small></span><span class="go" aria-hidden="true">→</span></button>'}).join('')+'</div>'+
+        '<p class="lnote">🔒 We never use your phone\'s location. The place you pick is saved on this device only.</p>';
+    } else if(!a){
+      h+=hero(o.emoji+' '+esc(o.name),'Now pick the place nearest to you.','<button type="button" class="btn w" data-area="">← All areas</button>')+'<div class="towns">'+o.towns.map(function(t){
+        return '<button type="button" class="pop" '+cs(o)+' data-town="'+esc(t)+'">'+esc(t)+'</button>'}).join('')+'<button type="button" class="pop all" data-town="">Somewhere else in '+esc(o.name)+'</button></div>';
+    } else {
+      var now=new Date(), ymd=now.getFullYear()+'-'+('0'+(now.getMonth()+1)).slice(-2)+'-'+('0'+now.getDate()).slice(-2);
+      var todo=localSort(a.todo.filter(function(x){return !x.until||x.until>=ymd})), l=localSort(a.stories), mine=l.some(function(s){return s.town===place.t})||!place.t;
+      h+=hero(a.emoji+' '+esc(placeName()),mine?'Here is what is happening near you.':'No story from '+esc(placeName())+' this week, so here is the best of '+esc(a.name)+'.','<button type="button" class="btn w" data-area="">📍 Change my place</button>');
+      h+=l.map(function(s){return '<article class="lstory pop"><span class="stk" '+cs(a)+'>📍 '+esc(s.town||a.name)+'</span><h2>'+esc(s.headline)+'</h2>'+s.body.map(function(p){return '<p class="b">'+esc(p)+'</p>'}).join('')+srcs(s.sources)+'</article>'}).join('');
+      if(todo.length) h+='<div class="sec"><h2>🎟️ <mark>Things to do</mark></h2></div>'+todo.map(function(x){return '<article class="lstory ldo pop"><span class="stk y">📍 '+esc(x.town||a.name)+'</span><h3>'+esc(x.head)+'</h3><p class="b">'+esc(x.text)+'</p><p class="b"><b>Ask a grown-up to check the details before you go.</b></p>'+srcs(x.sources)+'</article>'}).join('');
+      if(a.fact) h+='<div class="boxes"><div class="box fct pop"><h4>🤯 Local fact</h4><p>'+esc(a.fact)+'</p></div></div>';
+    }
+    h+=foot()+'</main>'+nav('');
+    app.innerHTML=h; document.title='Near Me · The Scoop';
   }
   function topicsView(){
     var h=bar('')+'<header class="hero"><div class="wrap"><div><h1>Pick your faves ⭐</h1><p>Star the topics you care about most. They become the big cards on your home page.</p></div><a class="btn w" href="#home">Done ✓</a></div></header><main class="wrap">'+
@@ -684,6 +730,7 @@ footer p{margin:0 0 6px;max-width:75ch}
     var m=id.match(/^(.+)-(\d+)$/), t, top=0;
     if(id==='home') home();
     else if(id==='topics') topicsView();
+    else if(id==='local'&&issue.local) localView();
     else if(id==='quiz') quiz();
     else if(id==='games'&&issue.games) gamesHome();
     else if(id==='game-word'&&issue.games) gameWord();
@@ -705,9 +752,11 @@ footer p{margin:0 0 6px;max-width:75ch}
   }
   window.addEventListener('scroll',onScroll,{passive:true});
   app.addEventListener('click',function(e){
-    var el=e.target.closest('[data-pick],[data-q],[data-vote],[data-react],[data-reset],[data-g],[data-k],[data-turn]'); if(!el) return;
+    var el=e.target.closest('[data-pick],[data-q],[data-vote],[data-react],[data-reset],[data-g],[data-k],[data-turn],[data-area],[data-town]'); if(!el) return;
     var y=window.scrollY, d=el.dataset, sel=null, p;
     if(d.turn){turn(+d.turn); return}
+    if(d.area!==undefined){areaOpen=d.area; if(!d.area) place=null, store(LKEY,null); route(false); window.scrollTo(0,0); focusTop(); return}
+    if(d.town!==undefined){place={a:areaOpen,t:d.town}; store(LKEY,place); areaOpen=''; route(false); window.scrollTo(0,0); focusTop(); return}
     if(d.g||d.k){var keep=gmsg=''; if(d.g) gact(d.g.split('|')); else gkey(d.k); keep=gmsg; route(false); if(keep){var gm=app.querySelector('.gmsg'); if(gm) gm.textContent=keep} window.scrollTo(0,y); return}
     if(d.pick){
       var k=picks.indexOf(d.pick);
@@ -743,7 +792,7 @@ footer p{margin:0 0 6px;max-width:75ch}
     issue=d; total=0; d.topics.forEach(function(t){total+=t.articles.length});
     var saved=load(PKEY);
     picks=(Array.isArray(saved)?saved:(d.defaultPicks||[])).filter(function(id){return !!topic(id)});
-    read=obj(RKEY); votes=obj(VKEY); reacts=obj(XKEY);
+    read=obj(RKEY); votes=obj(VKEY); place=load(LKEY); if(!area()) place=null; reacts=obj(XKEY);
     var gg=obj(GKEY); G=(gg.issue===d.issue&&gg.s&&typeof gg.s==='object')?gg.s:{};
     var q=obj(QKEY); quizState=(q.issue===d.issue&&q.a&&typeof q.a==='object')?q.a:{};
     route(false);
