@@ -1,0 +1,1312 @@
+{
+ "issue": 1,
+ "weekOf": "Monday 14 December 2026",
+ "status": "published",
+ "defaultPicks": [
+  "planet",
+  "culture",
+  "books",
+  "feelgood"
+ ],
+ "cover": {
+  "lead": [
+   "science",
+   0
+  ],
+  "previews": [
+   [
+    "uk",
+    0
+   ],
+   [
+    "planet",
+    0
+   ],
+   [
+    "culture",
+    0
+   ]
+  ]
+ },
+ "topics": [
+  {
+   "id": "world",
+   "name": "World",
+   "color": "cobalt",
+   "blurb": "The biggest stories from around the globe",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Could the fighting in Ukraine pause for the holidays?",
+     "standfirst": "Leaders say Russia and Ukraine have backed short breaks in the war over New Year. The details are still being worked out.",
+     "mins": 3,
+     "body": [
+      "Russia and Ukraine have been at war since February 2022. This week brought a small piece of hopeful news: both sides say they support a short pause in the fighting, called a ceasefire, over the holidays.",
+      "US President Donald Trump said Russia's President Vladimir Putin had agreed to two pauses. The first would run from 31 December to 2 January. The second would run from 6 to 8 January, around the date many Russians celebrate Christmas.",
+      "Ukraine's President Volodymyr Zelenskyy said Ukraine supports the plan. He also wants a third pause from 24 to 26 December, because Ukraine now celebrates Christmas on 25 December. That part has not been agreed.",
+      "Leaders in Europe welcomed the idea. António Costa, who chairs meetings of European Union leaders, called it a chance for more peace talks and invited President Zelenskyy to Brussels. EU leaders meet there on 17 and 18 December.",
+      "There is a reason to be careful. Earlier pauses in this war have not always held, so nobody knows yet whether this one will."
+     ],
+     "why": "A ceasefire is not the same as peace, but even a few quiet days can keep people safe and give leaders time to talk.",
+     "word": {
+      "term": "Ceasefire",
+      "meaning": "An agreement to stop fighting for a set time."
+     },
+     "fact": "Russia and Ukraine celebrate Christmas on different dates: 7 January and 25 December.",
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+      },
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+      }
+     ],
+     "image": {
+      "src": "img/world-1.jpg",
+      "alt": "A decorated Christmas tree in a city square at dusk",
+      "caption": "A Christmas tree in Kyiv, the capital of Ukraine, in 2022.",
+      "credit": "Photo: Kyiv City State Administration / Wikimedia Commons, CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Christmas_trees_in_Kyiv_2022_(02).jpg"
+     }
+    },
+    {
+     "kind": "Explainer",
+     "headline": "The world's biggest economies meet in Miami",
+     "standfirst": "Leaders of the G20 gather in the United States on 14 and 15 December. What is the G20, and what do they talk about?",
+     "mins": 2,
+     "body": [
+      "Imagine a school council, but for countries. The G20 is a group of 19 of the world's largest economies plus the European Union and the African Union. Together they produce most of the goods and services made on Earth.",
+      "Once a year their leaders meet in person. This year the United States is the host, and the meeting is at a golf resort in Doral, near Miami in Florida.",
+      "On the list to discuss: countries that owe more money than they can easily pay back, the rare minerals needed to build phones and electric cars, and trade between nations. China's President Xi Jinping is expected to attend. Russia's President Putin is not.",
+      "Agreeing is hard. Earlier G20 meetings this year ended without everyone signing up to the same statement, so the thing to watch is whether the leaders can agree on anything together."
+     ],
+     "why": "Decisions about trade and money made by these countries can change prices and jobs everywhere, including in the UK.",
+     "word": {
+      "term": "Summit",
+      "meaning": "A meeting between the leaders of countries."
+     },
+     "fact": "The UK is a G20 member. So are India, Brazil, Japan and South Africa.",
+     "analysis": "Scoop analysis: the summit was still under way when this issue was written, so we report what was planned, not the result. We will cover the outcome next week.",
+     "sources": [
+      {
+       "name": "G20 Research Group",
+       "url": "https://g20.utoronto.ca/summits/2026miami.html"
+      },
+      {
+       "name": "Foreign Policy",
+       "url": "https://foreignpolicy.com/2026/12/11/an-overcorrection-in-miami/"
+      },
+      {
+       "name": "Council on Foreign Relations",
+       "url": "https://www.cfr.org/articles/us-g20-presidency-narrow-agenda-2026"
+      }
+     ],
+     "image": {
+      "src": "img/world-2.jpg",
+      "alt": "A large round conference table with a row of national flags behind it",
+      "caption": "Leaders at a summit sit around one table, with every member's flag on show.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "uk",
+   "name": "UK",
+   "color": "vermilion",
+   "blurb": "What is happening close to home",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Social media ban for under-16s gets a start date",
+     "standfirst": "The government wants the new rules to begin on 26 May 2027. Parliament still has to approve them.",
+     "mins": 3,
+     "body": [
+      "From 26 May 2027, children under 16 in the UK would not be allowed to have accounts on social media apps such as Instagram, Snapchat and TikTok. The government set out the date on Tuesday 8 December.",
+      "It is not law yet. Members of Parliament must vote to approve the rules first.",
+      "Messaging apps such as WhatsApp and Signal are not part of the ban, so you would still be able to message family and friends.",
+      "The job of checking ages would belong to the companies, not to children or parents. A company that breaks the rules could be fined up to 10% of the money it makes around the world.",
+      "There are plans for 16 and 17-year-olds too. Their accounts would switch off overnight, and videos that play automatically would be turned off unless the user chooses to turn them on.",
+      "Not everyone agrees this is the best plan. The children's charity NSPCC said a ban may be better than how things are now, but that there are better ways to keep children safe online. Australia became the first country to bring in a ban like this in December 2025."
+     ],
+     "why": "This will change how millions of young people in the UK use their phones, and you may be one of them.",
+     "word": {
+      "term": "Regulations",
+      "meaning": "Detailed rules that explain exactly how a law will work."
+     },
+     "fact": "A 10% fine could mean billions of pounds for the largest social media companies.",
+     "debate": {
+      "question": "Is a ban the right way to keep children safe online?",
+      "yes": "Apps are built to keep you scrolling, and a clear age limit is easy for everyone to understand.",
+      "no": "Children could move to apps that are less safe, and some rely on social media to stay in touch with friends."
+     },
+     "sources": [
+      {
+       "name": "GOV.UK",
+       "url": "https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+      },
+      {
+       "name": "NSPCC Learning",
+       "url": "https://learning.nspcc.org.uk/news/2026/december/social-media-ban"
+      }
+     ],
+     "image": {
+      "src": "img/uk-1.jpg",
+      "alt": "Three young people sitting on a bench, each holding a smartphone",
+      "caption": "Most social media apps would be closed to under-16s under the plan.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    },
+    {
+     "kind": "In brief",
+     "headline": "Tube strikes planned in London before Christmas",
+     "standfirst": "Some Underground drivers will stop work twice this week.",
+     "mins": 1,
+     "body": [
+      "If you are travelling in London this week, plan ahead. Tube drivers who belong to the RMT union plan two strikes: from midday on Thursday 17 December to midday on Friday 18 December, and from midday on Saturday 19 December to midday on Sunday 20 December.",
+      "The drivers disagree with their employer about new working arrangements, which include a plan for a four-day working week. The Piccadilly, Circle and Waterloo & City lines are expected to be hit hardest. Buses and other trains will be busier than usual."
+     ],
+     "why": "A strike is one way workers show they disagree with their employer. It affects everyone who relies on that service.",
+     "word": {
+      "term": "Union",
+      "meaning": "A group of workers who join together to speak with one voice about pay and conditions."
+     },
+     "sources": [
+      {
+       "name": "Time Out London",
+       "url": "https://www.timeout.com/london/news/tube-strike-london-underground-december-2026-this-week-121426"
+      }
+     ],
+     "image": {
+      "src": "img/uk-2.jpg",
+      "alt": "A tube train standing at an empty underground platform",
+      "caption": "On strike days, some Underground lines will have few trains or none.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "name": "Money & Business",
+   "color": "emerald",
+   "blurb": "Prices, jobs and how the economy works",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Two numbers the whole country is watching this week",
+     "standfirst": "New figures on rising prices arrive on Wednesday. On Thursday the Bank of England decides what to do about them.",
+     "mins": 3,
+     "body": [
+      "Prices in the UK are rising faster than they were. In October, things cost 3.6% more on average than a year earlier. That measure is called inflation, and 3.6% was the highest in a year.",
+      "Fuel is a big part of the story. The price of petrol and diesel jumped, and diesel reached a record average price. When fuel costs more, it costs more to move food and parcels around, so other prices rise too.",
+      "On Wednesday 16 December at 7am, the Office for National Statistics publishes the figure for November.",
+      "Then on Thursday 17 December at midday, the Bank of England announces its decision on interest rates. In November it raised its main rate from 3.75% to 4%, the first rise since August 2023. Eight of the nine people who vote chose that rise, and the ninth wanted an even bigger one.",
+      "Why raise rates? Higher rates make borrowing more expensive and saving more rewarding. People and businesses spend a little less, and that helps slow price rises. The Bank has warned inflation could reach about 5% by the middle of next year."
+     ],
+     "why": "Interest rates affect the cost of a family's mortgage or rent, and how much a savings account pays you.",
+     "word": {
+      "term": "Inflation",
+      "meaning": "How quickly prices are rising. The Bank of England's target is 2% a year."
+     },
+     "fact": "The Bank of England was founded in 1694, which makes it more than 330 years old.",
+     "analysis": "Scoop analysis: nobody knows Thursday's decision in advance. If Wednesday's inflation figure comes in higher than 3.6%, another rate rise becomes more likely. That is our reading, not an official forecast.",
+     "sources": [
+      {
+       "name": "Office for National Statistics",
+       "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
+      },
+      {
+       "name": "Bank of England",
+       "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
+      },
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-11-18/uk-inflation-rises-to-36-and-britain-faces-another-squeeze-on-living-standard"
+      }
+     ],
+     "image": {
+      "src": "img/money-1.jpg",
+      "alt": "A large stone building with columns on a London street",
+      "caption": "The Bank of England on Threadneedle Street in London.",
+      "credit": "Photo: Steve Daniels / Wikimedia Commons, CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Bank_of_England_on_Threadneedle_Street_-_geograph.org.uk_-_3898549.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "moneysmart",
+   "name": "Money Smarts",
+   "color": "amber",
+   "blurb": "One money lesson every week",
+   "articles": [
+    {
+     "kind": "Lesson 1",
+     "headline": "What rising prices do to your pocket money",
+     "standfirst": "Your money can shrink without a single coin leaving your pocket. Here is how, and what you can do about it.",
+     "mins": 3,
+     "body": [
+      "Say a book cost £10.00 last year. With prices up 3.6%, the same book costs about £10.36 today. The book has not changed. Your £10 note has not changed. But the note no longer buys the book.",
+      "That is inflation at work. Money is only worth what it can buy, and when prices rise, each pound buys a little less.",
+      "Now try it with pocket money. If you get £5 a week and the amount stays the same for a year, it will buy roughly what £4.83 bought twelve months ago. You have lost about 17p of buying power each week.",
+      "So what can you do? First, know your prices. People who notice what things cost make better choices. Second, save somewhere that pays interest. A savings account adds a small percentage to your money each year, which helps it keep up with prices. Third, plan before you spend. Split what you get into three parts: spend, save and give.",
+      "Your challenge this week: choose one thing you buy often, such as a snack or a magazine. Write down its price today. Check again in a month and see whether it has changed."
+     ],
+     "why": "Understanding inflation is the first step to making your money last, whether you have £5 or £5,000.",
+     "word": {
+      "term": "Buying power",
+      "meaning": "How much your money can actually buy."
+     },
+     "fact": "If prices rose 3.6% every year, they would double in about 20 years.",
+     "analysis": "The sums in this lesson are our own, worked out from the 3.6% inflation figure for October 2026.",
+     "sources": [
+      {
+       "name": "Office for National Statistics",
+       "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
+      }
+     ],
+     "image": {
+      "src": "img/moneysmart-1.jpg",
+      "alt": "A child dropping a coin into one of three glass jars",
+      "caption": "Three jars: one to spend, one to save and one to give.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": "Science & Space",
+   "color": "violet",
+   "blurb": "Discoveries on Earth and far beyond it",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "A spacecraft has steered itself through deep space",
+     "coverLine": "The spacecraft that flies itself",
+     "standfirst": "Europe's Hera mission fired its own thrusters and changed course with nobody on Earth at the controls.",
+     "mins": 3,
+     "body": [
+      "Most spacecraft are told what to do, step by step, by teams on Earth. Hera has just done something different. It worked out its own change of course and fired its thrusters, with no one on the ground supervising. The European Space Agency says it is the first time one of Europe's deep-space missions has done this.",
+      "Hera used its cameras as eyes. Its computer built a picture of what was around it, decided where it needed to go and made the move.",
+      "Why does that matter? Hera is so far away that radio messages take many minutes to reach it. If something changes quickly, waiting for instructions from Earth takes too long.",
+      "Hera is flying around a pair of asteroids called Didymos and Dimorphos. In 2022, NASA deliberately crashed a spacecraft called DART into Dimorphos to see whether a space rock could be nudged off its path. It worked. Hera is there to examine exactly what the crash did.",
+      "Neither asteroid is a danger to Earth. This is practice, so scientists know what to do if a risky one is ever found."
+     ],
+     "why": "Learning to move an asteroid could one day protect the whole planet.",
+     "word": {
+      "term": "Autonomous",
+      "meaning": "Able to make decisions and act without being controlled by a person."
+     },
+     "fact": "Europe's Gaia mission has also released a new map this month showing about 2.8 billion stars.",
+     "sources": [
+      {
+       "name": "Phys.org",
+       "url": "https://phys.org/visualstories/2026-12-deep-space-hera-asteroid-mission.amp"
+      },
+      {
+       "name": "European Space Agency",
+       "url": "https://www.esa.int/Space_Safety/Hera/Hera_on_course_for_asteroid_rendezvous"
+      },
+      {
+       "name": "Space.com",
+       "url": "https://www.space.com/archive/2026/12"
+      }
+     ],
+     "image": {
+      "src": "img/science-1-alt.jpg",
+      "alt": "A model asteroid in a dark laboratory beside a robotic arm",
+      "caption": "A model asteroid in a European Space Agency lab, where spacecraft navigation is tested.",
+      "credit": "Photo: European Space Agency / Wikimedia Commons, CC BY-SA 3.0 igo",
+      "page": "https://commons.wikimedia.org/wiki/File:GRALS_binary_asteroid_testing_ESA397377.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "teal",
+   "blurb": "Gadgets, apps and the ideas behind them",
+   "articles": [
+    {
+     "kind": "Explainer",
+     "headline": "Why new gadgets are losing their screens",
+     "standfirst": "Tech companies are building small devices you talk to instead of tap. Will they catch on?",
+     "mins": 2,
+     "body": [
+      "For twenty years the most important part of a gadget has been its screen. Now some companies are trying the opposite.",
+      "The British tech company Nothing planned to show its first AI device on 8 December. Pictures shared before the launch showed a slim metal gadget with no screen at all. It has a large button to press when you want to talk and two small lights, one red and one green. Reports suggest it may record what is said and write up notes.",
+      "The idea is that an AI helper listens, understands what you need and answers out loud, so you spend less time staring at a display.",
+      "It is a risky idea. Earlier screenless gadgets from other companies sold poorly, because a phone could already do the same jobs. There are privacy questions as well. A device that records conversations should only be used when everyone in the room knows about it and agrees."
+     ],
+     "why": "The way people use technology changes every few years. The devices you use as an adult may look nothing like a phone.",
+     "word": {
+      "term": "AI",
+      "meaning": "Short for artificial intelligence: computer systems that can do tasks such as understanding speech or writing text."
+     },
+     "fact": "The first iPhone went on sale in 2007. Before that, most phones had buttons and tiny screens.",
+     "analysis": "Scoop analysis: when this issue was written we could not confirm the device's name, price or full features, so those are left out.",
+     "sources": [
+      {
+       "name": "Digital Trends",
+       "url": "https://www.digitaltrends.com/cool-tech/nothing-set-a-december-8-date-for-its-screenless-ai-device-and-note-taking-is-still-just-a-guess/"
+      },
+      {
+       "name": "technology.org",
+       "url": "https://www.technology.org/2026/11/23/nothing-screenless-ai-device-december-8-launch-carl-pei/"
+      }
+     ],
+     "image": {
+      "src": "img/tech-1.jpg",
+      "alt": "A small round smart speaker next to a white mug",
+      "caption": "A smart speaker, an earlier kind of gadget that you talk to.",
+      "credit": "Photo: Pittigrilli / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "magenta",
+   "blurb": "Results, records and the people behind them",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Harry Kane wins Sports Personality of the Year",
+     "standfirst": "The England captain topped the public vote on Sunday night, ahead of sprinter Amy Hunt.",
+     "mins": 2,
+     "body": [
+      "Harry Kane is the BBC Sports Personality of the Year for 2026. The award is decided by a public vote and was announced at a ceremony in Salford on Sunday 13 December.",
+      "It ends a remarkable year for the 33-year-old striker, who plays for Bayern Munich in Germany. He also won the Ballon d'Or, the prize for the best footballer in the world.",
+      "Kane was injured and could not be there in person, so he gave his thanks by live video. He mentioned his Bayern manager Vincent Kompany, England manager Thomas Tuchel and his family.",
+      "Sprinter Amy Hunt finished second and skeleton racer Matt Weston came third.",
+      "Other winners on the night included cyclist Erin Boothman, named Young Sports Personality of the Year, and boxer Katie Taylor, who received the Lifetime Achievement award."
+     ],
+     "why": "The award is voted for by the public, so it shows which athletes inspired the country most this year.",
+     "word": {
+      "term": "Skeleton",
+      "meaning": "A winter sport where athletes race head-first down an ice track on a small sled."
+     },
+     "fact": "The Sports Personality award has been handed out every year since 1954.",
+     "sources": [
+      {
+       "name": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/soccer/articles/harry-kane-crowned-2026-bbc-074821112.html"
+      },
+      {
+       "name": "Yahoo News UK",
+       "url": "https://uk.news.yahoo.com/won-bbcs-sports-personality-2026-184426419.html"
+      }
+     ],
+     "image": {
+      "src": "img/sport-1.jpg",
+      "alt": "A footballer in a dark Bayern Munich kit on the pitch",
+      "caption": "Harry Kane, left, playing for Bayern Munich in a friendly match in January 2026.",
+      "credit": "Photo: Werner100359 / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_08.jpg",
+      "pos": "20% 30%"
+     }
+    },
+    {
+     "kind": "In brief",
+     "headline": "Six goals and no winner at Manchester City",
+     "standfirst": "City and Chelsea drew 3-3 in the Premier League match of the weekend.",
+     "mins": 1,
+     "body": [
+      "Manchester City and Chelsea shared six goals at the Etihad Stadium on Saturday 12 December. Erling Haaland and Iliman Ndiaye scored for City. Cole Palmer and Morgan Rogers scored for Chelsea.",
+      "Chelsea defender Levi Colwill had the strangest afternoon of all. He scored for his own team, and he also put the ball into his own net."
+     ],
+     "why": "A draw gives each team one point, so neither side gained ground on the other.",
+     "word": {
+      "term": "Own goal",
+      "meaning": "When a player accidentally scores against their own team."
+     },
+     "sources": [
+      {
+       "name": "theScore",
+       "url": "https://www.thescore.com/epl/news/3682028"
+      },
+      {
+       "name": "The Analyst",
+       "url": "https://theanalyst.com/articles/manchester-city-vs-chelsea-stats-premier-league-december-2026"
+      }
+     ],
+     "image": {
+      "src": "img/sport-2.jpg",
+      "alt": "A football on the centre spot of a floodlit stadium pitch",
+      "caption": "City and Chelsea shared six goals, and neither side won.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "planet",
+   "name": "Planet & Animals",
+   "color": "forest",
+   "blurb": "Wildlife, weather and the natural world",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "The world's largest wildlife bridge opens",
+     "standfirst": "Mountain lions, bobcats and foxes in California now have a safe way over a ten-lane road.",
+     "mins": 2,
+     "body": [
+      "How does a mountain lion cross a motorway with ten lanes of traffic? Until this month the honest answer was: with great danger.",
+      "On 2 December the Wallis Annenberg Wildlife Crossing opened near Los Angeles in the United States. It is a wide bridge covered in soil and plants that carries animals over a road called the 101 freeway. It is the largest crossing of its kind in the world and cost $114 million, about £85 million.",
+      "The road had cut the animals' home in two. Mountain lions on one side could not reach those on the other, which made it hard for them to find mates and food.",
+      "Cameras on the bridge spotted the first visitors before it officially opened. In November a coyote was filmed crossing, followed later by three young coyotes exploring together.",
+      "Beth Pratt, who led the fundraising, says the real opening day will be when the first mountain lion walks across."
+     ],
+     "why": "Roads split wild places into small pieces. Bridges like this one stitch them back together.",
+     "word": {
+      "term": "Habitat",
+      "meaning": "The natural home of an animal or plant."
+     },
+     "fact": "The UK has wildlife bridges too. They are often called green bridges.",
+     "analysis": "The pound figure is our own estimate, converted from dollars.",
+     "sources": [
+      {
+       "name": "AccuWeather",
+       "url": "https://www.accuweather.com/en/weather-news/worlds-largest-wildlife-crossing-officially-opens-in-california/1963658"
+      },
+      {
+       "name": "PetaPixel",
+       "url": "https://petapixel.com/2026/12/03/worlds-largest-wildlife-crossing-opens-above-freeway-in-los-angeles/"
+      }
+     ],
+     "image": {
+      "src": "img/planet-1.jpg",
+      "alt": "A bridge being built over a wide motorway with green hills behind",
+      "caption": "The wildlife crossing over the 101 freeway during construction in April 2025.",
+      "credit": "Photo: AragonChristopherR17Z / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Wildlife_crossing_and_mountains_US_101_April_2025.jpg"
+     }
+    },
+    {
+     "kind": "In brief",
+     "headline": "Clean power keeps growing",
+     "standfirst": "Wind, sun and water now make more electricity than coal.",
+     "mins": 1,
+     "body": [
+      "Talks between countries about climate change ended without a deal this autumn. But there is better news from the power stations.",
+      "Energy researchers at Ember found that in 2025, renewable sources such as wind, solar and water power produced more of the world's electricity than coal for the first time. A record amount of new renewable power was built that year, and reports this month say the growth has continued through 2026."
+     ],
+     "why": "Burning coal releases the gases that heat the planet. Replacing it is one of the most important jobs in slowing climate change.",
+     "word": {
+      "term": "Renewable",
+      "meaning": "Energy from a source that does not run out, such as wind or sunlight."
+     },
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://euronews.com/2026/12/04/renewables-gain-ground-globally-despite-resistance-from-fossil-powered-countries"
+      },
+      {
+       "name": "Pew",
+       "url": "https://www.pew.org/en/research-and-analysis/articles/2026/07/14/renewable-energy-sets-global-record"
+      }
+     ],
+     "image": {
+      "src": "img/planet-2.jpg",
+      "alt": "Wind turbines out at sea under a red sun",
+      "caption": "Burbo Bank offshore wind farm, seen from Crosby beach near Liverpool.",
+      "credit": "Photo: Sudzie / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Burbo_Offshore_Wind_farm,_Crosby.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Body",
+   "color": "sky",
+   "blurb": "Looking after your body and mind",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Flu season is here. Pharmacies can now help",
+     "standfirst": "Children in England who missed the flu vaccine at school can get it free at some chemists.",
+     "mins": 2,
+     "body": [
+      "Flu cases are rising across the UK, as they do most winters. Flu is a virus that spreads easily when people spend more time together indoors. For most children it means a few rough days in bed, but it can make some people seriously ill.",
+      "Health officials are asking families to make sure children have had this year's flu vaccine. For most children it is not an injection. It is a quick spray up the nose.",
+      "There is a new option this winter. Since 1 December, children in England from Reception to Year 11 who missed the vaccine at school can have it free at pharmacies that are taking part.",
+      "Last winter, just over half of primary school children had the vaccine.",
+      "Vaccines are a decision for you and the adults who look after you. There are also simple habits that help everyone: wash your hands with soap, catch coughs and sneezes in a tissue, and get plenty of sleep."
+     ],
+     "why": "When more people are protected, flu finds it harder to spread to those who could become very ill, such as babies and grandparents.",
+     "word": {
+      "term": "Virus",
+      "meaning": "A tiny germ that can only multiply inside living cells and can make you ill."
+     },
+     "fact": "Soap does not just rinse germs away. It breaks many viruses apart.",
+     "sources": [
+      {
+       "name": "GOV.UK",
+       "url": "https://www.gov.uk/government/news/only-around-half-of-primary-school-children-got-their-flu-vaccine-last-year"
+      },
+      {
+       "name": "Tutor2u",
+       "url": "https://www.tutor2u.net/education-and-early-years/blog/in-the-news-teaching-activity-parents-urged-to-vaccinate-children-against-the-flu-7th-dec-2026"
+      }
+     ],
+     "image": {
+      "src": "img/health-1.jpg",
+      "alt": "A child's hands being washed with soap under a tap",
+      "caption": "Washing your hands with soap is one of the simplest ways to stop germs spreading.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "style",
+   "name": "Style & Beauty",
+   "color": "rose",
+   "blurb": "Trends, looks and what is behind them",
+   "articles": [
+    {
+     "kind": "Explainer",
+     "headline": "Does young skin need a ten-step routine? Skin doctors say no",
+     "standfirst": "Skincare sets are near the top of many Christmas lists. Experts say some products are made for much older skin.",
+     "mins": 2,
+     "body": [
+      "Serums, toners, eye creams: skincare videos are everywhere online, and plenty of them are aimed at young people.",
+      "In a survey reported by ITV News in July, 61% of parents said their child aged 8 to 14 uses skincare products. Of those children, one in ten was using anti-ageing creams or serums.",
+      "Skin doctors, called dermatologists, say that is a problem. Anti-ageing products contain strong ingredients such as retinol and acids. On young skin they can cause soreness, allergic reactions and damage to the skin's protective outer layer. The British Association of Dermatologists wants clearer labels so buyers can tell who a product is meant for.",
+      "So what does young skin actually need? According to guidance from the UK's cosmetics industry body, three things: a gentle wash, a light moisturiser and sun cream.",
+      "If something is on your wish list, look at the ingredients with an adult first. A simple routine is not boring. It is what the experts recommend."
+     ],
+     "why": "Adverts and videos are designed to make you want things. Knowing the facts helps you decide for yourself.",
+     "word": {
+      "term": "Dermatologist",
+      "meaning": "A doctor who specialises in skin, hair and nails."
+     },
+     "fact": "Your skin is your body's largest organ.",
+     "sources": [
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-07-17/children-as-young-as-four-using-anti-ageing-skincare-products"
+      },
+      {
+       "name": "STV News",
+       "url": "https://news.stv.tv/scotland/new-guidance-for-parents-over-child-skincare-trend"
+      }
+     ],
+     "image": {
+      "src": "img/style-1.jpg",
+      "alt": "A bottle of face wash, a tube of moisturiser and a bottle of sun cream on a shelf",
+      "caption": "All that young skin needs: a gentle wash, a light moisturiser and sun cream.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "feelgood",
+   "name": "Feel-good",
+   "color": "coral",
+   "blurb": "Kindness, courage and good news",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "A stranger's kindness raises $145,000 for a cinema worker",
+     "standfirst": "Brooklyn Green, 21, saw an 85-year-old still working at her local cinema and decided to help.",
+     "mins": 2,
+     "body": [
+      "Mary Ellen Eron is 85 and works at a cinema in Maryville, in the US state of Tennessee. She has worked in cinemas for 45 years.",
+      "Brooklyn Green, who is 21, noticed her on a visit and wondered whether she would like the chance to retire. She set up an online fundraising page and posted a video about it. She expected a few friends to chip in.",
+      "Instead the video was watched more than 13 million times. More than 7,500 people gave money, and the total passed $145,000, about £108,000.",
+      "Here is the twist. Mary Ellen's manager says she loves her job, and whether she retires is up to her. She has said she wants to use some of the money to help a local family she has been supporting.",
+      "The story began in the summer and is being shared again this month in round-ups of the year's good news."
+     ],
+     "why": "One small idea, shared widely, changed someone's life. And then she chose to pass the kindness on.",
+     "word": {
+      "term": "Fundraiser",
+      "meaning": "A way of collecting money from many people for a good cause."
+     },
+     "fact": "An 80-year-old shop owner in the US also got his stolen van back this month, after two loyal customers tracked it down.",
+     "analysis": "The pound figure is our own estimate, converted from dollars.",
+     "sources": [
+      {
+       "name": "FOX 5 New York",
+       "url": "https://www.fox5ny.com/news/watch-elderly-worker-surprised-145k-after-womans-fundraiser-goes-viral"
+      },
+      {
+       "name": "Good Good Good",
+       "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026"
+      }
+     ],
+     "image": {
+      "src": "img/feelgood-1.jpg",
+      "alt": "The lobby of a small cinema with a popcorn machine and a snack counter",
+      "caption": "A small-town cinema lobby. This is not the cinema in the story.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "funny",
+   "name": "Funny & Odd",
+   "color": "orange",
+   "blurb": "The strange stories that really happened",
+   "articles": [
+    {
+     "kind": "Odd news",
+     "headline": "Library book returned 43 years late, with an excuse",
+     "standfirst": "Plus a kangaroo on the loose in Texas and one very long arm hair.",
+     "mins": 2,
+     "body": [
+      "A library in the US state of Massachusetts has received a book that was due back 43 years ago. It arrived with a note from the borrower explaining the delay: they were, they wrote, a slow reader.",
+      "In Houston, Texas, police were called to a quiet street after a kangaroo named Jack was seen hopping past the houses. Kangaroos live wild in Australia, about 14,000 kilometres away. Jack is a pet who had got out.",
+      "A man in California has a new Guinness World Records title for a single arm hair measuring 8.7 inches. That is 22 centimetres, longer than a pencil.",
+      "And at an airport in North Dakota, staff found a pink toy otter left behind by a passenger. While they search for its owner, they have given the otter a job helping out around the airport."
+     ],
+     "why": "Not all news is serious. Odd stories remind us the world is full of surprises.",
+     "word": {
+      "term": "Overdue",
+      "meaning": "Not returned or done by the time it should have been."
+     },
+     "fact": "Many libraries have scrapped late fines, so being a slow reader need not cost a penny.",
+     "sources": [
+      {
+       "name": "UPI Odd News",
+       "url": "https://www.upi.com/Odd_News/"
+      },
+      {
+       "name": "UPI",
+       "url": "https://www.upi.com/Odd_News/2026/12/07/bismark-airport-pinky-stuffed-otter/8611796668374/"
+      }
+     ],
+     "image": {
+      "src": "img/funny-1.jpg",
+      "alt": "The spines of very old leather-bound books",
+      "caption": "Old library books. Some take longer to come back than others.",
+      "credit": "Photo: Tom Woodward / Wikimedia Commons, CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_books_-_old_textures.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Music & Screen",
+   "color": "indigo",
+   "blurb": "Songs, shows, films and games",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "The race for Christmas number one starts on Friday",
+     "standfirst": "Wham!'s Last Christmas is back at the top of the chart. Can anything beat it?",
+     "mins": 2,
+     "body": [
+      "Every year, one song is crowned the UK's Christmas number one. This year's will be the 75th.",
+      "The race officially starts on Friday 18 December and ends just before midnight on Christmas Eve. The winner will be revealed on BBC Radio 1 on Christmas Day afternoon.",
+      "The song to beat is Last Christmas by Wham!, first released in 1984. It climbed back to number one on 11 December. Its rivals include Stop The Wedding! by Ashe, which reached number one earlier this month.",
+      "Last year Kylie Minogue took the title. And here is a surprise: Mariah Carey's All I Want For Christmas Is You has never been Christmas number one in the UK.",
+      "There is no vote. The chart counts sales and streams. It takes 100 plays on a paid subscription, or 600 plays on a free service with adverts, to equal one sale."
+     ],
+     "why": "The chart is a giant count of what the country is listening to. Every play is a tiny vote.",
+     "word": {
+      "term": "Stream",
+      "meaning": "Playing a song over the internet without downloading it."
+     },
+     "fact": "Last Christmas took 36 years to reach number one for the first time, in January 2021.",
+     "sources": [
+      {
+       "name": "PinkNews",
+       "url": "https://www.thepinknews.com/2026/12/12/last-christmas-uk-number-one-2026/"
+      },
+      {
+       "name": "Official Charts",
+       "url": "https://www.officialcharts.com/songs/wham-last-christmas/news/"
+      }
+     ],
+     "image": {
+      "src": "img/culture-1.jpg",
+      "alt": "Christmas lights shaped like angels above a London street at night",
+      "caption": "Christmas lights over Regent Street in London.",
+      "credit": "Photo: The wub / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Christmas_lights_in_Regent_Street,_London,_2022.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "color": "plum",
+   "blurb": "Reviews and what to read next",
+   "articles": [
+    {
+     "kind": "Review",
+     "headline": "Strike: the football story with a secret in the boot",
+     "standfirst": "Owen is about to join a Premier League academy. Then he finds a note hidden inside his new boots.",
+     "mins": 3,
+     "body": [
+      "Owen's dream is close enough to touch. He and his best friend Teddy have been scouted for a Premier League academy, and his dad has bought him the same boots the top stars wear.",
+      "Then he finds a note tucked inside one of them. We will not spoil what it says, but it sends Owen looking for answers about where his boots came from, and who made them.",
+      "Strike is by Mitch Johnson and came out in June 2026. It follows his first book, Kick, which won a prize for new authors in 2018. Strike is set ten years later, and you do not need to have read Kick first.",
+      "Reviewers have been impressed. The reading charity BookTrust says the story shows some of the ugliness behind the beautiful game and asks hard questions about loyalty, fairness and ambition. A teacher reviewing it for ReadingZone called it every bit as outstanding as Kick.",
+      "There is plenty of football, so fans will feel at home. But the real match is inside Owen's head: what would you give up for the thing you want most?"
+     ],
+     "list": {
+      "title": "Three more to try",
+      "items": [
+       {
+        "head": "Wolf Siren by Beth O'Brien",
+        "text": "Little Red Riding Hood, turned inside out. Red is partially sighted and feels a strange pull towards the forest and its wolves. It won the Carnegie Medal for Writing in June, and young readers voted it their favourite too. Best for age 10 and over."
+       },
+       {
+        "head": "Séamus Almost Famous by Jessica Scott-Whyte",
+        "text": "An adventure with pictures by Becka Moor, chosen by BookTrust as one of its books of the month in August. Good for ages 7 to 11."
+       },
+       {
+        "head": "A Christmas Carol by Charles Dickens",
+        "text": "Grumpy Scrooge, four ghosts and one long night. It was published 183 years ago this Saturday. The old-fashioned words can be tricky, so try it from about age 10, or ask someone to read it aloud."
+       }
+      ]
+     },
+     "why": "A good story lets you try out a hard choice safely, before real life hands you one.",
+     "word": {
+      "term": "Academy",
+      "meaning": "A training school run by a football club for its most promising young players."
+     },
+     "fact": "The first 6,000 copies of A Christmas Carol sold out in five days, by Christmas Eve 1843.",
+     "analysis": "Scoop analysis: this review is built from the publisher's description and published reviews, not from our own reading of the whole book. Age guides come from BookTrust, the publishers and reviewers. Reviewers do not always agree: one young reader found Wolf Siren slow.",
+     "sources": [
+      {
+       "name": "BookTrust",
+       "url": "https://www.booktrust.org.uk/book-recommendations/bookfinder/strike/"
+      },
+      {
+       "name": "ReadingZone",
+       "url": "https://www.readingzone.com/books/strike/"
+      },
+      {
+       "name": "The Carnegies",
+       "url": "https://carnegies.co.uk/the-2026-winners/"
+      },
+      {
+       "name": "BookTrust, August picks",
+       "url": "https://www.booktrust.org.uk/book-recommendations/booklists/best-childrens-books-august-2026/"
+      }
+     ],
+     "image": {
+      "src": "img/books-1.jpg",
+      "alt": "Colourful children's books standing on tables in a small library",
+      "caption": "A children's reading corner at a community library in Uganda.",
+      "credit": "Photo: Vanmulondo / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Children%27s_Reading_Corner_1_at_Busesa_Community_Library,_Busesa,_Bugweri_District.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "philosophy",
+   "name": "Big Questions",
+   "color": "lilac",
+   "blurb": "Philosophy: puzzles with no easy answer",
+   "articles": [
+    {
+     "kind": "Philosophy",
+     "headline": "If you replace every part of a ship, is it still the same ship?",
+     "standfirst": "A 2,000-year-old puzzle that clever people still argue about. There is no answer at the back of the book.",
+     "mins": 3,
+     "body": [
+      "Long ago, the story goes, the people of Athens kept the ship of their hero Theseus in the harbour. They wanted it to last for ever.",
+      "Wood rots. So each time a plank went soft, they swapped it for a new one. Years passed. In the end not one plank of the first ship was left.",
+      "Here is the puzzle. Is the ship in the harbour still the ship of Theseus? The Greek writer Plutarch said the thinkers of Athens could not agree. Some said yes, it is the same ship. Others said no, it is a copy.",
+      "About 1,600 years later the English thinker Thomas Hobbes made it harder. Imagine someone kept every old plank and built them back into a ship. Now there are two ships. Which one is the real one?",
+      "This is not only about boats. Your skin replaces its outer cells every few weeks. Your favourite football club changes every player over the years. A band can swap its singer. Are they still the same?",
+      "Philosophy is the practice of thinking carefully about questions like this. You do not win by finding the answer. You win by giving good reasons, and by listening to someone else's."
+     ],
+     "debate": {
+      "question": "Every plank has been replaced. Is it still the same ship?",
+      "yes": "It has the same name, shape, job and story. A thing is more than its parts.",
+      "no": "Nothing from the first ship is left. It is a new ship that only looks like the old one."
+     },
+     "why": "The same puzzle is behind real questions: is a repaired phone the same phone, and are you the same person you were at age four?",
+     "word": {
+      "term": "Thought experiment",
+      "meaning": "A test you run in your imagination to work out what you really believe."
+     },
+     "fact": "Plutarch wrote the ship puzzle down almost 2,000 years ago, and nobody has settled it since.",
+     "sources": [
+      {
+       "name": "Britannica",
+       "url": "https://www.britannica.com/topic/ship-of-Theseus-philosophy"
+      },
+      {
+       "name": "Stanford Encyclopedia of Philosophy",
+       "url": "https://plato.stanford.edu/entries/identity-time/"
+      }
+     ],
+     "image": {
+      "src": "img/philosophy-1.jpg",
+      "alt": "The wooden deck, planks and oars of a sailing ship",
+      "caption": "Plank by plank: the deck of Saga Oseberg, a modern copy of a Viking ship, in Norway.",
+      "credit": "Photo: Wolfmann / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Saga_Oseberg_Details_Wood_deck_Planks_Gunwale_(reling)_Wrapped-in_sail_on_yard_(r%C3%A5_bom)_Mast_oars_(%C3%A5rer)_Ropes_(tau)_Towards_stern_(akter)_Sunlight_Viking_ship_replica_2012_T%C3%B8nsberg_harbour,_Norway_2019-08-29_05657.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "color": "brick",
+   "blurb": "True stories from the past",
+   "articles": [
+    {
+     "kind": "History",
+     "headline": "The race to the bottom of the world",
+     "standfirst": "On 14 December 1911, exactly 115 years ago this Monday, five Norwegians became the first people to stand at the South Pole.",
+     "mins": 3,
+     "body": [
+      "In 1911 nobody had ever reached the South Pole. It sits in the middle of Antarctica, the coldest, windiest place on Earth. Two teams set out to be first.",
+      "One was led by Roald Amundsen from Norway. The other was led by Robert Falcon Scott from Britain. Amundsen had told the world he was sailing to the North Pole. He kept his real plan secret until his ship, the Fram, was already at sea.",
+      "The teams made different choices. Amundsen's men were expert skiers and used dogs to pull their sledges, as people in the Arctic had done for centuries. Scott's team used ponies and motor sledges, which broke down in the cold, and ended up hauling their own sledges on foot.",
+      "Amundsen and four companions reached the Pole on 14 December 1911. They put up a small tent and the Norwegian flag, and left a letter inside for Scott.",
+      "Scott's team of five arrived on 17 January 1912, about five weeks later, and found the tent waiting. They were exhausted, and they did not survive the journey home. Their diaries were found later, which is how we know their story.",
+      "Both men are remembered. The science station at the South Pole today is named after the two of them: Amundsen-Scott."
+     ],
+     "why": "Good planning and learning from people who know the land beat bravery alone. That is still true for explorers and scientists today.",
+     "word": {
+      "term": "Expedition",
+      "meaning": "A long, planned journey to explore a place or find something out."
+     },
+     "fact": "Amundsen's whole trip to the Pole and back took 99 days and covered about 3,000 kilometres.",
+     "sources": [
+      {
+       "name": "Britannica",
+       "url": "https://www.britannica.com/biography/Roald-Amundsen"
+      },
+      {
+       "name": "Fram Museum",
+       "url": "https://frammuseum.no/"
+      },
+      {
+       "name": "Britannica: Robert Falcon Scott",
+       "url": "https://www.britannica.com/biography/Robert-Falcon-Scott"
+      }
+     ],
+     "image": {
+      "src": "img/history-1.jpg",
+      "alt": "Four men in thick fur clothing looking at a small tent with a flag on top, on flat snow",
+      "caption": "Amundsen's team at their tent at the South Pole in December 1911. The photo was taken by team member Olav Bjaaland.",
+      "credit": "Photo: Olav Bjaaland / Wikimedia Commons, Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Aan_de_Zuidpool_-_p1913-160.jpg",
+      "pos": "70% 50%"
+     }
+    }
+   ]
+  },
+  {
+   "id": "onthisday",
+   "name": "On This Day",
+   "color": "aqua",
+   "blurb": "Odd and amazing things that happened this week",
+   "articles": [
+    {
+     "kind": "This week in history",
+     "headline": "A 12-second flight, a fake fossil and a very wonky tower",
+     "standfirst": "One strange or surprising thing for every day of this week, from Monday 14 to Sunday 20 December.",
+     "mins": 3,
+     "body": [
+      "Every date on the calendar has a story hiding in it. Here are seven, one for each day this week. Which one would you most like to have seen?"
+     ],
+     "list": {
+      "title": "Seven days, seven stories",
+      "items": [
+       {
+        "head": "Monday 14 December 1972: last steps on the Moon",
+        "text": "Astronauts Gene Cernan and Harrison Schmitt blasted off from the Moon at the end of the Apollo 17 mission. Nobody has walked there since."
+       },
+       {
+        "head": "Tuesday 15 December 2001: the Leaning Tower reopens",
+        "text": "The Leaning Tower of Pisa in Italy opened again after 11 years of repairs. Engineers pulled it about 45 centimetres straighter, on purpose. They left the rest of the lean so it would stay famous."
+       },
+       {
+        "head": "Wednesday 16 December 1773: the world's biggest cup of tea",
+        "text": "At the Boston Tea Party, American protesters tipped 342 chests of British tea into the harbour. They were angry about a tax they had no say in."
+       },
+       {
+        "head": "Thursday 17 December 1903: the first aeroplane flight",
+        "text": "Orville Wright flew for 12 seconds at Kitty Hawk in the United States. The flight covered 37 metres, which is shorter than the wings of a modern jumbo jet."
+       },
+       {
+        "head": "Friday 18 December 1912: the fossil that fooled everyone",
+        "text": "Scientists in London were shown Piltdown Man, said to be an ancient human found in Sussex. It took 41 years to prove it was a fake: a human skull with an orangutan's jaw."
+       },
+       {
+        "head": "Saturday 19 December 1843: a ghost story goes on sale",
+        "text": "A Christmas Carol by Charles Dickens was published. Every copy was sold by Christmas Eve."
+       },
+       {
+        "head": "Sunday 20 December 1803: a country doubles in size",
+        "text": "France handed over a huge piece of North America that the United States had bought for 15 million dollars. It roughly doubled the size of the country overnight."
+       }
+      ]
+     },
+     "why": "History is not just kings and wars. It is also 12 brave seconds, a wonky tower and a very good hoax.",
+     "word": {
+      "term": "Hoax",
+      "meaning": "A trick made to fool people into believing something that is not true."
+     },
+     "fact": "The first aeroplane flight in 1903 was shorter than the wingspan of a modern jumbo jet.",
+     "sources": [
+      {
+       "name": "NASA: Apollo 17",
+       "url": "https://www.nasa.gov/mission/apollo-17/"
+      },
+      {
+       "name": "Britannica: Wright brothers",
+       "url": "https://www.britannica.com/biography/Wright-brothers"
+      },
+      {
+       "name": "Natural History Museum: Piltdown Man",
+       "url": "https://www.nhm.ac.uk/discover/piltdown-man.html"
+      },
+      {
+       "name": "Britannica: Boston Tea Party",
+       "url": "https://www.britannica.com/event/Boston-Tea-Party"
+      }
+     ],
+     "image": {
+      "src": "img/onthisday-1.jpg",
+      "alt": "An early aeroplane with two wings just above the sand, a man running beside it",
+      "caption": "The first flight, 17 December 1903. Orville Wright is at the controls and his brother Wilbur runs alongside.",
+      "credit": "Photo: John T. Daniels / Wikimedia Commons, Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "experiments",
+   "name": "Experiments",
+   "color": "lime",
+   "blurb": "Science you can try at home",
+   "articles": [
+    {
+     "kind": "Try it",
+     "headline": "Make pepper run away with one touch",
+     "standfirst": "A 2-minute experiment with things from the kitchen. It shows the invisible skin on top of water.",
+     "mins": 2,
+     "body": [
+      "You need: a wide bowl or plate, water, ground black pepper and a drop of washing-up liquid. Ask an adult before you raid the kitchen.",
+      "Before you start, make a guess. Scientists call this a prediction. What do you think will happen when soap touches the water?"
+     ],
+     "list": {
+      "title": "What to do",
+      "items": [
+       {
+        "head": "Fill the bowl",
+        "text": "Pour in water about as deep as your thumb is wide. Let it settle until it is still."
+       },
+       {
+        "head": "Add the pepper",
+        "text": "Sprinkle pepper evenly over the top. Notice that it floats."
+       },
+       {
+        "head": "Test a clean finger",
+        "text": "Dip a fingertip into the middle. Not much happens. This is your comparison, so you know the soap is what makes the difference."
+       },
+       {
+        "head": "Add the soap",
+        "text": "Put a tiny drop of washing-up liquid on your fingertip and touch the middle of the water again."
+       },
+       {
+        "head": "Watch",
+        "text": "The pepper shoots to the edges in less than a second."
+       }
+      ]
+     },
+     "why": "Water molecules cling to each other, and at the top they form a stretchy layer called surface tension. Pepper is light enough to sit on it. Soap breaks that layer where you touch. The water around the edge is still pulling, so it drags the surface, and the pepper, outwards.",
+     "word": {
+      "term": "Surface tension",
+      "meaning": "The way the top of a liquid acts like a thin, stretchy skin."
+     },
+     "fact": "Insects called pond skaters walk on water using surface tension. They are too light to break through.",
+     "analysis": "Safety: do not taste the water, keep pepper away from your eyes and wash your hands afterwards. To do it again you need fresh water in a clean bowl, because the soap stays behind.",
+     "sources": [
+      {
+       "name": "Britannica: surface tension",
+       "url": "https://www.britannica.com/science/surface-tension"
+      },
+      {
+       "name": "Royal Institution: ExpeRimental",
+       "url": "https://www.rigb.org/learning/activities-and-resources"
+      }
+     ],
+     "image": {
+      "src": "img/experiments-1.jpg",
+      "alt": "A fingertip touching the middle of a bowl of water, with black pepper pushed out to the edge",
+      "caption": "One soapy touch and the pepper races to the edge of the bowl.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "On what date does the government want the under-16 social media ban to begin?",
+   "options": [
+    "1 January 2027",
+    "26 May 2027",
+    "1 September 2027"
+   ],
+   "answer": 1,
+   "topic": "uk"
+  },
+  {
+   "q": "What did the Hera spacecraft do for the first time?",
+   "options": [
+    "Landed on the Moon",
+    "Changed course without help from Earth",
+    "Sent back a photo of Mars"
+   ],
+   "answer": 1,
+   "topic": "science"
+  },
+  {
+   "q": "How many lanes of traffic does the new wildlife bridge in California cross?",
+   "options": [
+    "Four",
+    "Six",
+    "Ten"
+   ],
+   "answer": 2,
+   "topic": "planet"
+  },
+  {
+   "q": "Who came second in Sports Personality of the Year?",
+   "options": [
+    "Amy Hunt",
+    "Matt Weston",
+    "Katie Taylor"
+   ],
+   "answer": 0,
+   "topic": "sport"
+  },
+  {
+   "q": "UK prices rose by how much in the year to October?",
+   "options": [
+    "1.6%",
+    "3.6%",
+    "6.3%"
+   ],
+   "answer": 1,
+   "topic": "money"
+  },
+  {
+   "q": "How late was the library book returned in Massachusetts?",
+   "options": [
+    "4 years",
+    "43 years",
+    "430 years"
+   ],
+   "answer": 1,
+   "topic": "funny"
+  },
+  {
+   "q": "Who led the first team to reach the South Pole?",
+   "options": [
+    "Robert Falcon Scott",
+    "Roald Amundsen",
+    "Ernest Shackleton"
+   ],
+   "answer": 1,
+   "topic": "history"
+  },
+  {
+   "q": "How long did the first aeroplane flight last in 1903?",
+   "options": [
+    "12 seconds",
+    "12 minutes",
+    "2 hours"
+   ],
+   "answer": 0,
+   "topic": "onthisday"
+  }
+ ],
+ "games": {
+  "word": {
+   "answer": "ORBIT",
+   "hint": "Science & Space: the path a spacecraft or a planet follows."
+  },
+  "sudoku": {
+   "easy": {
+    "n": 4,
+    "bh": 2,
+    "bw": 2,
+    "puzzle": "2040301000010200",
+    "solution": "2143341243211234"
+   },
+   "tricky": {
+    "n": 6,
+    "bh": 2,
+    "bw": 3,
+    "puzzle": "320000001300002600006250500002064030",
+    "solution": "325146641325452613136254513462264531"
+   }
+  },
+  "cross": {
+   "rows": 10,
+   "cols": 8,
+   "words": [
+    {
+     "answer": "WOLF",
+     "clue": "___ Siren, winner of the Carnegie Medal",
+     "r": 1,
+     "c": 2,
+     "d": "a",
+     "n": 2
+    },
+    {
+     "answer": "AMUNDSEN",
+     "clue": "First person to lead a team to the South Pole",
+     "r": 3,
+     "c": 0,
+     "d": "a",
+     "n": 5
+    },
+    {
+     "answer": "SHIP",
+     "clue": "The puzzle of Theseus is about one of these",
+     "r": 6,
+     "c": 2,
+     "d": "a",
+     "n": 7
+    },
+    {
+     "answer": "TEA",
+     "clue": "342 chests of this went into Boston harbour",
+     "r": 9,
+     "c": 1,
+     "d": "a",
+     "n": 9
+    },
+    {
+     "answer": "MOON",
+     "clue": "Nobody has walked here since 1972",
+     "r": 0,
+     "c": 3,
+     "d": "d",
+     "n": 1
+    },
+    {
+     "answer": "KANE",
+     "clue": "Harry ___, Sports Personality of the Year",
+     "r": 1,
+     "c": 7,
+     "d": "d",
+     "n": 3
+    },
+    {
+     "answer": "CAROL",
+     "clue": "A Christmas ___ by Charles Dickens",
+     "r": 2,
+     "c": 0,
+     "d": "d",
+     "n": 4
+    },
+    {
+     "answer": "SOAP",
+     "clue": "It breaks the stretchy skin on water",
+     "r": 3,
+     "c": 5,
+     "d": "d",
+     "n": 6
+    },
+    {
+     "answer": "HERA",
+     "clue": "The spacecraft that steered itself",
+     "r": 6,
+     "c": 3,
+     "d": "d",
+     "n": 8
+    }
+   ]
+  },
+  "mystery": {
+   "title": "The case of the missing mince pie",
+   "intro": "The last mince pie has vanished from the kitchen. Three people were in the house. Use the clues to work out where each person was and what they were carrying. Whoever was in the kitchen took the pie.",
+   "suspects": [
+    "Maya",
+    "Leo",
+    "Gran"
+   ],
+   "cats": [
+    {
+     "id": "place",
+     "label": "Was in the",
+     "options": [
+      "kitchen",
+      "garden",
+      "attic"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Was carrying a",
+     "options": [
+      "torch",
+      "book",
+      "scarf"
+     ]
+    }
+   ],
+   "clues": [
+    "The person in the attic was carrying the torch.",
+    "Maya was not carrying the book.",
+    "Gran was carrying the scarf.",
+    "The person with the book was outside in the garden."
+   ],
+   "question": "Who took the mince pie?",
+   "reveal": "Gran was in the kitchen all along, scarf on, pie in hand. She says it was 'quality control'.",
+   "solution": {
+    "Maya": {
+     "place": "attic",
+     "item": "torch"
+    },
+    "Leo": {
+     "place": "garden",
+     "item": "book"
+    },
+    "Gran": {
+     "place": "kitchen",
+     "item": "scarf"
+    }
+   },
+   "answer": "Gran"
+  }
+ }
+}
