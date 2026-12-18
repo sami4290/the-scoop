@@ -30,12 +30,34 @@
   function hidden(){try{return Date.now()-(+localStorage.getItem(KEY)||0)<14*864e5}catch(e){return false}}
   function hide(){try{localStorage.setItem(KEY,Date.now())}catch(e){}}
   var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+
+  // New-issue notifications: off until the reader taps Yes. Nothing personal is sent.
+  var PUSH_FN='https://hoxkqtlnladtcjimuqqd.supabase.co/functions/v1/push', PUSH_KEY='BHJ4V03jlM3DWzPanjWi7x07MnzHuhUs9yhhQ2tXvTGlNtbH_OpFHtg7WLcBqzgdd-zufZabpLssZVvtkVXBOA4', NKEY='scoop-notify-hidden';
+  function b64(k){var p='='.repeat((4-k.length%4)%4), r=atob((k+p).replace(/-/g,'+').replace(/_/g,'/')), o=new Uint8Array(r.length); for(var i=0;i<r.length;i++) o[i]=r.charCodeAt(i); return o}
+  function save(s){return fetch(PUSH_FN,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'subscribe',sub:s.toJSON()})})}
+  function subscribe(){
+    return navigator.serviceWorker.ready.then(function(r){return r.pushManager.getSubscription().then(function(s){return s||r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(PUSH_KEY)})})}).then(save);
+  }
+  var canPush='PushManager' in window&&'Notification' in window&&(!ios||standalone);
+  if(canPush&&Notification.permission==='granted') subscribe().catch(function(){});
+  if(canPush&&Notification.permission==='default') setTimeout(function(){
+    var h=0; try{h=Date.now()-(+localStorage.getItem(NKEY)||0)<7*864e5}catch(e){}
+    if(h||el) return;
+    bar('\ud83d\udd14 Want a ping when a new Scoop is out?','Yes please',function(){
+      close();
+      Notification.requestPermission().then(function(p){
+        if(p!=='granted') return;
+        subscribe().then(function(){bar('\u2705 Done! We\'ll tell you when the next issue is out.',null,null)}).catch(function(){bar('Sorry, that didn\'t work. Please try again later.',null,null)});
+      });
+    },function(){try{localStorage.setItem(NKEY,Date.now())}catch(e){}});
+  },standalone?2500:6000);
+
   if(standalone||hidden()) return;
   addEventListener('beforeinstallprompt',function(e){
     e.preventDefault();
     bar('Get The Scoop as an app','Add',function(){close(); e.prompt(); e.userChoice.then(function(c){if(c.outcome!=='accepted') hide()})},hide);
   });
   addEventListener('appinstalled',function(){close()});
-  var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
   if(ios) setTimeout(function(){bar('Get The Scoop as an app: tap Share, then Add to Home Screen.',null,null,hide)},2500);
 })();

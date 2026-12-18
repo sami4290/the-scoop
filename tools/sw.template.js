@@ -18,3 +18,17 @@ self.addEventListener('fetch',e=>{
     return hit||fetch(r);
   }));
 });
+
+// New-issue notifications (opt-in). The server sends one only when a new issue goes live.
+const PUSH_FN='https://hoxkqtlnladtcjimuqqd.supabase.co/functions/v1/push', PUSH_KEY='BHJ4V03jlM3DWzPanjWi7x07MnzHuhUs9yhhQ2tXvTGlNtbH_OpFHtg7WLcBqzgdd-zufZabpLssZVvtkVXBOA4';
+self.addEventListener('push',e=>{
+  let d={}; try{d=e.data.json()}catch(x){}
+  e.waitUntil(self.registration.showNotification(d.title||'The Scoop',{body:d.body||'A new Scoop is out!',icon:'icons/icon-192.png',badge:'icons/icon-192.png',tag:d.tag||'scoop',data:{url:d.url||'./'}}));
+});
+self.addEventListener('notificationclick',e=>{
+  e.notification.close();
+  e.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{for(const c of l){if('focus' in c) return c.focus()} return clients.openWindow(e.notification.data&&e.notification.data.url||'./')}));
+});
+self.addEventListener('pushsubscriptionchange',e=>{
+  e.waitUntil(self.registration.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:PUSH_KEY}).then(s=>fetch(PUSH_FN,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'subscribe',sub:s.toJSON()})})).catch(()=>{}));
+});
