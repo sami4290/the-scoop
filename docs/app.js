@@ -6,21 +6,28 @@
   ['pointerdown','keydown'].forEach(function(n){addEventListener(n,function(){touched=true},{passive:true})});
   navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(reg){
     function check(){ reg.update().catch(function(){}); fresh(reg); }
-    document.addEventListener('visibilitychange',function(){ if(!document.hidden) check(); });
+    // Coming back to the app counts as opening it again, so a stale page may be swapped straight away.
+    document.addEventListener('visibilitychange',function(){ if(document.hidden){ touched=false; shownAt=Date.now(); } else check(); });
     addEventListener('online',check); setInterval(check,3600000); fresh(reg);
   }).catch(function(){});
 
   // Safety net: if this device is still showing an older issue than the live site, and the normal
   // update has not arrived after a minute, throw away the saved copy and load the live one.
-  var busy=false;
+  var busy=false, mine=null;
   function txt(u,o){ return fetch(u,o).then(function(r){ if(!r.ok) throw 0; return r.text(); }); }
+  txt('issue.json').then(function(t){ mine=t; }).catch(function(){});  // the issue this page is showing
   function reset(reg){
     Promise.all([reg.unregister(),caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('scoop-')===0&&k!=='scoop-fonts'}).map(function(k){return caches.delete(k)}))})]).then(reload,reload);
   }
   function fresh(reg){
     if(busy||!navigator.onLine) return; busy=true;
     Promise.all([txt('issue.json'),txt('issue.json?live='+Date.now(),{cache:'no-store'})]).then(function(x){
-      if(x[0]===x[1]){ busy=false; return; }
+      if(x[0]===x[1]){
+        busy=false;
+        // The saved copy is already up to date. If this open page is older (an update arrived while it stayed open), refresh it.
+        if(mine!==null&&mine!==x[1]){ if(document.hidden||!touched) reload(); else bar('A fresh Scoop is ready!','Open it',reload); }
+        return;
+      }
       reg.update().catch(function(){});
       setTimeout(function(){
         txt('issue.json').then(function(now){
