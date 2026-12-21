@@ -113,6 +113,59 @@
       "credit": "Illustration made with AI",
       "ai": true
      }
+    },
+    {
+     "headline": "Iran, Lebanon and Gaza: what is happening in the Middle East",
+     "kind": "Explainer",
+     "mins": 3,
+     "standfirst": "Three places where families are living through hard times, and why people's rights matter in all of them.",
+     "body": [
+      "The Middle East is where Asia, Africa and Europe meet. This year has been very hard there, and the people who suffer most are ordinary families who did not choose any of the fighting.",
+      "Iran: The USA and Israel have been at war with Iran since February. The US Navy is now blocking Iran's southern ports, and this week Iran attacked more oil tankers in the seas nearby. Inside Iran, gas and power shortages mean cold homes and shut businesses this winter. Talks to end the war have stalled. Many Iranians have also spent years speaking up peacefully for more freedom from their own government, especially for women and girls.",
+      "Lebanon: Israel and Lebanon fought a war this spring. A ceasefire began in April, but Israeli air strikes have carried on and Israeli troops still hold parts of southern Lebanon. This month, big protests have filled the streets of Beirut in an argument over the armed group Hezbollah. The United Nations has agreed that its peacekeepers will leave Lebanon.",
+      "Gaza: A ceasefire is supposed to be in place, but Israeli strikes are still killing people. Aid groups say food and medicine are still being held up, with only one crossing open for aid lorries. Israel has a new prime minister, Gadi Eisenkot, who says Hamas must give up its weapons.",
+      "Almost every country in the world has signed up to rules that say no country may invade another, and that everyone has the right to be safe, to speak up and to have a say in how they are governed. People stand up for those rights in many ways: by protesting peacefully, by telling the truth about what is happening, and by helping each other."
+     ],
+     "why": "When people lose their homes, their safety or their freedom, it matters to everyone. Knowing what is really happening is the first step to standing up for what is fair.",
+     "word": {
+      "term": "Ceasefire",
+      "meaning": "An agreement to stop fighting. It is not the same as peace, and it only works if every side keeps it."
+     },
+     "fact": "Lebanon's flag has a green cedar tree in the middle. Cedars of Lebanon can live for more than 1,000 years.",
+     "analysis": "Scoop analysis: we tell this story from the side of ordinary people and their rights. Where the sides disagree about what happened, we say who says what.",
+     "sources": [
+      {
+       "name": "The Washington Post",
+       "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
+      },
+      {
+       "name": "Al Jazeera: Iran and the blockade",
+       "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+      },
+      {
+       "name": "Al Jazeera: Lebanon protests",
+       "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread"
+      },
+      {
+       "name": "Wikipedia: 2026 Lebanon war",
+       "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+      },
+      {
+       "name": "Al Jazeera: Gaza",
+       "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+      },
+      {
+       "name": "The Times of Israel, 18 December",
+       "url": "https://www.timesofisrael.com/liveblog-december-18-2026/"
+      }
+     ],
+     "image": {
+      "src": "img/world-3.jpg",
+      "alt": "A cedar tree and an olive tree on a hillside at sunrise, with a white dove flying above",
+      "caption": "The cedar is Lebanon's national tree, and olive branches and doves are old signs of peace. This is an illustration, not a real place.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
     }
    ]
   },
@@ -406,6 +459,369 @@
       "src": "img/sport-1.jpg",
       "alt": "A dartboard with three darts in the bullseye under bright stage lights",
       "caption": "Darts fans pack Alexandra Palace every Christmas for the world championship.",
+      "credit": "Illustration made with AI",
+      "ai": true
+     }
+    },
+    {
+     "headline": "Arsenal stay top after a thriller against Manchester United",
+     "kind": "Round-up",
+     "mins": 3,
+     "standfirst": "Your weekly Premier League page: the weekend's scores, the full table and the games coming up.",
+     "body": [
+      "Leaders Arsenal beat Manchester United 3–2 on Sunday in the game of the weekend. Arsenal are now six points clear at the top, while United are bottom of the table.",
+      "Brighton beat Ipswich 4–0 to climb to third, Liverpool beat Tottenham 2–1, and Manchester City stayed second after a 2–1 win over Hull City.",
+      "Newcastle won 4–1 away at Brentford, Leeds beat Fulham 3–0 and Nottingham Forest edged Everton 2–1. Sunderland and Crystal Palace drew 2–2, and Bournemouth and Coventry drew 1–1.",
+      "Chelsea play Aston Villa tonight (Monday) at 8pm, so that result will be in next week's table. Boxing Day brings seven games, starting with Aston Villa against Leeds at 12:30pm."
+     ],
+     "league": {
+      "title": "Premier League 2026–27",
+      "asOf": "Table after the games up to Sunday 20 December 2026. Chelsea and Aston Villa have played one game fewer. Kick-off times can still change.",
+      "results": [
+       {
+        "home": "Leeds United",
+        "hg": 3,
+        "away": "Fulham",
+        "ag": 0
+       },
+       {
+        "home": "Brighton & Hove Albion",
+        "hg": 4,
+        "away": "Ipswich Town",
+        "ag": 0
+       },
+       {
+        "home": "Nottingham Forest",
+        "hg": 2,
+        "away": "Everton",
+        "ag": 1
+       },
+       {
+        "home": "Brentford",
+        "hg": 1,
+        "away": "Newcastle United",
+        "ag": 4
+       },
+       {
+        "home": "Manchester City",
+        "hg": 2,
+        "away": "Hull City",
+        "ag": 1
+       },
+       {
+        "home": "Sunderland",
+        "hg": 2,
+        "away": "Crystal Palace",
+        "ag": 2
+       },
+       {
+        "home": "Bournemouth",
+        "hg": 1,
+        "away": "Coventry City",
+        "ag": 1
+       },
+       {
+        "home": "Liverpool",
+        "hg": 2,
+        "away": "Tottenham Hotspur",
+        "ag": 1
+       },
+       {
+        "home": "Arsenal",
+        "hg": 3,
+        "away": "Manchester United",
+        "ag": 2
+       }
+      ],
+      "table": [
+       {
+        "pos": 1,
+        "team": "Arsenal",
+        "p": 16,
+        "w": 11,
+        "d": 4,
+        "l": 1,
+        "gd": 14,
+        "pts": 37
+       },
+       {
+        "pos": 2,
+        "team": "Manchester City",
+        "p": 16,
+        "w": 9,
+        "d": 4,
+        "l": 3,
+        "gd": 11,
+        "pts": 31
+       },
+       {
+        "pos": 3,
+        "team": "Brighton & Hove Albion",
+        "p": 16,
+        "w": 9,
+        "d": 3,
+        "l": 4,
+        "gd": 21,
+        "pts": 30
+       },
+       {
+        "pos": 4,
+        "team": "Liverpool",
+        "p": 16,
+        "w": 8,
+        "d": 5,
+        "l": 3,
+        "gd": 7,
+        "pts": 29
+       },
+       {
+        "pos": 5,
+        "team": "Leeds United",
+        "p": 16,
+        "w": 7,
+        "d": 6,
+        "l": 3,
+        "gd": 10,
+        "pts": 27
+       },
+       {
+        "pos": 6,
+        "team": "Brentford",
+        "p": 16,
+        "w": 6,
+        "d": 7,
+        "l": 3,
+        "gd": 12,
+        "pts": 25
+       },
+       {
+        "pos": 7,
+        "team": "Newcastle United",
+        "p": 16,
+        "w": 7,
+        "d": 4,
+        "l": 5,
+        "gd": 4,
+        "pts": 25
+       },
+       {
+        "pos": 8,
+        "team": "Hull City",
+        "p": 16,
+        "w": 6,
+        "d": 6,
+        "l": 4,
+        "gd": 6,
+        "pts": 24
+       },
+       {
+        "pos": 9,
+        "team": "Chelsea",
+        "p": 15,
+        "w": 7,
+        "d": 2,
+        "l": 6,
+        "gd": 3,
+        "pts": 23
+       },
+       {
+        "pos": 10,
+        "team": "Bournemouth",
+        "p": 16,
+        "w": 6,
+        "d": 5,
+        "l": 5,
+        "gd": 0,
+        "pts": 23
+       },
+       {
+        "pos": 11,
+        "team": "Aston Villa",
+        "p": 15,
+        "w": 5,
+        "d": 7,
+        "l": 3,
+        "gd": 4,
+        "pts": 22
+       },
+       {
+        "pos": 12,
+        "team": "Tottenham Hotspur",
+        "p": 16,
+        "w": 5,
+        "d": 5,
+        "l": 6,
+        "gd": 0,
+        "pts": 20
+       },
+       {
+        "pos": 13,
+        "team": "Nottingham Forest",
+        "p": 16,
+        "w": 4,
+        "d": 6,
+        "l": 6,
+        "gd": -4,
+        "pts": 18
+       },
+       {
+        "pos": 14,
+        "team": "Everton",
+        "p": 16,
+        "w": 4,
+        "d": 6,
+        "l": 6,
+        "gd": -5,
+        "pts": 18
+       },
+       {
+        "pos": 15,
+        "team": "Coventry City",
+        "p": 16,
+        "w": 5,
+        "d": 1,
+        "l": 10,
+        "gd": -17,
+        "pts": 16
+       },
+       {
+        "pos": 16,
+        "team": "Sunderland",
+        "p": 16,
+        "w": 3,
+        "d": 5,
+        "l": 8,
+        "gd": -11,
+        "pts": 14
+       },
+       {
+        "pos": 17,
+        "team": "Fulham",
+        "p": 16,
+        "w": 2,
+        "d": 7,
+        "l": 7,
+        "gd": -8,
+        "pts": 13
+       },
+       {
+        "pos": 18,
+        "team": "Crystal Palace",
+        "p": 16,
+        "w": 3,
+        "d": 3,
+        "l": 10,
+        "gd": -16,
+        "pts": 12
+       },
+       {
+        "pos": 19,
+        "team": "Ipswich Town",
+        "p": 16,
+        "w": 3,
+        "d": 3,
+        "l": 10,
+        "gd": -17,
+        "pts": 12
+       },
+       {
+        "pos": 20,
+        "team": "Manchester United",
+        "p": 16,
+        "w": 2,
+        "d": 5,
+        "l": 9,
+        "gd": -14,
+        "pts": 11
+       }
+      ],
+      "fixtures": [
+       {
+        "day": "Sat 26 Dec",
+        "time": "12:30",
+        "home": "Aston Villa",
+        "away": "Leeds United"
+       },
+       {
+        "day": "Sat 26 Dec",
+        "time": "15:00",
+        "home": "Everton",
+        "away": "Sunderland"
+       },
+       {
+        "day": "Sat 26 Dec",
+        "time": "15:00",
+        "home": "Fulham",
+        "away": "Brighton & Hove Albion"
+       },
+       {
+        "day": "Sat 26 Dec",
+        "time": "15:00",
+        "home": "Tottenham Hotspur",
+        "away": "Bournemouth"
+       },
+       {
+        "day": "Sat 26 Dec",
+        "time": "15:00",
+        "home": "Ipswich Town",
+        "away": "Brentford"
+       },
+       {
+        "day": "Sat 26 Dec",
+        "time": "17:30",
+        "home": "Hull City",
+        "away": "Liverpool"
+       },
+       {
+        "day": "Sat 26 Dec",
+        "time": "20:00",
+        "home": "Newcastle United",
+        "away": "Manchester City"
+       },
+       {
+        "day": "Sun 27 Dec",
+        "time": "14:00",
+        "home": "Coventry City",
+        "away": "Chelsea"
+       },
+       {
+        "day": "Sun 27 Dec",
+        "time": "16:30",
+        "home": "Manchester United",
+        "away": "Nottingham Forest"
+       },
+       {
+        "day": "Sun 27 Dec",
+        "time": "19:00",
+        "home": "Crystal Palace",
+        "away": "Arsenal"
+       }
+      ]
+     },
+     "fact": "Football on Boxing Day is an old tradition in England. League games have been played on 26 December for more than 100 years.",
+     "analysis": "Scoop analysis: we worked out the table ourselves from every result listed on the season's Wikipedia page, and checked the top of it against a news report.",
+     "sources": [
+      {
+       "name": "Wikipedia: 2026–27 Premier League",
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
+      },
+      {
+       "name": "Premier League: festive fixtures",
+       "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      },
+      {
+       "name": "Sports Illustrated: Christmas schedule",
+       "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+      },
+      {
+       "name": "KhelNow: updated table",
+       "url": "https://khelnow.com/football/premier-league-updated-points-table-arsenal-vs-manchester-united-202612"
+      }
+     ],
+     "image": {
+      "src": "img/sport-2.jpg",
+      "alt": "A football on the centre spot of a frosty floodlit pitch at night",
+      "caption": "Boxing Day brings seven Premier League games.",
       "credit": "Illustration made with AI",
       "ai": true
      }

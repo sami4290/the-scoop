@@ -301,6 +301,28 @@ a.pop:active,.btn:active,button.pop:active,.iconbtn:active{transform:translate(3
 .rb{border:var(--b);background:#fff;border-radius:16px;padding:8px 12px 6px;min-width:76px;display:flex;flex-direction:column;align-items:center;font-weight:700;font-size:14.5px;line-height:1.2}
 .rb i{font-style:normal;font-size:32px;line-height:1.15}
 .rb[aria-pressed="true"]{background:var(--yellow);box-shadow:3px 3px 0 var(--ink);animation:pop .3s ease}
+.lg{margin-top:28px}
+.lg h2{font-size:clamp(26px,4.4vw,34px);margin-bottom:6px}
+.lg .asof{margin:0 0 14px;font-size:15px;color:var(--soft)}
+.lg h3{font-family:var(--head);font-weight:800;font-size:22px;margin:22px 0 10px}
+.lg .card{background:var(--surface);color:var(--ink);border:var(--b);border-radius:var(--r);box-shadow:var(--pop);padding:6px 0;overflow-x:auto}
+.lg table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.3;font-variant-numeric:tabular-nums}
+.lg th,.lg td{padding:7px 8px;text-align:center;white-space:nowrap}
+.lg th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--soft)}
+.lg td.tm,.lg th.tm{text-align:left;white-space:normal;min-width:9em}
+.lg td.pts{font-weight:800}
+.lg tr+tr td{border-top:1px solid var(--line)}
+.lg tr.top td:first-child{box-shadow:inset 5px 0 0 #2BB673}
+.lg tr.bot td:first-child{box-shadow:inset 5px 0 0 #E5484D}
+.lg .key{font-size:14px;color:var(--soft);margin:10px 0 0}
+.lg .key i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin:0 4px 0 10px}
+.lg ul{list-style:none;margin:0;padding:0}
+.lg li{display:flex;align-items:center;gap:8px;padding:9px 14px;font-size:16px}
+.lg li+li{border-top:1px solid var(--line)}
+.lg li .d{flex:none;width:6.2em;font-size:14px;color:var(--soft)}
+.lg li .h{flex:1;text-align:right}.lg li .a{flex:1}
+.lg li .s{flex:none;min-width:3.4em;text-align:center;font-weight:800;background:var(--c);border:2px solid var(--ink);border-radius:8px;padding:1px 6px}
+@media (max-width:520px){.lg .hm{display:none}.lg li .d{width:4.6em}}
 .note{margin:18px 0 0;font-size:16px;line-height:1.45;color:var(--soft);border-left:5px solid var(--yellow);padding-left:12px;max-width:70ch}
 .sources{margin:14px 0 0;font-size:15px;color:var(--soft)}
 .tick.wait{background:#fff;color:var(--soft)}.tick.wait span{visibility:hidden}
@@ -551,13 +573,20 @@ footer p{margin:0 0 6px;max-width:75ch}
       }).join('')+'</div>'+foot()+'</main>'+nav('topics');
     app.innerHTML=h; document.title='My topics · The Scoop';
   }
+  function leagueHTML(L){
+    var n=(L.table||[]).length, h='<section class="lg"><h2><mark>'+esc(L.title||'Premier League')+'</mark></h2>'+(L.asOf?'<p class="asof">'+esc(L.asOf)+'</p>':'');
+    if(L.results&&L.results.length) h+='<h3>⚽ Weekend scores</h3><div class="card pop"><ul>'+L.results.map(function(m){return '<li>'+(m.day?'<span class="d">'+esc(m.day)+'</span>':'')+'<span class="h">'+esc(m.home)+'</span><span class="s">'+esc(m.hg)+'–'+esc(m.ag)+'</span><span class="a">'+esc(m.away)+'</span></li>'}).join('')+'</ul></div>';
+    if(n) h+='<h3>📊 The table</h3><div class="card pop"><table><thead><tr><th>#</th><th class="tm">Team</th><th>P</th><th class="hm">W</th><th class="hm">D</th><th class="hm">L</th><th>GD</th><th>Pts</th></tr></thead><tbody>'+L.table.map(function(r,i){var p=r.pos||i+1;return '<tr class="'+(p<=4?'top':p>n-3?'bot':'')+'"><td>'+esc(p)+'</td><td class="tm">'+esc(r.team)+'</td><td>'+esc(r.p)+'</td><td class="hm">'+esc(r.w)+'</td><td class="hm">'+esc(r.d)+'</td><td class="hm">'+esc(r.l)+'</td><td>'+(r.gd>0?'+':'')+esc(r.gd)+'</td><td class="pts">'+esc(r.pts)+'</td></tr>'}).join('')+'</tbody></table></div><p class="key"><i style="background:#2BB673"></i>Top four<i style="background:#E5484D"></i>Bottom three</p>';
+    if(L.fixtures&&L.fixtures.length) h+='<h3>📅 Coming up</h3><div class="card pop"><ul>'+L.fixtures.map(function(m){return '<li><span class="d">'+esc(m.day||'')+'</span><span class="h">'+esc(m.home)+'</span><span class="s">'+esc(m.time||'v')+'</span><span class="a">'+esc(m.away)+'</span></li>'}).join('')+'</ul></div>';
+    return h+'</section>';
+  }
   function storyHTML(t,i){
     var a=t.articles[i], im=a.image, k=rk(t,i), many=t.articles.length>1;
     var h='<section class="art" id="s-'+(i+1)+'"><header class="shead" '+cs(t)+'><div class="wrap"><div class="row"><span class="stk w"><span aria-hidden="true">'+emo(t)+'</span> '+esc(t.name)+'</span><span>'+(many?'Story '+(i+1)+' of '+t.articles.length+' · ':'')+esc(a.kind||'News')+' · ⏱ '+esc(a.mins||2)+' min read</span></div>'+
       '<h1>'+esc(a.headline)+'</h1><p class="stand">'+esc(a.standfirst)+'</p></div></header><article class="story" '+cs(t)+'>';
     if(im) h+='<figure><div class="pop" style="overflow:hidden;transform:rotate(-.8deg)">'+ph(a,t,true).replace('class="ph','style="aspect-ratio:16/9" class="ph')+'</div><figcaption><span><b>📸</b> '+esc(im.caption||'')+'</span><span>'+esc(im.credit||'')+'</span></figcaption></figure>';
     h+='<div class="copy pop'+(a.body.join('').length>900?' long':'')+'">'+a.body.map(function(p){return '<p class="b">'+esc(p)+'</p>'}).join('')+'</div>'+
-      (a.list?'<section class="steps"><h2><mark>'+esc(a.list.title||'')+'</mark></h2><ol>'+a.list.items.map(function(x,n){return '<li class="pop"><span class="n" aria-hidden="true">'+(n+1)+'</span><div><b>'+esc(x.head)+'</b><p>'+esc(x.text)+'</p></div></li>'}).join('')+'</ol></section>':'')+
+      (a.list?'<section class="steps"><h2><mark>'+esc(a.list.title||'')+'</mark></h2><ol>'+a.list.items.map(function(x,n){return '<li class="pop"><span class="n" aria-hidden="true">'+(n+1)+'</span><div><b>'+esc(x.head)+'</b><p>'+esc(x.text)+'</p></div></li>'}).join('')+'</ol></section>':'')+(a.league?leagueHTML(a.league):'')+
       '<div class="boxes">'+(a.why?'<div class="box why pop"><h4>💡 Why it matters</h4><p>'+esc(a.why)+'</p></div>':'')+
       (a.word?'<div class="box word pop"><h4>🔤 Word to know</h4><p><span class="term">'+esc(a.word.term)+'</span>'+esc(a.word.meaning)+'</p></div>':'')+
       (a.fact?'<div class="box fct pop"><h4>🤯 Did you know?</h4><p>'+esc(a.fact)+'</p></div>':'')+'</div>';

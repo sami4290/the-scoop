@@ -12,6 +12,7 @@ self.addEventListener('fetch',e=>{
     return;
   }
   if(u.origin!==location.origin) return;
+  if(u.searchParams.has('live')) return; // the app's freshness check always asks the live site
   // Page, issue and pictures all come from one saved version, so an issue never mixes with another week's.
   e.respondWith(caches.open(V).then(async c=>{
     const hit=await c.match(r.mode==='navigate'?'./':r,{ignoreSearch:true});

@@ -5,10 +5,31 @@
   function reload(){ if(done) return; done=true; location.reload(); }
   ['pointerdown','keydown'].forEach(function(n){addEventListener(n,function(){touched=true},{passive:true})});
   navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(reg){
-    function check(){ reg.update().catch(function(){}); }
+    function check(){ reg.update().catch(function(){}); fresh(reg); }
     document.addEventListener('visibilitychange',function(){ if(!document.hidden) check(); });
-    addEventListener('online',check); setInterval(check,3600000);
+    addEventListener('online',check); setInterval(check,3600000); fresh(reg);
   }).catch(function(){});
+
+  // Safety net: if this device is still showing an older issue than the live site, and the normal
+  // update has not arrived after a minute, throw away the saved copy and load the live one.
+  var busy=false;
+  function txt(u,o){ return fetch(u,o).then(function(r){ if(!r.ok) throw 0; return r.text(); }); }
+  function reset(reg){
+    Promise.all([reg.unregister(),caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('scoop-')===0&&k!=='scoop-fonts'}).map(function(k){return caches.delete(k)}))})]).then(reload,reload);
+  }
+  function fresh(reg){
+    if(busy||!navigator.onLine) return; busy=true;
+    Promise.all([txt('issue.json'),txt('issue.json?live='+Date.now(),{cache:'no-store'})]).then(function(x){
+      if(x[0]===x[1]){ busy=false; return; }
+      reg.update().catch(function(){});
+      setTimeout(function(){
+        txt('issue.json').then(function(now){
+          if(now===x[1]) return reload();
+          if(document.hidden||!touched) reset(reg); else bar('A fresh Scoop is ready!','Open it',function(){reset(reg)});
+        }).catch(function(){ busy=false; });
+      },60000);
+    }).catch(function(){ busy=false; });
+  }
   navigator.serviceWorker.addEventListener('controllerchange',function(){
     if(!had){ had=true; return; }
     // New issue ready: swap at once if nobody is reading yet, otherwise offer it.
