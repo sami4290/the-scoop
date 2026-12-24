@@ -67,19 +67,66 @@
   function subscribe(){
     return navigator.serviceWorker.ready.then(function(r){return r.pushManager.getSubscription().then(function(s){return s||r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(PUSH_KEY)})})}).then(save);
   }
+  // Asked once only; the reader can switch alerts on or off later from the bottom of any page.
+  var ASKED='scoop-notify-asked', PREF='scoop-notify';
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  if(get(NKEY)) put(ASKED,'1');
+  function unsubscribe(){
+    return navigator.serviceWorker.ready.then(function(r){return r.pushManager.getSubscription()}).then(function(s){
+      if(!s) return;
+      var ep=s.endpoint;
+      return s.unsubscribe().then(function(){return fetch(PUSH_FN,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'unsubscribe',endpoint:ep})}).catch(function(){})});
+    });
+  }
+  function turnOn(){
+    return Notification.requestPermission().then(function(p){
+      if(p!=='granted') throw new Error(p);
+      return subscribe().then(function(){put(PREF,'on')});
+    });
+  }
   var canPush='PushManager' in window&&'Notification' in window&&(!ios||standalone);
-  if(canPush&&Notification.permission==='granted') subscribe().catch(function(){});
-  if(canPush&&Notification.permission==='default') setTimeout(function(){
-    var h=0; try{h=Date.now()-(+localStorage.getItem(NKEY)||0)<7*864e5}catch(e){}
-    if(h||el) return;
-    bar('\ud83d\udd14 Want a ping when a new Scoop is out?','Yes please',function(){
+  if(canPush&&Notification.permission==='granted'&&get(PREF)!=='off') subscribe().catch(function(){});
+  if(canPush&&Notification.permission==='default'&&!get(ASKED)) setTimeout(function(){
+    if(el||get(ASKED)) return;
+    put(ASKED,'1');
+    bar('\ud83d\udd14 Want a ping when a new Scoop is out? You can turn it off any time at the bottom of a page.','Yes please',function(){
       close();
-      Notification.requestPermission().then(function(p){
-        if(p!=='granted') return;
-        subscribe().then(function(){bar('\u2705 Done! We\'ll tell you when the next issue is out.',null,null)}).catch(function(){bar('Sorry, that didn\'t work. Please try again later.',null,null)});
-      });
-    },function(){try{localStorage.setItem(NKEY,Date.now())}catch(e){}});
+      turnOn().then(function(){bar('\u2705 Done! We\'ll tell you when the next issue is out.',null,null);paint()}).catch(function(e){if(e&&e.message!=='denied'&&e.message!=='default') bar('Sorry, that didn\'t work. Please try again later.',null,null);paint()});
+    },function(){put(PREF,'off');paint()});
   },standalone?2500:6000);
+
+  // On/off switch added under each page's footer.
+  function isOn(){return canPush&&Notification.permission==='granted'&&get(PREF)!=='off'}
+  function paint(){
+    if(!canPush) return;
+    var fs=document.querySelectorAll('footer');
+    for(var i=0;i<fs.length;i++){
+      var b=fs[i].querySelector('.scoop-bell');
+      if(!b){
+        b=document.createElement('button'); b.className='scoop-bell'; b.type='button';
+        b.style.cssText='margin-top:10px;background:#fff;color:#14123A;border:3px solid #14123A;border-radius:999px;padding:8px 16px;min-height:44px;font:700 15px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer';
+        b.onclick=toggle; fs[i].appendChild(b);
+      }
+      var t=isOn()?'\ud83d\udd14 New-issue alerts: ON \u00b7 tap to turn off':'\ud83d\udd15 New-issue alerts: OFF \u00b7 tap to turn on';
+      if(b.textContent!==t){b.textContent=t; b.setAttribute('aria-pressed',isOn()?'true':'false')}
+    }
+  }
+  function toggle(){
+    if(isOn()){
+      put(PREF,'off'); paint();
+      unsubscribe().then(function(){bar('\ud83d\udd15 Alerts are off. Turn them back on any time here.',null,null)}).catch(function(){});
+    } else if(Notification.permission==='denied'){
+      bar('Alerts are blocked on this device. A grown-up can allow them for The Scoop in the phone\'s Settings.',null,null);
+    } else {
+      put(ASKED,'1');
+      turnOn().then(function(){paint();bar('\u2705 Alerts are on! We\'ll tell you when the next issue is out.',null,null)}).catch(function(){paint()});
+    }
+  }
+  if(canPush){
+    paint();
+    new MutationObserver(function(){paint()}).observe(document.body,{childList:true,subtree:true});
+  }
 
   if(standalone||hidden()) return;
   addEventListener('beforeinstallprompt',function(e){
