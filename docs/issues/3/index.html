@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Scoop</title>
 <meta name="claude:search" content="The Scoop is a weekly digital news magazine for readers aged 8 and over, covering the UK and the world. It opens on a bold magazine front cover, then a personal home page where favourite topics appear as large photo cards, with quick-fire facts, a weekly debate vote, story reactions, a reading tracker and a quiz. Each topic has its own bright colour. Also known as a kids newspaper, children's news app or junior news magazine.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -427,11 +427,15 @@ footer p{margin:0 0 6px;max-width:75ch}
     return d>0?issue.topics[0].id:'home';
   }
   function turn(d){var x=target(d); if(!x) return; dir=d; location.hash='#'+x}
+  // Last tab: the Back issues shelf. It lives with the app, so outside the app it opens in a new tab.
+  function backTab(){
+    var u='https://sami4290.github.io/the-scoop/issues/', here=location.origin==='https://sami4290.github.io';
+    return '<a href="'+(here?'/the-scoop/issues/':u)+'"'+(here?'':' target="_blank" rel="noopener"')+' style="--c:var(--yellow);--k:var(--ink)">📚 Back issues</a>'}
   function tabs(cur){
     var on=function(k){return cur===k?' aria-current="true"':''};
     return '<nav class="tabs" id="tabs" aria-label="Sections"><a href="#home" style="--c:#fff;--k:var(--ink)"'+on('home')+'>🏠 Contents</a>'+(issue.local?'<a href="#local" style="--c:var(--yellow);--k:var(--ink)"'+on('local')+'>📍 Near Me</a>':'')+issue.topics.map(function(t){
       return '<a href="#'+esc(t.id)+'" '+cs(t)+on(t.id)+'>'+emo(t)+' '+esc(t.name)+'</a>'}).join('')+
-      (issue.games?'<a href="#games" style="--c:var(--pink);--k:#fff"'+on('games')+'>🎮 Games</a>':'')+'<a href="#quiz" style="--c:var(--ink);--k:#fff"'+on('quiz')+'>🏆 Quiz</a></nav>';
+      (issue.games?'<a href="#games" style="--c:var(--pink);--k:#fff"'+on('games')+'>🎮 Games</a>':'')+'<a href="#quiz" style="--c:var(--ink);--k:#fff"'+on('quiz')+'>🏆 Quiz</a>'+backTab()+'</nav>';
   }
   function ph(a,t,alt){
     var im=a&&a.image;
