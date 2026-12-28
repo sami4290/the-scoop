@@ -30,3 +30,8 @@ for f in ['index.html']+files[1:]: h.update(open(out+'/'+f,'rb').read())
 open(out+'/sw.js','w').write(sw.replace('__VERSION__',h.hexdigest()[:12]).replace('__FILES__',json.dumps(files)))
 open(out+'/.nojekyll','w').close()
 print('Built issue',issue.get('issue'),'weekOf',issue.get('weekOf'),'-',len(refs),'pictures, version',h.hexdigest()[:12])
+
+# File this issue on the Back issues shelf (docs/issues/<number>/). Old issues are never removed.
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import archive
+archive.write_static(out); archive.add(src,out)

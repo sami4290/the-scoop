@@ -123,6 +123,20 @@
       turnOn().then(function(){paint();bar('\u2705 Alerts are on! We\'ll tell you when the next issue is out.',null,null)}).catch(function(){paint()});
     }
   }
+  // "Back issues" button under each page's footer.
+  function shelfLinks(){
+    var fs=document.querySelectorAll('footer');
+    for(var i=0;i<fs.length;i++){
+      if(fs[i].querySelector('.scoop-shelf')) continue;
+      var l=document.createElement('a'); l.className='scoop-shelf'; l.href='issues/';
+      l.textContent='\ud83d\udcda Back issues: read old Scoops';
+      l.style.cssText='display:inline-flex;align-items:center;margin:10px 10px 0 0;background:#FFD426;color:#14123A;border:3px solid #14123A;border-radius:999px;padding:8px 16px;min-height:44px;font:700 15px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;text-decoration:none';
+      fs[i].appendChild(l);
+    }
+  }
+  shelfLinks();
+  new MutationObserver(shelfLinks).observe(document.body,{childList:true,subtree:true});
+
   if(canPush){
     paint();
     new MutationObserver(function(){paint()}).observe(document.body,{childList:true,subtree:true});

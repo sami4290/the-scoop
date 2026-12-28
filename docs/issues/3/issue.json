@@ -1,0 +1,2475 @@
+{
+ "issue": 3,
+ "weekOf": "Monday 28 December 2026",
+ "status": "published",
+ "defaultPicks": [
+  "planet",
+  "culture",
+  "books",
+  "feelgood"
+ ],
+ "topics": [
+  {
+   "id": "world",
+   "name": "World",
+   "color": "cobalt",
+   "blurb": "The biggest stories from around the globe",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Ukraine's Christmas pause mostly holds",
+     "standfirst": "The first of three short breaks in the war between Russia and Ukraine has ended. Two more are planned.",
+     "mins": 2,
+     "body": [
+      "Last week we told you about three short pauses planned in the war between Russia and Ukraine. The first one has now happened.",
+      "It began late on 23 December and lasted 48 hours, until late on Christmas Day. Ukraine and many Western countries celebrate Christmas on 25 December.",
+      "News reports say the pause mostly held. Both sides stopped big long-range attacks. But each side accused the other of breaking the truce, with fighting and drone attacks near the front line.",
+      "US President Donald Trump asked for the pause and called it an important step towards peace. Ukraine's President, Volodymyr Zelensky, wants all the pauses joined into one long ceasefire. Russia's government said it had not discussed making the pause longer. The USA has set up a way to check whether the truce is being kept.",
+      "Two more pauses are planned: from 30 December to 1 January, for New Year, and from 5 to 7 January, for Orthodox Christmas. Many people in Ukraine and Russia celebrate Christmas on 7 January.",
+      "There was some good news before the pause, too. In mid-December, the two countries swapped 1,002 prisoners of war each, so some families could be together for Christmas."
+     ],
+     "why": "Even a short pause gives people a rest from fear, and it shows that talking can work.",
+     "word": {
+      "term": "Truce",
+      "meaning": "An agreement to stop fighting for a while."
+     },
+     "fact": "In 1914, during the First World War, soldiers on both sides held an unofficial Christmas truce, and some even played football together.",
+     "sources": [
+      {
+       "name": "Anadolu Agency",
+       "url": "https://aa.com.tr/en/world/russia-ukraine-christmas-ceasefire-expires/4171438"
+      },
+      {
+       "name": "The Express Tribune",
+       "url": "https://tribune.com.pk/story/2647473/ukraine-truce-holds"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+      },
+      {
+       "name": "The Moscow Times",
+       "url": "https://themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609"
+      },
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-24/ukrainians-mark-christmas-eve-as-a-48-hour-ceasefire-with-russia-begins"
+      }
+     ],
+     "image": {
+      "src": "img/world-1.jpg",
+      "alt": "A white candle burning in a frosty window at night, with a paper dove and an evergreen sprig on the sill",
+      "caption": "A candle for peace. Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    },
+    {
+     "kind": "News",
+     "headline": "The Pope's Christmas wish: think of children in war",
+     "standfirst": "In his big Christmas Day message, Pope Leo asked the world to wake up and care.",
+     "mins": 2,
+     "body": [
+      "Every Christmas Day, the Pope gives a special message and blessing from a balcony at St Peter's Basilica in Rome, in Italy. It is called 'Urbi et Orbi'.",
+      "This year, Pope Leo XIV spoke about children who are suffering 'the darkness and cold' in Ukraine, Gaza and Sudan. These are all places hit by war.",
+      "He called for an 'awakening of conscience'. Your conscience is the voice inside you that tells you what is right and wrong. He meant that people everywhere should notice suffering and do something about it.",
+      "He also talked about artificial intelligence, or AI. He warned that, as technology races ahead, people must not put money ahead of human dignity. Dignity means that every person deserves respect.",
+      "At the end, he wished people a happy Christmas in 10 languages, including English, Arabic and Chinese. It was his second Christmas as Pope."
+     ],
+     "why": "The Pope leads more than a billion Catholics, so when he speaks up for children, many people listen.",
+     "word": {
+      "term": "Conscience",
+      "meaning": "The feeling inside you that tells you what is right and wrong."
+     },
+     "fact": "'Urbi et Orbi' is Latin for 'to the city and to the world'.",
+     "sources": [
+      {
+       "name": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/in-christmas-speech-pope-leo-shines-light-on-suffering-of-children-in-war-zones/"
+      },
+      {
+       "name": "ABC7 (Associated Press)",
+       "url": "https://abc7.com/post/pope-leo-christmas-homily-xiv-highlights-challenges-ai-2026-appeal-human-dignity/20195097/"
+      },
+      {
+       "name": "The Vatican",
+       "url": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+      }
+     ],
+     "analysis": "Scoop analysis: the figure of more than a billion Catholics is a widely known estimate, not something stated in this week's reports.",
+     "image": {
+      "src": "img/world-2.jpg",
+      "alt": "St Peter's Basilica in Vatican City, Rome, seen from the square in front, under a blue sky",
+      "caption": "The front of St Peter's Basilica in Rome. The Pope gives his Christmas message from the balcony in the middle.",
+      "credit": "Photo: Alvesgaspar / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+     }
+    },
+    {
+     "kind": "Middle East",
+     "headline": "Iran, Gaza and Lebanon: hard times and people who keep going",
+     "standfirst": "Leaders held talks this week, but ordinary people in the Middle East are still living with blockades, air strikes and rising prices.",
+     "mins": 3,
+     "body": [
+      "On 22 December, US President Donald Trump met Israel's new Prime Minister, Gadi Eisenkot, in Florida. They talked about Iran, Gaza, Syria and Lebanon.",
+      "Iran: the USA and Israel have been at war with Iran since February. The USA is also blocking ships from Iran's ports. This is called a blockade. After the meeting, Mr Trump said there was 'no immediate plan' for a new attack on Iran. Iran's leaders say they will break the blockade. Iran's foreign minister, Abbas Araghchi, said Iranians 'will not kneel'.",
+      "Ordinary Iranians are paying a high price. Official figures show prices in Iran are up by about 80% in a year. A year ago, shopkeepers at Tehran's Grand Bazaar started protests about rising prices, and many people joined them. A rights group says tens of thousands of people have been arrested over their beliefs or for protesting, and a UN team said Iran's government seriously broke people's rights in its crackdown.",
+      "Gaza: there has been a ceasefire since October 2025, but Israeli strikes have continued. Al Jazeera reported that at least three people were killed on Christmas Eve. Israel's army said, in one case, that it had targeted a Hamas fighter.",
+      "On 23 December, the main power generators at Al-Rantisi children's hospital in Gaza City stopped working. Gaza's Health Ministry blamed Israel for not letting in enough fuel and spare parts. The UN children's charity UNICEF brought fuel, and one generator started again. We could not find a reply from Israel about this.",
+      "Mr Eisenkot said Israel still backs Mr Trump's peace plan for Gaza, but will not accept Hamas staying in charge there. The Times of Israel reported that Mr Trump said he would support Israel fighting Hamas again if Hamas does not give up its weapons.",
+      "Lebanon: there is a ceasefire, but Israeli air strikes have carried on. Israel says it is hitting Hezbollah, an armed group. Just before this week, on 18 December, an Israeli drone strike in southern Lebanon killed two people, and the UN agreed that its peacekeepers will leave Lebanon in 2027. Israel's army still holds parts of southern Lebanon. It says it will only pull out when Hezbollah gives up its weapons, which Hezbollah refuses to do.",
+      "Under international law, no country is allowed to invade another, and people have the right to live safely in their own homes. Across the region, people keep standing up for those rights: by protesting peacefully, by telling the world what is happening, and by helping each other, like the doctors and aid workers keeping a children's hospital running."
+     ],
+     "why": "When people in power disagree, it is ordinary families who suffer most, so it matters that the world keeps listening to them.",
+     "word": {
+      "term": "Blockade",
+      "meaning": "When a country uses ships or soldiers to stop goods getting in or out of a place."
+     },
+     "fact": "The Strait of Hormuz, the narrow sea next to Iran, is one of the busiest routes in the world for ships carrying oil.",
+     "sources": [
+      {
+       "name": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+      },
+      {
+       "name": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+      },
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-22/trump-says-he-and-eisenkot-have-no-immediate-plan-for-iran"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+      },
+      {
+       "name": "Khaleej Times (AFP)",
+       "url": "https://www.khaleejtimes.com/world/mena/cost-of-living-crisis-deepens-in-war-hit-iran-year-on-from-protests"
+      },
+      {
+       "name": "Kuwait Times (AFP)",
+       "url": "https://kuwaittimes.com/article/56051/business/cost-of-living-crisis-deepens-in-iran-year-on-from-protests/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+      },
+      {
+       "name": "Middle East Monitor",
+       "url": "https://www.middleeastmonitor.com/20261224-12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit"
+      }
+     ],
+     "analysis": "Scoop analysis: we tell this story from the side of ordinary people and their rights. Where the sides disagree about what happened, we say who says what.",
+     "image": {
+      "src": "img/world-3.jpg",
+      "alt": "A small glowing lantern on a stone windowsill at dawn, beside a clay pot of fresh green wheat shoots and an open notebook, soft warm light, peaceful",
+      "caption": "A lantern and green wheat shoots, signs of hope and new life. Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "uk",
+   "name": "UK",
+   "color": "vermilion",
+   "blurb": "What is happening close to home",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "The plan to replace the House of Lords: what happened next",
+     "standfirst": "The Prime Minister wants an elected Senate instead. Not everyone is happy, including the Palace.",
+     "mins": 2,
+     "body": [
+      "Last week, Prime Minister Andy Burnham set out a plan to replace the House of Lords. The Lords is the part of Parliament that checks new laws. Its members are not elected.",
+      "He wants a smaller, elected chamber called the Senate of the Nations and Regions. The House of Commons would still make the laws. The Senate would check and improve them, as the Lords does now.",
+      "The plan has caused a big argument. The Lords Speaker, Michael Forsyth, warned it could cause gridlock, which means the two parts of Parliament could get stuck and not agree. The Conservatives called it 'constitutional vandalism'.",
+      "Buckingham Palace made a rare comment, asking how the 'strengths' of the House of Lords would be kept safe. Mr Burnham said he would take the Palace's comments seriously.",
+      "Some of Mr Burnham's own Labour Party are unhappy too. And 53 MPs and Lords members wrote to him asking for a national commission, a group that would include ordinary citizens and experts, to help decide what the new chamber should look like."
+     ],
+     "why": "Who makes and checks the laws affects everyone, so it is a big decision for the whole country.",
+     "word": {
+      "term": "Senate",
+      "meaning": "A group of elected people who check and vote on laws. Many countries have one."
+     },
+     "fact": "The House of Lords is around 700 years old, which makes it one of the oldest parts of Parliament.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+      },
+      {
+       "name": "The Irish News",
+       "url": "https://www.irishnews.com/news/uk/burnham-will-take-seriously-palace-comments-on-plan-to-scrap-house-of-lords-LQXCGCOUPNMZHIKW5LYYG5HFSY/"
+      },
+      {
+       "name": "The Irish News",
+       "url": "https://www.irishnews.com/news/uk/lords-abolition-plan-draws-rare-palace-intervention-TDEH5HNMQNOPVDFV2GUMVZYIPI/"
+      },
+      {
+       "name": "PoliticsHome",
+       "url": "https://www.politicshome.com/news/article/mps-urge-andy-burnham-launch-national-commission-lords-reform"
+      },
+      {
+       "name": "The Week",
+       "url": "https://theweek.com/uk/politics/is-burnhams-plan-to-abolish-the-lords-a-lost-cause"
+      }
+     ],
+     "image": {
+      "src": "img/uk-1.jpg",
+      "alt": "The Palace of Westminster and Big Ben seen from Westminster Bridge on a sunny day",
+      "caption": "The Palace of Westminster in London, where the House of Lords and the House of Commons meet.",
+      "credit": "Photo: ThatsTheBoss / Wikimedia Commons, CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg"
+     }
+    },
+    {
+     "kind": "News",
+     "headline": "A record-breaking warm Christmas night",
+     "standfirst": "Forget snow. This Christmas Day was one of the mildest the UK has ever had.",
+     "mins": 2,
+     "body": [
+      "If you went outside on Christmas Day and thought it felt more like spring, you were right.",
+      "The night stayed so warm that a new UK record was set. The temperature at Abergwyngregyn, a village in Gwynedd in North Wales, never dropped below 12.8C. The old record for the warmest Christmas Day low was 12.4C, set in 2023.",
+      "Northern Ireland set its own new record too, with a low of 11.5C at Castle Espie and Killowen in County Down.",
+      "The warmest place in the daytime was Topcliffe in North Yorkshire, at 15.5C. That was just short of the all-time Christmas Day record of 15.6C, set in Devon back in 1920.",
+      "It was also wet and windy in places. Forecasters said the weather would turn colder in time for New Year."
+     ],
+     "why": "Records like these help scientists keep track of how our weather is changing.",
+     "word": {
+      "term": "Mild",
+      "meaning": "Not very cold. Warmer than usual for the time of year."
+     },
+     "fact": "Christmas Day temperatures in the UK have been officially recorded for more than 100 years.",
+     "sources": [
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-25/new-uk-record-minimum-temperature-reached-on-christmas-day"
+      },
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-25/christmas-day-one-of-the-mildest-on-record-forecasters-say"
+      },
+      {
+       "name": "The Irish News",
+       "url": "https://www.irishnews.com/news/uk/christmas-day-one-of-the-mildest-on-record-forecasters-say-5BPTSRTZ6JM4PH2I6CDC5OP7WU/"
+      },
+      {
+       "name": "Met Office blog",
+       "url": "https://www.metoffice.gov.uk/blog/2026/deep-dive-could-christmas-2026-be-the-warmest-on-record"
+      }
+     ],
+     "analysis": "Scoop analysis: scientists say a warming climate makes very mild winter days more likely, but one warm day on its own does not prove anything.",
+     "image": {
+      "src": "img/uk-2.jpg",
+      "alt": "A sunny Welsh village street on Christmas Day with wreaths on the doors and daffodils in a garden, and no snow",
+      "caption": "A mild, green Christmas Day. Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "name": "Money & Business",
+   "color": "emerald",
+   "blurb": "Prices, jobs and how the economy works",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Shoppers count their pennies this Christmas",
+     "standfirst": "Fewer people went to the shops on the busiest Saturday before Christmas, and Boxing Day spending was expected to dip.",
+     "mins": 2,
+     "body": [
+      "The last Saturday before Christmas is often called 'Super Saturday', because it is usually one of the busiest shopping days of the year.",
+      "This year, on 19 December, fewer people visited the shops than last year. One company that counts shoppers, MRI Software, said visits were down by 5%. Another, Sensormatic, said they were down by 6.5%. Retail parks, the big out-of-town shopping areas, did best.",
+      "Before Boxing Day, the money-saving website VoucherCodes predicted that people would spend about £3.73 billion in the Boxing Day sales. That is 2.1% less than last year.",
+      "One reason is that many big shops, such as John Lewis, started their sales online before Christmas. Another is that many families are being careful with money. A survey found people are feeling less confident about the economy and about buying big things."
+     ],
+     "why": "When people spend less, shops earn less, which can affect jobs. But being careful with money is sensible for families.",
+     "word": {
+      "term": "Footfall",
+      "meaning": "The number of people who walk into a shop or shopping area."
+     },
+     "fact": "One popular story says Boxing Day got its name from the 'Christmas boxes' of money or gifts that people used to give to workers and servants on 26 December.",
+     "sources": [
+      {
+       "name": "Retail Gazette",
+       "url": "https://www.retailgazette.co.uk/blog/2026/12/super-saturday-shopper-counts-falls-6-5/"
+      },
+      {
+       "name": "Retail Gazette",
+       "url": "https://www.retailgazette.co.uk/blog/2026/12/retailers-forecast-6-38bn-christmas-sales-boost-in-final-week/"
+      },
+      {
+       "name": "London Loves Business",
+       "url": "https://londonlovesbusiness.com/britains-post-christmas-sales-face-120m-spending-slump-as-households-tighten-belts/"
+      },
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-17/downwards-path-of-consumer-confidence-expected-to-continue-into-2027"
+      }
+     ],
+     "analysis": "Scoop analysis: the Boxing Day number is a forecast made before the day. The real figures were not out when we went to press.",
+     "image": {
+      "src": "img/money-1.jpg",
+      "alt": "Colourful paper shopping bags and a pink piggy bank on a frosty winter high street pavement with twinkling lights",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "moneysmart",
+   "name": "Money Smarts",
+   "color": "amber",
+   "blurb": "One money lesson every week",
+   "articles": [
+    {
+     "kind": "Lesson 3",
+     "headline": "Lesson 3: Make a money plan for 2027",
+     "standfirst": "A budget is just a plan for your money. Splitting it into needs, wants and savings can help you reach a big goal.",
+     "mins": 3,
+     "body": [
+      "In Lesson 1 we saw how rising prices can make pocket money buy less. In Lesson 2 we saw how savings can grow by themselves. Now for the New Year: how do you decide where your money goes in the first place?",
+      "The answer is a budget. That sounds like a grown-up word, but it simply means a plan for your money, made before you spend it.",
+      "A good place to start is sorting things into needs and wants. A need is something you really must have, like food, a home or getting to school. A want is something nice that you could live without, like sweets, a new game or a trip to the cinema.",
+      "Many grown-ups use a simple plan called the 50/30/20 rule. Half of the money they take home goes on needs, 30% goes on wants, and 20% goes into savings or paying back money they owe. It was made popular by the American writers Elizabeth Warren and her daughter Amelia Warren Tyagi in a 2005 book called All Your Worth.",
+      "Banks say the numbers are a guide, not a law. Some months bills are bigger, so the split can change. And the line between a need and a want is not always clear, so it is worth thinking it through.",
+      "Your grown-ups probably pay for most of your needs. So your own plan might be about wants and savings, plus maybe some money to share with others. The key idea is the same: decide first, then spend."
+     ],
+     "analysis": "Scoop analysis: here is a made-up example. Say you get £5 pocket money a week and want a £20 board game. If you save £2 a week and spend £3, you would have the £20 after 10 weeks. Save £1 a week instead and it takes 20 weeks. Writing down your goal and how much you will save each week makes it far easier to stick to.",
+     "list": {
+      "title": "Make your own money plan",
+      "items": [
+       {
+        "head": "1. Pick a goal",
+        "text": "Choose one thing you would like to save for in 2027 and find out what it costs."
+       },
+       {
+        "head": "2. Know what comes in",
+        "text": "Write down how much money you get each week or month, from pocket money, jobs or gifts."
+       },
+       {
+        "head": "3. Sort needs and wants",
+        "text": "List what you usually spend on and mark each one as a need or a want."
+       },
+       {
+        "head": "4. Decide your split",
+        "text": "Choose how much to save and how much to spend before you spend anything. Saving first works best."
+       },
+       {
+        "head": "5. Check in",
+        "text": "Look at your plan once a month. If it is not working, change it. That is allowed!"
+       }
+      ]
+     },
+     "why": "Planning your money means you are in charge of it, instead of wondering where it went.",
+     "word": {
+      "term": "Budget",
+      "meaning": "A plan for how you will spend and save your money."
+     },
+     "fact": "The 50/30/20 rule was made popular by a 2005 book called All Your Worth, written by a mother and daughter.",
+     "sources": [
+      {
+       "name": "Lloyds Bank: the 50/30/20 rule",
+       "url": "https://www.lloydsbank.com/help-guidance/managing-your-money/50-30-20.html"
+      },
+      {
+       "name": "HSBC UK: spending your income",
+       "url": "https://www.hsbc.co.uk/financial-fitness/everyday-budgeting/spending-your-income/"
+      },
+      {
+       "name": "Monzo: how to use the 50/30/20 rule",
+       "url": "https://monzo.com/learn/money-today/50-30-20-budget-rule"
+      },
+      {
+       "name": "Kiplinger: the 50/30/20 budget rule",
+       "url": "https://www.kiplinger.com/personal-finance/how-to-save-money/50-30-20-budget-rule-save-money"
+      }
+     ],
+     "image": {
+      "src": "img/moneysmart-1.jpg",
+      "alt": "Three glass jars labelled only by colour (green, blue, gold) holding coins, with a small notebook and pencil on a wooden desk, bright New Year confetti",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": "Science & Space",
+   "color": "violet",
+   "blurb": "Discoveries on Earth and far beyond it",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Happy 5th birthday, Webb! Has it spotted the very first stars?",
+     "standfirst": "The James Webb Space Telescope was launched on Christmas Day 2021. Now it may have seen some of the oldest stars in the universe.",
+     "mins": 2,
+     "body": [
+      "On Christmas Day, the James Webb Space Telescope turned five. It was launched into space on 25 December 2021. It is the biggest and most powerful space telescope ever built.",
+      "Just before its birthday, NASA shared some exciting news. Scientists using Webb think they may have spotted some of the first stars ever to form, in a faraway galaxy called Hebe.",
+      "The very first stars were made from almost nothing but hydrogen and helium, the simple stuff left over from the Big Bang. Scientists think they were huge. They call them 'Population III' stars.",
+      "The team found two clusters of stars in Hebe that seem to be at least half made up of these ancient stars. Scientists had predicted them for a long time but had never been able to see them.",
+      "Other experts say it is exciting but not certain yet. They want more checks before they say for sure."
+     ],
+     "why": "Finding the first stars would help us understand how the universe, and everything in it, began.",
+     "word": {
+      "term": "Galaxy",
+      "meaning": "A huge group of stars, gas and dust held together by gravity. We live in the Milky Way galaxy."
+     },
+     "fact": "Webb's golden mirror is about 6.5 metres wide, taller than a giraffe, and is made of 18 pieces.",
+     "sources": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+      },
+      {
+       "name": "PetaPixel",
+       "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/"
+      },
+      {
+       "name": "Newsweek",
+       "url": "https://newsweek.com/scientists-may-have-found-giant-stars-from-dawn-of-the-universe-12843784"
+      },
+      {
+       "name": "Scientific American",
+       "url": "https://www.scientificamerican.com/article/at-last-astronomers-may-have-seen-the-universes-first-stars/"
+      }
+     ],
+     "image": {
+      "src": "img/science-1.jpg",
+      "alt": "A model of the James Webb Space Telescope with its gold honeycomb mirror and silver sunshield, on a starry background",
+      "caption": "A NASA model of the James Webb Space Telescope, with its gold mirror and big silver sunshield. The starry background was added by The Scoop.",
+      "credit": "Photo: NASA / Wikimedia Commons, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "teal",
+   "blurb": "Gadgets, apps and the ideas behind them",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Should a toy be able to talk back? Experts say think twice about AI toys",
+     "standfirst": "Some toys now have chatbots inside them. Groups that test toys say families should be careful.",
+     "mins": 2,
+     "body": [
+      "Some new toys have artificial intelligence, or AI, inside. They can chat with children, answer questions and make up stories.",
+      "But just before Christmas, experts warned that these toys may not be a good idea. The group Common Sense Media tested five chatbot toys and did not recommend any of them.",
+      "Its survey also found that fewer parents in the USA planned to buy AI toys this year than last year.",
+      "Another group, PIRG, tests toys every year. It found that some AI toys listen to everything said around them whenever they are switched on. Some others let parents turn the chatbot part off.",
+      "Experts worry about what the toys might say, what they record, and whether children might start treating a toy like a real friend."
+     ],
+     "why": "Your voice and your chats are private. It is worth knowing what a gadget does with them.",
+     "word": {
+      "term": "Chatbot",
+      "meaning": "A computer program that can have a conversation with you in words."
+     },
+     "fact": "One of the first chatbots, called ELIZA, was made in the 1960s.",
+     "sources": [
+      {
+       "name": "OPB (NPR)",
+       "url": "https://opb.org/article/2026/12/23/ai-toys-concerns"
+      },
+      {
+       "name": "PIRG: Trouble in Toyland 2026",
+       "url": "https://pirg.org/education/resources/trouble-in-toyland-2026/"
+      },
+      {
+       "name": "Brookings",
+       "url": "https://www.brookings.edu/articles/why-ai-toys-shouldnt-make-the-list-this-holiday-season/"
+      }
+     ],
+     "image": {
+      "src": "img/tech-1.jpg",
+      "alt": "A cute cartoon robot teddy toy with a small glowing light on its tummy, sitting under a decorated Christmas tree next to wrapped presents",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "magenta",
+   "blurb": "Results, records and the people behind them",
+   "articles": [
+    {
+     "headline": "Manchester City and Brighton close the gap on Arsenal",
+     "kind": "Round-up",
+     "mins": 3,
+     "standfirst": "Your weekly Premier League page: the Boxing Day scores, the full table and the busy week of games ahead.",
+     "body": [
+      "Manchester City won 2–1 at Newcastle on Boxing Day night to move up to 34 points. Brighton thrashed Fulham 4–0 and are just one point behind City. Leaders Arsenal are still on top with 37 points, and they play Crystal Palace tonight (Sunday).",
+      "Aston Villa are on a brilliant run. They beat Chelsea 2–0 last Monday, then beat Leeds 2–0 on Boxing Day, and have now gone 13 league games without losing.",
+      "Liverpool were held to a 1–1 draw at Hull City, Tottenham beat Bournemouth 1–0, and Sunderland won 2–0 at Everton. Ipswich and Brentford drew 0–0.",
+      "Manchester United are still bottom. They play Nottingham Forest today, and Coventry face Chelsea. Then there are ten more games on Tuesday and Wednesday, so the table could look very different by New Year."
+     ],
+     "league": {
+      "title": "Premier League 2026–27",
+      "asOf": "Table after the Boxing Day games on Saturday 26 December 2026. Arsenal, Chelsea, Coventry City, Crystal Palace, Manchester United and Nottingham Forest have played one game fewer, because they play on Sunday 27 December. Kick-off times can still change.",
+      "results": [
+       {
+        "day": "Mon 21",
+        "home": "Chelsea",
+        "hg": 0,
+        "away": "Aston Villa",
+        "ag": 2
+       },
+       {
+        "day": "Sat 26",
+        "home": "Aston Villa",
+        "hg": 2,
+        "away": "Leeds United",
+        "ag": 0
+       },
+       {
+        "day": "Sat 26",
+        "home": "Everton",
+        "hg": 0,
+        "away": "Sunderland",
+        "ag": 2
+       },
+       {
+        "day": "Sat 26",
+        "home": "Fulham",
+        "hg": 0,
+        "away": "Brighton & Hove Albion",
+        "ag": 4
+       },
+       {
+        "day": "Sat 26",
+        "home": "Tottenham Hotspur",
+        "hg": 1,
+        "away": "Bournemouth",
+        "ag": 0
+       },
+       {
+        "day": "Sat 26",
+        "home": "Ipswich Town",
+        "hg": 0,
+        "away": "Brentford",
+        "ag": 0
+       },
+       {
+        "day": "Sat 26",
+        "home": "Hull City",
+        "hg": 1,
+        "away": "Liverpool",
+        "ag": 1
+       },
+       {
+        "day": "Sat 26",
+        "home": "Newcastle United",
+        "hg": 1,
+        "away": "Manchester City",
+        "ag": 2
+       }
+      ],
+      "table": [
+       {
+        "pos": 1,
+        "team": "Arsenal",
+        "p": 16,
+        "w": 11,
+        "d": 4,
+        "l": 1,
+        "gd": 14,
+        "pts": 37
+       },
+       {
+        "pos": 2,
+        "team": "Manchester City",
+        "p": 17,
+        "w": 10,
+        "d": 4,
+        "l": 3,
+        "gd": 12,
+        "pts": 34
+       },
+       {
+        "pos": 3,
+        "team": "Brighton & Hove Albion",
+        "p": 17,
+        "w": 10,
+        "d": 3,
+        "l": 4,
+        "gd": 25,
+        "pts": 33
+       },
+       {
+        "pos": 4,
+        "team": "Liverpool",
+        "p": 17,
+        "w": 8,
+        "d": 6,
+        "l": 3,
+        "gd": 7,
+        "pts": 30
+       },
+       {
+        "pos": 5,
+        "team": "Aston Villa",
+        "p": 17,
+        "w": 7,
+        "d": 7,
+        "l": 3,
+        "gd": 8,
+        "pts": 28
+       },
+       {
+        "pos": 6,
+        "team": "Leeds United",
+        "p": 17,
+        "w": 7,
+        "d": 6,
+        "l": 4,
+        "gd": 8,
+        "pts": 27
+       },
+       {
+        "pos": 7,
+        "team": "Brentford",
+        "p": 17,
+        "w": 6,
+        "d": 8,
+        "l": 3,
+        "gd": 12,
+        "pts": 26
+       },
+       {
+        "pos": 8,
+        "team": "Hull City",
+        "p": 17,
+        "w": 6,
+        "d": 7,
+        "l": 4,
+        "gd": 6,
+        "pts": 25
+       },
+       {
+        "pos": 9,
+        "team": "Newcastle United",
+        "p": 17,
+        "w": 7,
+        "d": 4,
+        "l": 6,
+        "gd": 3,
+        "pts": 25
+       },
+       {
+        "pos": 10,
+        "team": "Chelsea",
+        "p": 16,
+        "w": 7,
+        "d": 2,
+        "l": 7,
+        "gd": 1,
+        "pts": 23
+       },
+       {
+        "pos": 11,
+        "team": "Tottenham Hotspur",
+        "p": 17,
+        "w": 6,
+        "d": 5,
+        "l": 6,
+        "gd": 1,
+        "pts": 23
+       },
+       {
+        "pos": 12,
+        "team": "Bournemouth",
+        "p": 17,
+        "w": 6,
+        "d": 5,
+        "l": 6,
+        "gd": -1,
+        "pts": 23
+       },
+       {
+        "pos": 13,
+        "team": "Nottingham Forest",
+        "p": 16,
+        "w": 4,
+        "d": 6,
+        "l": 6,
+        "gd": -4,
+        "pts": 18
+       },
+       {
+        "pos": 14,
+        "team": "Everton",
+        "p": 17,
+        "w": 4,
+        "d": 6,
+        "l": 7,
+        "gd": -7,
+        "pts": 18
+       },
+       {
+        "pos": 15,
+        "team": "Sunderland",
+        "p": 17,
+        "w": 4,
+        "d": 5,
+        "l": 8,
+        "gd": -9,
+        "pts": 17
+       },
+       {
+        "pos": 16,
+        "team": "Coventry City",
+        "p": 16,
+        "w": 5,
+        "d": 1,
+        "l": 10,
+        "gd": -17,
+        "pts": 16
+       },
+       {
+        "pos": 17,
+        "team": "Fulham",
+        "p": 17,
+        "w": 2,
+        "d": 7,
+        "l": 8,
+        "gd": -12,
+        "pts": 13
+       },
+       {
+        "pos": 18,
+        "team": "Ipswich Town",
+        "p": 17,
+        "w": 3,
+        "d": 4,
+        "l": 10,
+        "gd": -17,
+        "pts": 13
+       },
+       {
+        "pos": 19,
+        "team": "Crystal Palace",
+        "p": 16,
+        "w": 3,
+        "d": 3,
+        "l": 10,
+        "gd": -16,
+        "pts": 12
+       },
+       {
+        "pos": 20,
+        "team": "Manchester United",
+        "p": 16,
+        "w": 2,
+        "d": 5,
+        "l": 9,
+        "gd": -14,
+        "pts": 11
+       }
+      ],
+      "fixtures": [
+       {
+        "day": "Sun 27",
+        "time": "14:00",
+        "home": "Coventry City",
+        "away": "Chelsea"
+       },
+       {
+        "day": "Sun 27",
+        "time": "16:30",
+        "home": "Manchester United",
+        "away": "Nottingham Forest"
+       },
+       {
+        "day": "Sun 27",
+        "time": "19:00",
+        "home": "Crystal Palace",
+        "away": "Arsenal"
+       },
+       {
+        "day": "Tue 29",
+        "time": "19:30",
+        "home": "Hull City",
+        "away": "Leeds United"
+       },
+       {
+        "day": "Tue 29",
+        "time": "19:30",
+        "home": "Tottenham Hotspur",
+        "away": "Brighton & Hove Albion"
+       },
+       {
+        "day": "Tue 29",
+        "time": "20:15",
+        "home": "Everton",
+        "away": "Manchester City"
+       },
+       {
+        "day": "Wed 30",
+        "time": "19:30",
+        "home": "Fulham",
+        "away": "Arsenal"
+       },
+       {
+        "day": "Wed 30",
+        "time": "19:30",
+        "home": "Coventry City",
+        "away": "Brentford"
+       },
+       {
+        "day": "Wed 30",
+        "time": "19:30",
+        "home": "Newcastle United",
+        "away": "Nottingham Forest"
+       },
+       {
+        "day": "Wed 30",
+        "time": "19:30",
+        "home": "Manchester United",
+        "away": "Sunderland"
+       },
+       {
+        "day": "Wed 30",
+        "time": "19:30",
+        "home": "Crystal Palace",
+        "away": "Bournemouth"
+       },
+       {
+        "day": "Wed 30",
+        "time": "20:15",
+        "home": "Aston Villa",
+        "away": "Liverpool"
+       },
+       {
+        "day": "Wed 30",
+        "time": "20:15",
+        "home": "Ipswich Town",
+        "away": "Chelsea"
+       }
+      ]
+     },
+     "fact": "Aston Villa had lost their last four Boxing Day games before beating Leeds this year.",
+     "analysis": "Scoop analysis: we worked out the table ourselves from every result listed on the season's Wikipedia page, and checked the Boxing Day scores against news reports.",
+     "sources": [
+      {
+       "name": "Wikipedia: 2026–27 Premier League",
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
+      },
+      {
+       "name": "ESPN: Liverpool held at Hull",
+       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day"
+      },
+      {
+       "name": "Fish4News: Boxing Day results",
+       "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
+      },
+      {
+       "name": "101 Great Goals: Boxing Day reports",
+       "url": "https://www.101greatgoals.com/match-reports/premier-league-results-today-reports-scores-watch-highlights-fulham-vs-brighton-tottenham-vs-bournemouth-everton-vs-sunderland-and-ipswich-vs-brentford/"
+      },
+      {
+       "name": "Premier League: festive fixtures",
+       "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      }
+     ],
+     "image": {
+      "src": "img/sport-1.jpg",
+      "alt": "A football flying into the net of a goal on a snowy pitch at night, with festive lights around the stadium",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    },
+    {
+     "kind": "News",
+     "headline": "Beau Greaves' amazing comeback at Ally Pally",
+     "standfirst": "Two sets down and nearly out, she won nine legs in a row to make history at the World Darts Championship.",
+     "mins": 2,
+     "body": [
+      "The PDC World Darts Championship is being played at Alexandra Palace, or 'Ally Pally', in London.",
+      "On 20 December, Beau Greaves from Doncaster played Gabriel Clemens from Germany in round two. She lost the first two sets and was close to going out.",
+      "Then she won nine legs in a row to win 3-2. Experts called it one of the greatest comebacks ever seen at the championship.",
+      "It means she is only the second woman ever to reach the third round, matching Fallon Sherrock's run.",
+      "The defending champion, Luke Littler, also won his second-round match 3-0 against Adam Sevada. He plays Scott Williams after Christmas. The final is on Sunday 3 January."
+     ],
+     "why": "Women and men play darts against each other at Ally Pally, and Beau is showing that women can beat the best.",
+     "word": {
+      "term": "Leg",
+      "meaning": "One game in darts. Win enough legs and you win a set; win enough sets and you win the match."
+     },
+     "fact": "In darts, each player starts a leg on 501 and must get to exactly zero, finishing with a double.",
+     "sources": [
+      {
+       "name": "The Irish Times",
+       "url": "https://www.irishtimes.com/sport/2026/12/20/beau-greaves-equals-fallon-sherrock-run-with-stunning-comeback-win-at-ally-pally/"
+      },
+      {
+       "name": "Sporting Life",
+       "url": "https://www.sportinglife.com/darts/news/darts-results-beau-greaves-wins-nine-legs-in-a-row-from-two-sets-down-to-beat-gabriel-clemens-at-the-world-championship/236159"
+      },
+      {
+       "name": "Cyprus Mail",
+       "url": "https://cyprus-mail.com/2026/12/21/greaves-only-second-woman-to-reach-third-round-at-darts-world-champs"
+      },
+      {
+       "name": "Sky Sports",
+       "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title6"
+      }
+     ],
+     "image": {
+      "src": "img/sport-2.jpg",
+      "alt": "A dartboard on a dark stage with three darts in it, a spotlight and confetti",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "planet",
+   "name": "Planet & Animals",
+   "color": "forest",
+   "blurb": "Wildlife, weather and the natural world",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "52,019 puffins! Good news for our seas",
+     "standfirst": "A record number of puffins, an octopus boom and growing seagrass meadows: the Wildlife Trusts look back at the year in UK seas.",
+     "mins": 2,
+     "body": [
+      "Every year, the Wildlife Trusts look back at what has happened in the seas around the UK. This year's review found some real moments of hope.",
+      "On Skomer Island, off the coast of Pembrokeshire in Wales, a record 52,019 puffins were counted nesting.",
+      "In Cornwall, there were unusually large numbers of octopuses for the second year in a row. Fishers, divers and snorkellers all spotted them.",
+      "Seagrass meadows are being replanted from the Humber to Essex. Seagrass is an underwater plant that gives fish a home and helps keep the water clean. In the River Fowey, people checking seagrass even found a lichen running spider, which normally lives in trees!",
+      "In Sussex, sea life is starting to recover five years after a ban on bottom trawling, a kind of fishing that drags heavy nets along the seabed.",
+      "But the review also says our seas still face big problems from warming water, harmful fishing and pollution."
+     ],
+     "why": "When we protect wild places, nature can bounce back, sometimes faster than we expect.",
+     "word": {
+      "term": "Seagrass",
+      "meaning": "A flowering plant that grows underwater in shallow seas, like a meadow under the waves."
+     },
+     "fact": "Puffins can hold more than 10 small fish in their beaks at once, thanks to spiky ridges on their tongue and beak.",
+     "sources": [
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-21/from-puffins-to-seagrass-the-moments-of-hope-amid-challenges-for-uk-seas"
+      },
+      {
+       "name": "The Irish News",
+       "url": "https://www.irishnews.com/news/uk/from-puffins-to-seagrass-the-moments-of-hope-amid-challenges-for-uk-seas-DK7HOY7QJBONJM4EWHAHZLFIXM/"
+      }
+     ],
+     "image": {
+      "src": "img/planet-1.jpg",
+      "alt": "Three puffins on a clifftop of pink flowers, one holding small fish in its beak, with the sea behind",
+      "caption": "Puffins on a clifftop. Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     },
+     "coverLine": "52,019 puffins! A record year for our seas"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health & Body",
+   "color": "sky",
+   "blurb": "Looking after your body and mind",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Flu even reached the royals this Christmas",
+     "standfirst": "Queen Camilla missed the Christmas Day church service because of flu. Doctors say it is not too late to protect yourself.",
+     "mins": 2,
+     "body": [
+      "Every Christmas Day, the royal family walk to church at Sandringham in Norfolk. This year, Queen Camilla stayed at home.",
+      "Buckingham Palace said she was getting better from a seasonal flu virus and that doctors had told her to rest. She had had a flu jab a few months ago but still caught a form of the virus.",
+      "Lots of people have flu this winter. NHS England said that, in the week before its 17 December update, an average of 5,699 people with flu were in hospital in England each day. Its top doctor warned there could be another rise after Christmas.",
+      "Most children can have a flu vaccine as a quick nasal spray up the nose, with no needle. From 1 December, children who missed it at school can get it at some chemists.",
+      "Health experts say the vaccine is still helping to keep people out of hospital this winter, even though the virus has changed a little."
+     ],
+     "why": "Flu spreads fast when families get together. Washing hands, using tissues and resting when ill all help.",
+     "word": {
+      "term": "Vaccine",
+      "meaning": "A medicine that teaches your body how to fight a germ before you catch it."
+     },
+     "fact": "Flu is caused by a virus, so antibiotics, which fight bacteria, do not work against it.",
+     "sources": [
+      {
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-25/queen-to-miss-sandringham-service-as-she-recovers-from-flu-palace-says"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu"
+      },
+      {
+       "name": "The Irish News",
+       "url": "https://www.irishnews.com/news/uk/flu-warning-ahead-of-christmas-gatherings-as-virus-continues-to-circulate-EPDE7EEJQ5M35CIV2KZYDEE4DY/"
+      },
+      {
+       "name": "UKHSA blog",
+       "url": "https://ukhsa.blog.gov.uk/2026/12/10/flu-vaccine-effectiveness-this-winter-what-the-early-figures-show/"
+      },
+      {
+       "name": "GOV.UK",
+       "url": "https://www.gov.uk/government/publications/vaccine-update-issue-375-flu-special-2026/vaccine-update-issue-375-flu-special-2026"
+      }
+     ],
+     "image": {
+      "src": "img/health-1.jpg",
+      "alt": "A cosy sofa with a knitted blanket, a box of tissues and a steaming mug, a rainy winter window behind",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "style",
+   "name": "Style & Beauty",
+   "color": "rose",
+   "blurb": "Trends, looks and what is behind them",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Royalberry: the red-and-purple combo for 2027",
+     "standfirst": "Trend spotters say berry reds and rich purples will be everywhere next year, from nails to clothes.",
+     "mins": 2,
+     "body": [
+      "Every year, the picture website Pinterest looks at what millions of people are searching for and predicts the trends for the year ahead.",
+      "For 2027, one of its big colour picks is 'Royalberry'. It is a bold mix of rich purple and ripe berry red, worn together.",
+      "Fashion writers say the pairing is already turning up in nail designs and clothes. Purple is having a big moment too: the paint company Farrow & Ball says sales of its purple paints went up by 63.5% in 2026.",
+      "Want to try it without buying anything new? Mix red and purple hair bobbles, make a friendship bracelet with berry-coloured threads, or decorate your notebook in the two shades.",
+      "Pinterest also predicts loud tartan checks, which it calls 'Plaidstruck', and getting together to do hobbies with friends, which it calls 'Hobby Hangs'."
+     ],
+     "why": "Trends are fun to play with, and the best style is wearing what makes you feel like you.",
+     "word": {
+      "term": "Trend",
+      "meaning": "Something that lots of people start doing or liking at the same time."
+     },
+     "fact": "In ancient times, purple dye was so rare and costly that it was mostly worn by kings and emperors, which is why it is linked with royalty.",
+     "sources": [
+      {
+       "name": "FashionUnited",
+       "url": "https://fashionunited.uk/news/fashion/pinterest-predicts-2027-from-extradressed-to-plaidstruck-what-fashion-retailers-should-plan-for/2026120891760"
+      },
+      {
+       "name": "The Zoe Report",
+       "url": "https://www.thezoereport.com/fashion/pinterest-2027-trend-predictions"
+      },
+      {
+       "name": "Bustle",
+       "url": "https://www.bustle.com/beauty/red-and-purple-nail-ideas"
+      },
+      {
+       "name": "HGTV",
+       "url": "https://www.hgtv.com/decorating/color/farrow-and-ball-2027-color-trend"
+      }
+     ],
+     "image": {
+      "src": "img/style-1.jpg",
+      "alt": "Flat lay of red and purple ribbons, embroidery threads, beads, hair bobbles and fabric swatches on a white table, bright and cheerful",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "feelgood",
+   "name": "Feel-good",
+   "color": "coral",
+   "blurb": "Kindness, courage and good news",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Carols and bagpipes as Christmas comes back to Bethlehem",
+     "standfirst": "Thousands of people filled Manger Square for Christmas Eve, hoping for better times.",
+     "mins": 2,
+     "body": [
+      "Bethlehem is a city in the West Bank. Christians believe it is where Jesus was born, so Christmas there is very special.",
+      "After years of war in the region, the celebrations had been quiet. But on Christmas Eve, thousands of people gathered in Manger Square, in the middle of the city.",
+      "Hundreds of young scouts marched in a parade in colourful uniforms, playing Christmas carols on bagpipes. The celebrations ended with a midnight service at the Church of the Nativity.",
+      "The news agency AP said this year's celebrations were expected to be bigger than last year's, because the heaviest fighting in the region has calmed down. Only a few foreign visitors came, but people said they felt things were starting to come back.",
+      "The city still faces problems, including attacks by Israeli settlers in the West Bank. But for one night, the square was full of music and hope."
+     ],
+     "why": "Celebrating together helps people feel hopeful, even after very hard times.",
+     "word": {
+      "term": "Pilgrim",
+      "meaning": "Someone who travels to a holy place because of their faith."
+     },
+     "fact": "The Church of the Nativity in Bethlehem is one of the oldest churches in the world still in use. Its first version was built in the 300s.",
+     "sources": [
+      {
+       "name": "PBS NewsHour (AP)",
+       "url": "https://pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+      },
+      {
+       "name": "Al-Monitor",
+       "url": "https://al-monitor.com/originals/2026/12/bethlehem-celebrates-christmas-hopes-post-war-turnaround"
+      },
+      {
+       "name": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/world/mena/bethlehem-christmas-celebrations-peace-years-conflict"
+      }
+     ],
+     "image": {
+      "src": "img/feelgood-1.jpg",
+      "alt": "The old stone walls and bell tower of the Church of the Nativity, beside Manger Square in Bethlehem",
+      "caption": "Manger Square and the Church of the Nativity in Bethlehem.",
+      "credit": "Photo: Neil Ward / Wikimedia Commons, CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "funny",
+   "name": "Funny & Odd",
+   "color": "orange",
+   "blurb": "The strange stories that really happened",
+   "articles": [
+    {
+     "kind": "Funny & Odd",
+     "headline": "Ketchup, sardines and '6-7': the oddest baubles of 2026",
+     "standfirst": "Forget stars and angels. This year, people hung the year's funniest trends on their Christmas trees.",
+     "mins": 1,
+     "body": [
+      "Christmas tree baubles used to be shiny balls, stars and little Santas. Not any more.",
+      "Shops this year sold baubles shaped like the internet's favourite moments of 2026. There were tiny Heinz ketchup bottles, little tins of sardines and even a '6-7' bauble, after the meme that everyone at school seemed to be shouting.",
+      "Other odd decorations included padel rackets, a tub of protein powder and a mouse dressed as the TV presenter Claudia Winkleman, called 'Claudia Winklemouse'.",
+      "Not everyone is a fan. Some people warn that a joke bauble might feel very out of date by next Christmas, and end up in the bin."
+     ],
+     "why": "Decorations can tell the story of a year. In 50 years, a '6-7' bauble might be in a museum!",
+     "word": {
+      "term": "Meme",
+      "meaning": "A joke, picture or phrase that spreads quickly online and gets copied by lots of people."
+     },
+     "fact": "The first glass Christmas baubles are thought to have been made in Lauscha, in Germany, in the 1840s.",
+     "sources": [
+      {
+       "name": "LBC",
+       "url": "https://www.lbc.co.uk/article/baubles-uk-christmas-britain-5Hjdphb_2/"
+      },
+      {
+       "name": "Livingetc",
+       "url": "https://www.livingetc.com/shopping/best-kitsch-christmas-ornaments-of-2026"
+      }
+     ],
+     "analysis": "Scoop analysis: the museum idea is just our joke.",
+     "image": {
+      "src": "img/funny-1.jpg",
+      "alt": "A Christmas tree hung with funny baubles shaped like a ketchup bottle, a sardine tin, a padel racket and a little mouse, warm fairy lights, cartoon style",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Music & Screen",
+   "color": "indigo",
+   "blurb": "Songs, shows, films and games",
+   "articles": [
+    {
+     "kind": "News",
+     "headline": "Last Christmas is Christmas number one, for a record third time",
+     "standfirst": "Wham!'s famous song topped the chart on Christmas Day, exactly 10 years after singer George Michael died.",
+     "mins": 2,
+     "body": [
+      "The UK Christmas number one was announced on Christmas Day on BBC Radio 1. The winner was 'Last Christmas' by Wham!.",
+      "Wham! were George Michael and Andrew Ridgeley. They released the song in 1984. It also won in 2023 and 2024, so they are the first act ever to be Christmas number one three times with the same recording.",
+      "The win came exactly 10 years to the day since George Michael died, on Christmas Day 2016. Andrew Ridgeley said George would have been delighted.",
+      "In second place was 'Step Into Christmas' by Elton John and CMAT, which we told you about last week.",
+      "The Christmas number one album was 'You Seem Pretty Sad for a Girl So in Love' by Olivia Rodrigo."
+     ],
+     "why": "Some songs become part of how families celebrate, and they get passed down from parents to children.",
+     "word": {
+      "term": "Chart",
+      "meaning": "A list of the most popular songs, worked out from sales and streams."
+     },
+     "fact": "This was the 75th official UK Christmas number one.",
+     "sources": [
+      {
+       "name": "Official Charts",
+       "url": "https://officialcharts.com/chart-news/wham-last-christmas-number-1-2026/"
+      },
+      {
+       "name": "PinkNews",
+       "url": "https://www.thepinknews.com/2026/12/25/whams-last-christmas-is-christmas-number-one-10-years-to-the-day-since-george-michael-died/"
+      },
+      {
+       "name": "IBTimes UK",
+       "url": "https://www.ibtimes.co.uk/wham-last-christmas-three-time-uk-christmas-number-one-1840981"
+      }
+     ],
+     "image": {
+      "src": "img/culture-1.jpg",
+      "alt": "A record player spinning a black vinyl record beside a little radio, holly and a present, with snow outside",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "color": "plum",
+   "blurb": "Reviews and what to read next",
+   "articles": [
+    {
+     "kind": "Book review",
+     "headline": "The Night I Borrowed Time: a seventh son, a magic amulet and a family's past",
+     "standfirst": "Iqbal Hussain's first children's novel is on the shortlist for the brand-new Children's Booker Prize.",
+     "mins": 3,
+     "body": [
+      "Eleven-year-old Zubair has six older brothers, known as the Six. That makes him a seventh son, and in this story being a seventh son is very special indeed.",
+      "When Zubair's gran comes to visit from Pakistan, she brings a family heirloom: an amulet. Because he is the seventh son, it gives Zubair the power to travel in time.",
+      "Reviewers say the book is funny, heartbreaking and uplifting all at once. It is about family, love and bravery, and it touches on big subjects such as divorce and the Partition of India, when the country was split in two in 1947.",
+      "Iqbal Hussain has said that many parts of Zubair's life come from his own childhood, including his Pakistani heritage and growing up with lots of older siblings.",
+      "The book was published by Puffin in 2026. In November it was picked as one of the 'Great Eight' on the shortlist for the first Children's Booker Prize, a new award for books for readers aged 8 to 12. The judges called Zubair a most endearing and charming hero."
+     ],
+     "analysis": "Scoop analysis: we have not read this book ourselves. This review is built from what published reviews, the publisher and the prize judges have said. Most readers loved it, though one bookseller found it hard to keep track of all the brothers at first. BookTrust suggests it for ages 9 and up. One review mentions a few grown-up moments, such as characters smoking, so younger readers may want to share it with an adult.",
+     "list": {
+      "title": "Three more to try",
+      "items": [
+       {
+        "head": "Tadpole Summer by Catherine Bruton",
+        "text": "Ages 9+. A girl called Frog's younger brother, Tad, is seriously ill, in a story about brothers and sisters, love, loss and hope. Also on the Children's Booker shortlist."
+       },
+       {
+        "head": "The Worst Thing That Could Possibly Happen by Guy Bass",
+        "text": "Ages 8+, for readers who like a scare. Illustrated spooky stories by Guy Bass with pictures by David Roberts. The only horror book on the Children's Booker shortlist."
+       },
+       {
+        "head": "The Teller of Tall Tales by Liz Hyder",
+        "text": "Ages 11+. A young person meets their grandmother, Oma, for the first time and uncovers her secret, with fairy-tale stories woven through and drawings by Tom de Freston. Some tales are scary, so it suits older readers."
+       }
+      ]
+     },
+     "why": "Stories like this help us understand how our families' pasts shape who we are today.",
+     "word": {
+      "term": "Heirloom",
+      "meaning": "A special object handed down in a family from older people to younger ones."
+     },
+     "fact": "The first Children's Booker Prize winner will be announced on 2 February 2027 and will win £50,000. Some of the judges are children.",
+     "sources": [
+      {
+       "name": "Penguin (Puffin): The Night I Borrowed Time",
+       "url": "https://www.penguin.co.uk/books/468581/the-night-i-borrowed-time-by-hussain-iqbal/9780241742624"
+      },
+      {
+       "name": "BookTrust: The Night I Borrowed Time",
+       "url": "https://www.booktrust.org.uk/book-recommendations/bookfinder/the-night-i-borrowed-time/"
+      },
+      {
+       "name": "Books for Keeps review",
+       "url": "https://booksforkeeps.co.uk/review/the-night-i-borrowed-time/"
+      },
+      {
+       "name": "The Booker Prizes: Children's Booker shortlist",
+       "url": "https://thebookerprizes.com/media-centre/press-releases/childrens-booker-prize-2027-announced"
+      },
+      {
+       "name": "ReadingZone: Tadpole Summer",
+       "url": "https://www.readingzone.com/books/tadpole-summer/"
+      },
+      {
+       "name": "The Booker Prizes: Guy Bass",
+       "url": "https://thebookerprizes.com/the-booker-library/authors/guy-bass"
+      },
+      {
+       "name": "The Booker Prizes: The Teller of Tall Tales",
+       "url": "https://thebookerprizes.com/the-booker-library/books/the-teller-of-tall-tales"
+      }
+     ],
+     "image": {
+      "src": "img/books-1.jpg",
+      "alt": "A glowing patterned amulet on a cord resting on an open book, with swirling clock hands and stars rising from the pages, warm night-time colours",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "philosophy",
+   "name": "Big Questions",
+   "color": "lilac",
+   "blurb": "Philosophy: puzzles with no easy answer",
+   "articles": [
+    {
+     "kind": "Big Questions",
+     "headline": "Would you plug into a machine that makes you happy forever?",
+     "standfirst": "A famous puzzle called the experience machine asks whether feeling happy is all that matters.",
+     "mins": 3,
+     "body": [
+      "Imagine a machine that could give you any experience you wanted. Scoring the winning goal in a cup final. Writing a brilliant book. Having lots of friends who love you.",
+      "Here is the catch. None of it would be real. You would be floating in a tank with wires attached, but it would feel completely real to you, and you would not know you were plugged in.",
+      "This thought experiment was invented by an American philosopher called Robert Nozick, in a book from 1974. In his first version, you plugged in for two years. Later he wrote a version where you plug in for life.",
+      "Some people think the only thing that really matters is feeling good. If that were true, Nozick said, everyone should jump into the machine. But most people say no. So maybe other things matter too.",
+      "Nozick gave three reasons. We want to actually do things, not just feel as if we did them. We want to be a certain kind of person, such as brave or kind. And we want to be in touch with what is real.",
+      "Not everyone agrees. Some thinkers say people refuse just because they like things the way they are, and would answer differently if they were already inside the machine and asked whether to leave."
+     ],
+     "analysis": "Scoop analysis: this puzzle fits New Year resolutions well. Learning to play an instrument or getting better at a sport can be hard and frustrating. The machine could skip straight to the happy feeling. Many people would still choose the real, wobbly version, because doing it yourself is part of what makes it worth having.",
+     "debate": {
+      "question": "Would you plug into the experience machine?",
+      "yes": "If it feels real and makes you happy, what is the difference? Real life has lots of sad and boring bits you could skip.",
+      "no": "The friends and wins would not be real. I would rather do things myself, even if it is harder, and know they actually happened."
+     },
+     "why": "Asking what really makes a good life helps us choose what to spend our time on.",
+     "word": {
+      "term": "Thought experiment",
+      "meaning": "An imaginary situation that helps us think through a big idea."
+     },
+     "fact": "In one study using a short version of the puzzle, about 7 in 10 people chose real life over the machine.",
+     "sources": [
+      {
+       "name": "Internet Encyclopedia of Philosophy: The Experience Machine",
+       "url": "https://iep.utm.edu/experience-machine/"
+      },
+      {
+       "name": "Wikipedia: Experience machine",
+       "url": "https://en.wikipedia.org/wiki/Experience_machine"
+      }
+     ],
+     "image": {
+      "src": "img/philosophy-1.jpg",
+      "alt": "A friendly retro-futuristic machine with a big comfy chair, glowing dials and a cosy helmet, surrounded by dreamy bubbles showing a football, a book and stars",
+      "caption": "Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "color": "brick",
+   "blurb": "True stories from the past",
+   "articles": [
+    {
+     "kind": "History",
+     "headline": "New Year's Day 1892: the Irish girl who was first through Ellis Island",
+     "standfirst": "When America opened a new gateway for people arriving from overseas, a teenager from Cork was the very first to walk through.",
+     "mins": 3,
+     "body": [
+      "In the 1800s, millions of people sailed across the Atlantic Ocean to start new lives in the United States. Many arrived in New York.",
+      "On New Year's Day 1892, a new immigration station opened on Ellis Island, a small island in New York Harbour. Every new arrival had to be checked there before entering the country.",
+      "The very first person to be registered was Annie Moore, a teenage girl from County Cork in Ireland. She had sailed from Queenstown, now called Cobh, on a steamship called the Nevada.",
+      "Annie was not alone. She was looking after her two younger brothers, Anthony and Philip, on the long trip. They were going to join their parents, who had already moved to New York.",
+      "A newspaper report at the time said an official gave Annie a $10 gold coin to mark the moment. Nearly 700 people were checked on that first day.",
+      "Ellis Island stayed open until 1954. By then, more than 12 million people had passed through it."
+     ],
+     "analysis": "Scoop analysis: for many years, people mixed up our Annie with a different Annie Moore who lived in Texas. In 2002, a family history expert called Megan Smolenyak showed that the Texas Annie was born in America, so she could not be the girl from Cork. History detectives sometimes have to correct the record.",
+     "why": "Annie's story reminds us that families have always moved around the world looking for a safe home and a better life.",
+     "word": {
+      "term": "Immigrant",
+      "meaning": "Someone who moves to live in a new country."
+     },
+     "fact": "There are statues of Annie and her brothers both at Cobh in Ireland, where they set off, and at Ellis Island, where they arrived.",
+     "sources": [
+      {
+       "name": "National Park Service: This month in history, January",
+       "url": "https://home.nps.gov/elis/learn/historyculture/this-month-in-history-january.htm"
+      },
+      {
+       "name": "The Irish Times",
+       "url": "https://www.irishtimes.com/life-and-style/abroad/the-cork-girl-who-was-first-through-ellis-island-s-gates-1.2958208"
+      },
+      {
+       "name": "HISTORY: Remembering Annie Moore",
+       "url": "https://www.history.com/articles/remembering-annie-moore-ellis-islands-first-immigrant"
+      }
+     ],
+     "image": {
+      "src": "img/history-1.jpg",
+      "alt": "An aerial photo of Ellis Island, with its red-roofed buildings and trees surrounded by water",
+      "caption": "Ellis Island in New York Harbor today, seen from the air. The big main building is where Annie Moore arrived in 1892.",
+      "credit": "Photo: Carol M. Highsmith / Wikimedia Commons, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellis_Island,_Jersey_City,_New_Jersey_LCCN2011635626_-_cropped_balance.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "onthisday",
+   "name": "On This Day",
+   "color": "aqua",
+   "blurb": "Odd and amazing things that happened this week",
+   "articles": [
+    {
+     "kind": "On This Day",
+     "headline": "A dinner in a dinosaur, a new world in space and the birth of the movies",
+     "standfirst": "Seven surprising things that happened on the days of this coming week.",
+     "mins": 3,
+     "body": [
+      "Every day of the year has its own stories. Here is one for each day from Monday to Sunday this week."
+     ],
+     "list": {
+      "title": "Seven days, seven stories",
+      "items": [
+       {
+        "head": "Monday 28 December 1895: the movies are born",
+        "text": "In 1895, the Lumière brothers showed ten short films to a paying audience in the basement of the Grand Café in Paris. Tickets cost one franc. Many people think of it as the birth of cinema."
+       },
+       {
+        "head": "Tuesday 29 December 1959: plenty of room at the bottom",
+        "text": "In 1959, the scientist Richard Feynman gave a famous talk in California imagining machines and writing so tiny you could not see them. It is often described as the start of the idea of nanotechnology, the science of super-small things."
+       },
+       {
+        "head": "Wednesday 30 December 1927: Asia's first underground railway",
+        "text": "In 1927, the first stretch of what is now Tokyo's Ginza Line opened in Japan, between Ueno and Asakusa. It was only about 2.2 kilometres long, and it was the first underground railway in Asia."
+       },
+       {
+        "head": "Thursday 31 December 1853: a New Year's Eve dinner inside a dinosaur",
+        "text": "In 1853, the sculptor Benjamin Waterhouse Hawkins held a dinner party for about 20 guests inside the mould of a giant Iguanodon model at Crystal Palace in London. It was a clever way to get people excited about the dinosaur statues, which you can still visit today."
+       },
+       {
+        "head": "Friday 1 January 1801: a new world spotted in space",
+        "text": "In 1801, the astronomer Giuseppe Piazzi, in Palermo in Italy, noticed a faint dot that moved between the stars. It was Ceres, the first object ever found in what we now call the asteroid belt."
+       },
+       {
+        "head": "Saturday 2 January 1959: off to the Moon",
+        "text": "In 1959, the Soviet Union launched Luna 1. It was meant to hit the Moon but missed, flying past about 6,000 kilometres away. It became the first spacecraft to escape Earth's pull and go into orbit around the Sun."
+       },
+       {
+        "head": "Sunday 3 January 1892: the author of The Hobbit is born",
+        "text": "In 1892, J R R Tolkien was born in Bloemfontein, in what is now South Africa. He grew up in England and went on to write The Hobbit and The Lord of the Rings."
+       }
+      ]
+     },
+     "why": "Small moments, like a short film or a faint dot in the sky, can change how we see the world.",
+     "word": {
+      "term": "Asteroid",
+      "meaning": "A rocky object that travels around the Sun but is much smaller than a planet."
+     },
+     "fact": "At the time, Luna 1 was not called Luna 1. It was known as the First Cosmic Rocket and only got its new name later.",
+     "sources": [
+      {
+       "name": "HISTORY: First commercial movie screened",
+       "url": "https://www.history.com/this-day-in-history/december-28/first-commercial-movie-screened"
+      },
+      {
+       "name": "National Geographic: the Lumière brothers",
+       "url": "https://www.nationalgeographic.com/history/history-magazine/article/creation-of-the-motion-picture-lumiere-brothers"
+      },
+      {
+       "name": "Caltech: There's Plenty of Room at the Bottom",
+       "url": "https://calteches.library.caltech.edu/1976/"
+      },
+      {
+       "name": "Tokyo Metro: company history",
+       "url": "https://www.tokyometro.jp/lang_en/corporate/profile/history/index.html"
+      },
+      {
+       "name": "Earth magazine: Dinner in a dinosaur",
+       "url": "https://www.earthmagazine.org/article/benchmarks-december-31-1853-dinner-dinosaur/"
+      },
+      {
+       "name": "Londonist: the Victorian dinner inside a dinosaur",
+       "url": "https://londonist.com/london/history/five-dishes-served-at-the-victorian-dinner-party-inside-a-dinosaur"
+      },
+      {
+       "name": "Linda Hall Library: Giuseppe Piazzi",
+       "url": "https://www.lindahall.org/about/news/scientist-of-the-day/giuseppe-piazzi/"
+      },
+      {
+       "name": "NASA JPL: Ceres",
+       "url": "https://www.jpl.nasa.gov/news/ceres-keeping-well-guarded-secrets-for-215-years/"
+      },
+      {
+       "name": "Astronomy: Luna 1 launches",
+       "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/today-in-the-history-of-astronomy-the-first-craft-leaves-the-bounds-of-earths-gravity/"
+      },
+      {
+       "name": "South African History Online: Tolkien born",
+       "url": "https://sahistory.org.za/dated-event/jrr-tolkien-born-bloemfontein"
+      }
+     ],
+     "image": {
+      "src": "img/onthisday-1.jpg",
+      "alt": "Seven small pictures in a row: a film projector, an atom, an underground train, a dinner inside a dinosaur statue, a telescope, a spacecraft passing the Moon and an open book",
+      "caption": "One picture for each day this week. Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "experiments",
+   "name": "Experiments",
+   "color": "lime",
+   "blurb": "Science you can try at home",
+   "articles": [
+    {
+     "kind": "Experiment",
+     "headline": "Make a rainbow with walking water",
+     "standfirst": "Watch coloured water climb up paper towels and fill empty glasses all by itself.",
+     "mins": 3,
+     "body": [
+      "Can water walk? It can if you give it a paper towel to climb. This experiment is slow but magical, so set it up and come back to check on it.",
+      "Why does it happen? Paper towels are made of tiny fibres with tiny gaps between them. Water likes to stick to the fibres, and it also likes to stick to itself. So it creeps up into the gaps, pulling more water along behind it, even though gravity is pulling it down.",
+      "This is called capillary action. The fibres in paper are made of cellulose, the same material found in wood and plants. Plants use a similar trick to help move water up from their roots.",
+      "When two colours meet in an empty glass, they mix. Red and yellow make orange, yellow and blue make green, and blue and red make purple. That is how you get a rainbow.",
+      "Safety: this experiment is very safe, but food colouring can stain clothes, carpets and tables. Ask an adult before you start, cover the table with newspaper or an old towel, and get an adult to help carry glasses of water. Do not drink the coloured water."
+     ],
+     "list": {
+      "title": "What to do",
+      "items": [
+       {
+        "head": "1. Line up six glasses",
+        "text": "Use clear glasses or plastic cups, in a row or a circle, all touching."
+       },
+       {
+        "head": "2. Add water and colour",
+        "text": "Fill every other glass about three-quarters full of water. Leave the glasses in between empty. Add a few drops of red, yellow and blue food colouring to the full glasses, one colour each."
+       },
+       {
+        "head": "3. Fold your bridges",
+        "text": "Fold six paper towel sheets lengthways into long, thin strips."
+       },
+       {
+        "head": "4. Build the bridges",
+        "text": "Put one end of a strip into a full glass and the other end into the empty glass next to it. Keep going until every glass is joined to the next."
+       },
+       {
+        "head": "5. Wait and watch",
+        "text": "Check after a few minutes to see the colours climbing, then again after an hour. The empty glasses fill slowly. It can take until the next day for the water levels to even out."
+       },
+       {
+        "head": "6. Try a test",
+        "text": "Does a thicker or thinner paper towel work faster? Change one thing and find out."
+       }
+      ]
+     },
+     "why": "Capillary action helps plants drink and is the reason towels and sponges soak up spills.",
+     "word": {
+      "term": "Capillary action",
+      "meaning": "When water moves through tiny gaps, even upwards, by sticking to the sides."
+     },
+     "fact": "Paper is made of cellulose, the same tough material that is found in wood and plants.",
+     "sources": [
+      {
+       "name": "Science Buddies: Walking water",
+       "url": "https://www.sciencebuddies.org/stem-activities/walking-water"
+      },
+      {
+       "name": "Questacon: Walking water activity sheet",
+       "url": "https://www.questacon.edu.au/sites/default/files/assets/discover/questacon-at-home/%5BQLAB%5D%20Walking%20water%203-6.pdf"
+      },
+      {
+       "name": "PBS Parents: Experiment with walking water",
+       "url": "https://www.pbs.org/parents/crafts-and-experiments/experiment-with-walking-water"
+      }
+     ],
+     "image": {
+      "src": "img/experiments-1.jpg",
+      "alt": "Glass jars of red, yellow and blue water joined by paper towel bridges, with the colours mixing in the jars between",
+      "caption": "How your walking water rainbow could look. Picture made with AI, not a real photo.",
+      "credit": "Picture made with AI, not a real photo",
+      "page": "",
+      "ai": true
+     }
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "lead": [
+   "planet",
+   0
+  ],
+  "previews": [
+   [
+    "world",
+    2
+   ],
+   [
+    "sport",
+    0
+   ]
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How long did the first Christmas pause in the war in Ukraine last?",
+   "options": [
+    "12 hours",
+    "24 hours",
+    "48 hours",
+    "One week"
+   ],
+   "answer": 2,
+   "topic": "world"
+  },
+  {
+   "q": "Which three places did Pope Leo mention when he spoke about children suffering in war?",
+   "options": [
+    "Ukraine, Gaza and Sudan",
+    "France, Spain and Italy",
+    "Brazil, Peru and Chile",
+    "Japan, Korea and China"
+   ],
+   "answer": 0,
+   "topic": "world"
+  },
+  {
+   "q": "What is a blockade?",
+   "options": [
+    "A type of ship",
+    "Stopping goods getting in or out of a place",
+    "A peace agreement",
+    "A kind of protest song"
+   ],
+   "answer": 1,
+   "topic": "world"
+  },
+  {
+   "q": "Where was the UK's record warm Christmas night temperature of 12.8C?",
+   "options": [
+    "Devon",
+    "London",
+    "Abergwyngregyn in Gwynedd",
+    "Edinburgh"
+   ],
+   "answer": 2,
+   "topic": "uk"
+  },
+  {
+   "q": "How many puffins were counted nesting on Skomer Island?",
+   "options": [
+    "520",
+    "5,201",
+    "52,019",
+    "1 million"
+   ],
+   "answer": 2,
+   "topic": "planet"
+  },
+  {
+   "q": "How many legs in a row did Beau Greaves win in her comeback?",
+   "options": [
+    "Three",
+    "Five",
+    "Seven",
+    "Nine"
+   ],
+   "answer": 3,
+   "topic": "sport"
+  },
+  {
+   "q": "Which song was the UK Christmas number one?",
+   "options": [
+    "Step Into Christmas",
+    "Last Christmas",
+    "All I Want for Christmas Is You",
+    "Jingle Bells"
+   ],
+   "answer": 1,
+   "topic": "culture"
+  },
+  {
+   "q": "On what date was the James Webb Space Telescope launched?",
+   "options": [
+    "1 January 2020",
+    "25 December 2021",
+    "4 July 2022",
+    "31 October 2023"
+   ],
+   "answer": 1,
+   "topic": "science"
+  }
+ ],
+ "local": {
+  "areas": [
+   {
+    "id": "london",
+    "name": "London",
+    "color": "vermilion",
+    "emoji": "🎡",
+    "towns": [
+     "Central London",
+     "North London",
+     "East London",
+     "South London",
+     "West London"
+    ],
+    "stories": [
+     {
+      "town": "West London",
+      "headline": "Brentford players pack food parcels and visit hospital patients",
+      "body": [
+       "Footballers from Brentford FC have been spreading some Christmas cheer around West London. Mikkel Damsgaard, Yehor Yarmoliuk and Ji-soo Kim went to Hounslow Community Foodbox, which runs from the Rose Community Centre, to help volunteers pack food parcels.",
+       "As well as everyday food and household items, they packed special Christmas parcels with festive food and toys for local families.",
+       "Players also visited West Middlesex University Hospital in Isleworth, handing out Brentford beanie hats, bags and mini footballs, and stopping to chat with patients, families and staff. The club says these Christmas visits are a tradition it repeats every year."
+      ],
+      "sources": [
+       {
+        "name": "Brentford FC",
+        "url": "https://www.brentfordfc.com/en/news/club-news-brentford-christmas-community-visits-2026"
+       }
+      ],
+      "image": {
+       "src": "img/local-london-1.jpg",
+       "alt": "Cheerful illustration of food parcels, a wrapped toy, a striped red-and-white beanie hat and a mini football beside a small Christmas tree",
+       "caption": "Picture made with AI, not a real photo.",
+       "credit": "Picture made with AI, not a real photo",
+       "page": "",
+       "ai": true
+      }
+     }
+    ],
+    "todo": [
+     {
+      "town": "Central London",
+      "head": "Watch the London New Year's Day Parade",
+      "text": "Start 2027 with marching bands, dancers and colourful floats! The London New Year's Day Parade is due to begin at 1pm on Friday 1 January and last until about 4:30pm. Standing along the route is free; grandstand seats cost extra. It gets very busy, so wrap up warm and stay close to your grown-up. Ask a grown-up to check the route and times before you go.",
+      "until": "2027-01-01",
+      "sources": [
+       {
+        "name": "Visit London",
+        "url": "https://www.visitlondon.com/en/things-to-do/london-by-month/january"
+       },
+       {
+        "name": "London Drum",
+        "url": "https://londondrum.com/md/e-p45928.md"
+       }
+      ]
+     }
+    ],
+    "fact": "Every Christmas morning, members of the Serpentine Swimming Club race 100 yards across the freezing Serpentine lake in Hyde Park for the Peter Pan Cup, and no wetsuits are allowed!"
+   },
+   {
+    "id": "herts",
+    "name": "Hertfordshire",
+    "color": "emerald",
+    "emoji": "🦌",
+    "towns": [
+     "St Albans",
+     "Watford",
+     "Stevenage",
+     "Hemel Hempstead",
+     "Welwyn Garden City",
+     "Hatfield",
+     "Hertford",
+     "Bishop's Stortford",
+     "Hitchin",
+     "Letchworth"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "Welwyn Garden City",
+      "head": "Follow the Christmas Lights Trail in Welwyn Garden City",
+      "text": "Welwyn Garden City town centre has a Christmas Lights Trail running every day until Wednesday 6 January 2027. Wander round and spot the festive lights, which are best seen after dark. It is in the town centre, but prices and times are not confirmed, so ask a grown-up to check the details before you go.",
+      "until": "2027-01-06",
+      "sources": [
+       {
+        "name": "Welwyn Hatfield Borough Council",
+        "url": "https://one.welhat.gov.uk/events/event/1124/christmas-lights-trail"
+       }
+      ]
+     }
+    ],
+    "fact": "Strictly Come Dancing is filmed at Elstree Studios in Borehamwood, Hertfordshire."
+   },
+   {
+    "id": "east",
+    "name": "East of England",
+    "color": "sky",
+    "emoji": "🦭",
+    "towns": [
+     "Cambridge",
+     "Peterborough",
+     "Ely",
+     "Norwich",
+     "King's Lynn",
+     "Great Yarmouth",
+     "Ipswich",
+     "Bury St Edmunds",
+     "Lowestoft",
+     "Chelmsford",
+     "Colchester",
+     "Southend-on-Sea",
+     "Basildon",
+     "Harlow",
+     "Luton",
+     "Bedford"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "",
+      "head": "Spy on baby seals with the free Blakeney seal cam",
+      "text": "Winter is pupping season at Blakeney Point in Norfolk, England's biggest grey seal colony. The National Trust runs a free live seal cam online, so you can watch fluffy white pups and their mums from home without disturbing them. Free to watch. Ask a grown-up to help you find the seal cam on the National Trust website.",
+      "until": "",
+      "sources": [
+       {
+        "name": "National Trust",
+        "url": "https://www.nationaltrust.org.uk/services/media/2026/november/seal-cam-promises-free-front-row-seat-as-pupping-season-begins-in-countrys-biggest-grey-seal-colony"
+       },
+       {
+        "name": "National Trust (seal webcam page)",
+        "url": "https://www.nationaltrust.org.uk/visit/norfolk/blakeney-national-nature-reserve/seal-webcam"
+       }
+      ]
+     }
+    ],
+    "fact": "Blakeney Point in Norfolk is home to England's largest grey seal colony. Scientists estimated that almost 9,000 seal pups were born there in 2023."
+   },
+   {
+    "id": "southeast",
+    "name": "South East",
+    "color": "violet",
+    "emoji": "⛵",
+    "towns": [
+     "Brighton and Hove",
+     "Chichester",
+     "Worthing",
+     "Crawley",
+     "Eastbourne",
+     "Hastings",
+     "Canterbury",
+     "Maidstone",
+     "Medway",
+     "Dover",
+     "Ashford",
+     "Tunbridge Wells",
+     "Guildford",
+     "Woking",
+     "Reading",
+     "Slough",
+     "Windsor",
+     "Oxford",
+     "Banbury",
+     "Milton Keynes",
+     "Aylesbury",
+     "High Wycombe",
+     "Southampton",
+     "Portsmouth",
+     "Winchester",
+     "Basingstoke",
+     "Isle of Wight"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "Winchester",
+      "head": "Hunt for mince pies at Winchester City Museum",
+      "text": "Winchester City Museum has a Christmas mince pie trail running until Sunday 3 January 2027. Explore the museum and track down the festive clues. The trail is for ages 3 and up and is included in museum admission (ticket prices not confirmed). Ask a grown-up to check opening days before you go.",
+      "until": "2027-01-03",
+      "sources": [
+       {
+        "name": "Historic Winchester",
+        "url": "https://historicwinchester.co.uk/?p=4511"
+       }
+      ]
+     }
+    ],
+    "fact": "HMS Victory, Admiral Nelson's ship at the Battle of Trafalgar in 1805, sits in Portsmouth Historic Dockyard and is the oldest naval warship in the world that is still in commission."
+   },
+   {
+    "id": "southwest",
+    "name": "South West",
+    "color": "teal",
+    "emoji": "🏄",
+    "towns": [
+     "Bristol",
+     "Bath",
+     "Wells",
+     "Taunton",
+     "Gloucester",
+     "Cheltenham",
+     "Swindon",
+     "Salisbury",
+     "Bournemouth",
+     "Poole",
+     "Weymouth",
+     "Exeter",
+     "Plymouth",
+     "Torquay",
+     "Barnstaple",
+     "Truro",
+     "Falmouth",
+     "Penzance"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "Bath",
+      "head": "Follow a Christmas planet trail where Uranus was discovered",
+      "text": "The Herschel Museum of Astronomy in Bath has a Christmas Planet Trail until Sunday 3 January 2027, open 10am to 5pm. It is in the very house where the astronomer William Herschel lived. Prices not confirmed. Ask a grown-up to check the details before you go.",
+      "until": "2027-01-03",
+      "sources": [
+       {
+        "name": "Visit Bath",
+        "url": "https://www.visitbath.co.uk/whats-on/christmas-family-activity-planet-trail-at-herschel-museum-of-astronomy-p4076403"
+       }
+      ]
+     }
+    ],
+    "fact": "On 13 March 1781, William Herschel spotted the planet Uranus with a homemade telescope from the garden of his house in Bath. It was the first new planet found since ancient times."
+   },
+   {
+    "id": "eastmids",
+    "name": "East Midlands",
+    "color": "amber",
+    "emoji": "🐅",
+    "towns": [
+     "Nottingham",
+     "Mansfield",
+     "Derby",
+     "Chesterfield",
+     "Buxton",
+     "Leicester",
+     "Loughborough",
+     "Lincoln",
+     "Boston",
+     "Grantham",
+     "Northampton",
+     "Kettering",
+     "Corby"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "Nottingham",
+      "head": "Christmas at Nottingham Castle",
+      "text": "Nottingham Castle is holding Christmas events until Sunday 3 January 2027, with market stalls and festive entertainment. Prices not confirmed. Ask a grown-up to check the details and book if needed before you go.",
+      "until": "2027-01-03",
+      "sources": [
+       {
+        "name": "Visit Nottinghamshire",
+        "url": "https://www.visit-nottinghamshire.co.uk/whats-on/christmas/christmas-events"
+       }
+      ]
+     }
+    ],
+    "fact": "Wollaton Hall in Nottingham played Batman's home, Wayne Manor, in the film The Dark Knight Rises, and red and fallow deer roam free in the park around it."
+   },
+   {
+    "id": "westmids",
+    "name": "West Midlands",
+    "color": "brick",
+    "emoji": "🦕",
+    "towns": [
+     "Birmingham",
+     "Coventry",
+     "Wolverhampton",
+     "Solihull",
+     "Dudley",
+     "Walsall",
+     "West Bromwich",
+     "Stoke-on-Trent",
+     "Stafford",
+     "Lichfield",
+     "Worcester",
+     "Hereford",
+     "Shrewsbury",
+     "Telford",
+     "Warwick and Leamington Spa",
+     "Rugby"
+    ],
+    "stories": [
+     {
+      "town": "Birmingham",
+      "headline": "Train guards turn a train into Santa's grotto for young hospital patients",
+      "body": [
+       "Eight children having treatment at Birmingham Children's Hospital got a magical surprise this month: a chance to meet Father Christmas on board a specially decorated West Midlands Railway train.",
+       "The idea came from the train guards themselves, who suggested it and organised it with Birmingham Children's Hospital Charity. The trip took place on 16 December."
+      ],
+      "sources": [
+       {
+        "name": "West Midlands Railway",
+        "url": "https://www.westmidlandsrailway.co.uk/about-us/news-desk/first-stop-north-pole-west-midlands-railway-staff-transform-train-santas-grotto"
+       }
+      ],
+      "image": {
+       "src": "img/local-westmids-1.jpg",
+       "alt": "Illustration of a modern passenger train carriage decorated inside as a cosy Santa's grotto with tinsel, presents and fairy lights",
+       "caption": "Picture made with AI, not a real photo.",
+       "credit": "Picture made with AI, not a real photo",
+       "page": "",
+       "ai": true
+      }
+     }
+    ],
+    "todo": [
+     {
+      "town": "Birmingham",
+      "head": "Fly away to Neverland at Birmingham Museum & Art Gallery",
+      "text": "The Neverland exhibition at Birmingham Museum & Art Gallery runs until Sunday 3 January 2027. It is open Tuesday to Sunday, and every day in the school holidays (but closed on Christmas Day). Prices not confirmed. Ask a grown-up to check the details before you go.",
+      "until": "2027-01-03",
+      "sources": [
+       {
+        "name": "Birmingham Museums",
+        "url": "https://www.birminghammuseums.org.uk/whats-on/category/families"
+       },
+       {
+        "name": "Birmingham Museums (Christmas)",
+        "url": "https://www.birminghammuseums.org.uk/christmas"
+       }
+      ]
+     }
+    ],
+    "fact": "When West Midland Safari Park counted its animals at the start of 2026, keepers tallied more than 1,000 animals from almost 100 species, from elephants and rhinos down to whole colonies of ants."
+   },
+   {
+    "id": "yorkshire",
+    "name": "Yorkshire and the Humber",
+    "color": "cobalt",
+    "emoji": "🏰",
+    "towns": [
+     "Leeds",
+     "Bradford",
+     "Wakefield",
+     "Huddersfield",
+     "Halifax",
+     "Sheffield",
+     "Doncaster",
+     "Rotherham",
+     "Barnsley",
+     "York",
+     "Harrogate",
+     "Ripon",
+     "Scarborough",
+     "Hull",
+     "Grimsby",
+     "Scunthorpe"
+    ],
+    "stories": [
+     {
+      "town": "",
+      "headline": "Beavers are back at Castle Howard after hundreds of years",
+      "body": [
+       "A family of beavers has been released on the Castle Howard estate near Malton in North Yorkshire. The charity Beaver Trust brought a mother beaver and her three young kits, about six months old, from the wild in Scotland. Beavers disappeared from the area long ago, before work on the grand house started in 1699.",
+       "The beavers now live in a huge fenced wetland area called Bog Hall, which is 406 acres. Volunteers spent more than 1,600 hours getting it ready, putting up a fence, building small dams and planting food. Beavers are nature's builders: their dams and pools help make the land wet and boggy again, which is great for other wildlife.",
+       "The estate's owner, Nicholas Howard, called it a 'significant moment'. Visitors to Castle Howard won't be able to see the beavers, so they can settle in peacefully."
+      ],
+      "sources": [
+       {
+        "name": "The Cool Down",
+        "url": "https://www.thecooldown.com/outdoors/beaver-family-release-406-acre-enclosure-england/"
+       },
+       {
+        "name": "Ground News (summarising ITV/BBC reports)",
+        "url": "https://ground.news/article/beaver-release-at-castle-howard-a-significant-moment"
+       },
+       {
+        "name": "Archyde",
+        "url": "https://www.archyde.com/beavers-return-castle-howard-estate-400-year-absence/"
+       }
+      ],
+      "image": {
+       "src": "img/local-yorkshire-1.jpg",
+       "alt": "A mother beaver and three small kits swimming in a winter wetland pond with reeds and a little stick dam, soft morning light",
+       "caption": "Picture made with AI, not a real photo.",
+       "credit": "Picture made with AI, not a real photo",
+       "page": "",
+       "ai": true
+      }
+     }
+    ],
+    "todo": [],
+    "fact": "Sheffield FC, started in 1857, is recognised by FIFA as the oldest football club in the world that still plays today."
+   },
+   {
+    "id": "northwest",
+    "name": "North West",
+    "color": "magenta",
+    "emoji": "🐿️",
+    "towns": [
+     "Manchester",
+     "Salford",
+     "Bolton",
+     "Stockport",
+     "Oldham",
+     "Rochdale",
+     "Wigan",
+     "Liverpool",
+     "Birkenhead",
+     "St Helens",
+     "Southport",
+     "Chester",
+     "Warrington",
+     "Crewe",
+     "Preston",
+     "Blackpool",
+     "Blackburn",
+     "Burnley",
+     "Lancaster",
+     "Carlisle",
+     "Kendal",
+     "Barrow-in-Furness"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "Manchester",
+      "head": "Horrible Science: Cosmic Chaos at the Science and Industry Museum",
+      "text": "Blast off into space with Horrible Science: Cosmic Chaos, a family exhibition at the Science and Industry Museum in Manchester, based on the gruesome, funny Horrible Science books. It runs until Sunday 3 January 2027. It costs extra and you need to book; prices not confirmed.",
+      "until": "2027-01-03",
+      "sources": [
+       {
+        "name": "Creative Tourist",
+        "url": "https://www.creativetourist.com/event/winter-holiday-at-the-science-and-industry-museum/"
+       },
+       {
+        "name": "Family On The Go",
+        "url": "https://www.familyonthego.co.uk/whats-on-in-manchester/science-and-industry-museum-manchester-school-holidays/"
+       }
+      ]
+     }
+    ],
+    "fact": "The Liverpool and Manchester Railway, opened in 1830, was the world's first inter-city railway, with timetabled passenger trains pulled by steam engines."
+   },
+   {
+    "id": "northeast",
+    "name": "North East",
+    "color": "orange",
+    "emoji": "🌉",
+    "towns": [
+     "Newcastle",
+     "Gateshead",
+     "Sunderland",
+     "South Shields",
+     "Durham",
+     "Darlington",
+     "Middlesbrough",
+     "Hartlepool",
+     "Stockton-on-Tees",
+     "Berwick-upon-Tweed"
+    ],
+    "stories": [],
+    "todo": [],
+    "fact": "The Life Science Centre in Newcastle has the largest standalone planetarium in the UK."
+   },
+   {
+    "id": "wales",
+    "name": "Wales",
+    "color": "forest",
+    "emoji": "🐉",
+    "towns": [
+     "Cardiff",
+     "Swansea",
+     "Newport",
+     "Wrexham",
+     "Bangor",
+     "St Asaph",
+     "St Davids",
+     "Barry",
+     "Merthyr Tydfil",
+     "Bridgend",
+     "Llanelli",
+     "Carmarthen",
+     "Aberystwyth",
+     "Llandudno",
+     "Rhyl"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "",
+      "head": "New Year's Day steam trains and vintage buses in the Dee Valley",
+      "text": "On Friday 1 January 2027, the Chester & Wrexham Charity Heritage Bus Running Day joins forces with the Llangollen and Corwen Railway in north-east Wales. The railway is running 'Mince Pie Special' steam trains through the Dee Valley, pulled by the big old Great Western Railway engine No. 3802. Prices not confirmed; check before you go.",
+      "until": "2027-01-01",
+      "sources": [
+       {
+        "name": "Nation.Cymru",
+        "url": "https://nation.cymru/news/vintage-buses-and-steam-trains-to-join-forces-for-special-welsh-new-year-celebration/"
+       }
+      ]
+     }
+    ],
+    "fact": "The village on Anglesey usually called Llanfair PG has a full name 58 characters long, said to be the longest place name in Europe. It was made up in the 1800s to give its railway station the longest name in Britain."
+   },
+   {
+    "id": "scotland",
+    "name": "Scotland",
+    "color": "indigo",
+    "emoji": "🦁",
+    "towns": [
+     "Edinburgh",
+     "Glasgow",
+     "Aberdeen",
+     "Dundee",
+     "Inverness",
+     "Perth",
+     "Stirling",
+     "Dunfermline",
+     "Paisley",
+     "East Kilbride",
+     "Livingston",
+     "Falkirk",
+     "Kirkcaldy",
+     "Ayr",
+     "Kilmarnock",
+     "Dumfries",
+     "Fort William",
+     "Oban",
+     "Stornoway",
+     "Kirkwall",
+     "Lerwick"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "Edinburgh",
+      "head": "Sprogmanay: free New Year's Day family fun",
+      "text": "Start 2027 with Sprogmanay, Edinburgh's Hogmanay party for families, at the National Museum of Scotland on Friday 1 January from 12 noon to 5pm. Expect live music and performances. It's free and you can just drop in.",
+      "until": "2027-01-01",
+      "sources": [
+       {
+        "name": "National Museums Scotland",
+        "url": "https://www.nms.ac.uk/events/sprogmanay"
+       },
+       {
+        "name": "What's On in Edinburgh",
+        "url": "https://www.whatsoninedinburgh.co.uk/event/113058-sprogmanay/"
+       }
+      ]
+     }
+    ],
+    "fact": "Scotland's national animal is the unicorn! You can spot unicorns carved and painted all over the country, from the Palace of Holyroodhouse in Edinburgh to Linlithgow Palace."
+   },
+   {
+    "id": "ni",
+    "name": "Northern Ireland",
+    "color": "lime",
+    "emoji": "🦉",
+    "towns": [
+     "Belfast",
+     "Derry/Londonderry",
+     "Lisburn",
+     "Newry",
+     "Armagh",
+     "Bangor",
+     "Newtownabbey",
+     "Craigavon",
+     "Ballymena",
+     "Coleraine",
+     "Omagh",
+     "Enniskillen"
+    ],
+    "stories": [],
+    "todo": [
+     {
+      "town": "Belfast",
+      "head": "Play and dress up at Discover Fashion, Ulster Museum",
+      "text": "Discover Fashion is a hands-on, play-based family space at the Ulster Museum in Belfast, linked to its Ashes to Fashion exhibition. It's free, best for ages 6 and up, and runs until Sunday 3 January 2027. Check the museum's website for holiday opening times.",
+      "until": "2027-01-03",
+      "sources": [
+       {
+        "name": "Ulster Museum",
+        "url": "https://www.ulstermuseum.org/temporary-exhibition/ashes-fashion"
+       },
+       {
+        "name": "Art Fund",
+        "url": "https://www.artfund.org/explore/exhibitions/2026/02/27/ashes-to-fashion-699c6dfc11c8b"
+       }
+      ]
+     }
+    ],
+    "fact": "The Giant's Causeway on the County Antrim coast is made of about 40,000 stone columns that fit together like a honeycomb. They formed when lava from an ancient volcanic eruption cooled. Legend says the giant Finn McCool built it!"
+   }
+  ]
+ },
+ "games": {
+  "word": {
+   "answer": "ROBOT",
+   "hint": "Tech: a machine that can move and do jobs by itself. Some new toys talk like one."
+  },
+  "sudoku": {
+   "easy": {
+    "n": 4,
+    "bh": 2,
+    "bw": 2,
+    "puzzle": "0010000010042401",
+    "solution": "4213314213242431"
+   },
+   "tricky": {
+    "n": 6,
+    "bh": 2,
+    "bw": 3,
+    "puzzle": "630010504306000000340000200000001532",
+    "solution": "632415514326125643346251253164461532"
+   }
+  },
+  "cross": {
+   "rows": 10,
+   "cols": 9,
+   "words": [
+    {
+     "answer": "BUDGET",
+     "clue": "A plan for your money (Money Smarts Lesson 3)",
+     "r": 2,
+     "c": 1,
+     "d": "a",
+     "n": 3
+    },
+    {
+     "answer": "ARSENAL",
+     "clue": "The team top of the Premier League",
+     "r": 4,
+     "c": 2,
+     "d": "a",
+     "n": 6
+    },
+    {
+     "answer": "IGUANODON",
+     "clue": "Dinosaur model that had a dinner party inside it",
+     "r": 8,
+     "c": 0,
+     "d": "a",
+     "n": 8
+    },
+    {
+     "answer": "WEBB",
+     "clue": "Space telescope that turned five on Christmas Day",
+     "r": 0,
+     "c": 1,
+     "d": "d",
+     "n": 1
+    },
+    {
+     "answer": "CERES",
+     "clue": "A new world spotted in space on 1 January 1801",
+     "r": 1,
+     "c": 5,
+     "d": "d",
+     "n": 2
+    },
+    {
+     "answer": "TOLKIEN",
+     "clue": "Author of The Hobbit, born on 3 January 1892",
+     "r": 2,
+     "c": 8,
+     "d": "d",
+     "n": 4
+    },
+    {
+     "answer": "PUFFIN",
+     "clue": "52,019 of these seabirds nested on Skomer",
+     "r": 4,
+     "c": 0,
+     "d": "d",
+     "n": 5
+    },
+    {
+     "answer": "WHAM",
+     "clue": "Band whose Last Christmas is number one again",
+     "r": 6,
+     "c": 3,
+     "d": "d",
+     "n": 7
+    }
+   ]
+  },
+  "mystery": {
+   "title": "The case of the vanishing party poppers",
+   "intro": "The box of party poppers for midnight has vanished from the attic. Three people were at home on New Year's Eve. Use the clues to work out where each person was and what they were holding. Whoever was in the attic moved the box.",
+   "suspects": [
+    "Priya",
+    "Tom",
+    "Auntie May"
+   ],
+   "cats": [
+    {
+     "id": "place",
+     "label": "Was in the",
+     "options": [
+      "garden",
+      "attic",
+      "kitchen"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Was holding a",
+     "options": [
+      "torch",
+      "scarf",
+      "balloon"
+     ]
+    }
+   ],
+   "clues": [
+    "Auntie May was in the kitchen.",
+    "The person in the garden was holding the scarf.",
+    "Priya was not holding the balloon.",
+    "Tom was not in the attic.",
+    "Auntie May was not holding the torch."
+   ],
+   "question": "Who moved the party poppers?",
+   "reveal": "Priya was in the attic with the torch. She moved the party poppers somewhere safe so nobody could pop them before midnight!",
+   "solution": {
+    "Priya": {
+     "place": "attic",
+     "item": "torch"
+    },
+    "Tom": {
+     "place": "garden",
+     "item": "scarf"
+    },
+    "Auntie May": {
+     "place": "kitchen",
+     "item": "balloon"
+    }
+   },
+   "answer": "Priya"
+  }
+ }
+}

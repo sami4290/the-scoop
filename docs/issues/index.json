@@ -1,0 +1,23 @@
+[
+ {
+  "issue": 3,
+  "weekOf": "Monday 28 December 2026",
+  "headline": "52,019 puffins! Good news for our seas",
+  "topic": "Planet & Animals",
+  "image": "3/img/planet-1.jpg"
+ },
+ {
+  "issue": 2,
+  "weekOf": "Monday 21 December 2026",
+  "headline": "The longest night is here. Then the light comes back",
+  "topic": "Science & Space",
+  "image": "2/img/science-1.jpg"
+ },
+ {
+  "issue": 1,
+  "weekOf": "Monday 14 December 2026",
+  "headline": "A spacecraft has steered itself through deep space",
+  "topic": "Science & Space",
+  "image": "1/img/science-1-alt.jpg"
+ }
+]
