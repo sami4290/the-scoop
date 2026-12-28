@@ -12,13 +12,14 @@ build_site.py calls add() automatically every week.
 import sys, os, json, shutil, re, html as H
 
 def lead_of(d):
-    """Headline, picture and topic of the cover's top story."""
+    """Cover line, picture and topic of the cover's top story."""
     try:
         tid, i = d['cover']['lead']
         t = next(t for t in d['topics'] if t['id'] == tid)
         a = t['articles'][i]
         img = (a.get('image') or {}).get('src', '')
-        return a.get('headline', ''), img, t.get('name', '')
+        # the same words as the issue's cover (it shows coverLine, falling back to the headline)
+        return a.get('coverLine') or a.get('headline', ''), img, t.get('name', '')
     except Exception:
         return '', '', ''
 
