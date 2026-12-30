@@ -66,12 +66,32 @@
   // New-issue notifications: off until the reader taps Yes. Nothing personal is sent.
   var PUSH_FN='https://hoxkqtlnladtcjimuqqd.supabase.co/functions/v1/push', PUSH_KEY='BHJ4V03jlM3DWzPanjWi7x07MnzHuhUs9yhhQ2tXvTGlNtbH_OpFHtg7WLcBqzgdd-zufZabpLssZVvtkVXBOA4', NKEY='scoop-notify-hidden';
   function b64(k){var p='='.repeat((4-k.length%4)%4), r=atob((k+p).replace(/-/g,'+').replace(/_/g,'/')), o=new Uint8Array(r.length); for(var i=0;i<r.length;i++) o[i]=r.charCodeAt(i); return o}
-  function save(s){return fetch(PUSH_FN,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'subscribe',sub:s.toJSON()})})}
+  function save(s){
+    var on=get(REMIND)==='on', h=on?half():0;
+    return fetch(PUSH_FN,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'subscribe',sub:s.toJSON(),remind:on,half:h})}).then(function(r){if(!r.ok) throw new Error('save'); told=h; return r});
+  }
   function subscribe(){
     return navigator.serviceWorker.ready.then(function(r){return r.pushManager.getSubscription().then(function(s){return s||r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(PUSH_KEY)})})}).then(save);
   }
   // Asked once only; the reader can switch alerts on or off later from the bottom of any page.
   var ASKED='scoop-notify-asked', PREF='scoop-notify';
+
+  // Halfway reminders: at 4pm on the three days before the next issue, for readers who haven't read half of this one.
+  // Off until the reader says yes. What they read stays on the device: the server is only told the number of the
+  // latest issue this device got halfway through, so it knows when to stop reminding.
+  var REMIND='scoop-remind', RASKED='scoop-remind-asked', week=null, told=null, telling=false;
+  function half(){
+    if(!week) return +get('scoop-half')||0;
+    var read={}, n=0; try{read=JSON.parse(get('youngtimes.read.v1'))||{}}catch(e){}
+    week.keys.forEach(function(k){if(read[k]) n++});
+    if(n*2>=week.keys.length&&week.n>(+get('scoop-half')||0)) put('scoop-half',week.n);
+    return +get('scoop-half')||0;
+  }
+  function tell(){  // passes on "halfway" the moment it happens, or as soon as the device is back online
+    if(telling||!week||!canPush||!isOn()||get(REMIND)!=='on'||!navigator.onLine||half()===told) return;
+    telling=true; subscribe().catch(function(){}).then(function(){setTimeout(function(){telling=false},5000)});
+  }
+  function setRemind(on){put(REMIND,on?'on':'off'); put(RASKED,'1'); paint(); return subscribe()}
   function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
   function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
   if(get(NKEY)) put(ASKED,'1');
@@ -89,13 +109,26 @@
     });
   }
   var canPush='PushManager' in window&&'Notification' in window&&(!ios||standalone);
-  if(canPush&&Notification.permission==='granted'&&get(PREF)!=='off') subscribe().catch(function(){});
+  // The first report waits for the issue, so a reader who is already past halfway is never saved as "not yet".
+  fetch('issue.json').then(function(r){return r.json()}).then(function(d){
+    var ks=[]; d.topics.forEach(function(t){t.articles.forEach(function(a,i){ks.push(d.issue+':'+t.id+':'+i)})});
+    week={n:d.issue,keys:ks};
+  }).catch(function(){}).then(function(){if(isOn()) subscribe().catch(function(){})});
+  addEventListener('online',tell); document.addEventListener('visibilitychange',tell);
+  // Readers who already have new-issue alerts are asked once about reminders; they were never signed up for them.
+  if(isOn()&&!get(RASKED)) setTimeout(function(){
+    if(el||get(RASKED)||!isOn()) return;
+    put(RASKED,'1');
+    bar('\ud83d\udcda New! Want a reminder on Friday, Saturday and Sunday if you haven\'t read half the issue?','Yes please',function(){
+      close(); setRemind(true).then(function(){bar('\u2705 Done! You can turn reminders off at the bottom of any page.',null,null)}).catch(function(){put(REMIND,'off');paint();bar('Sorry, that didn\'t work. Please try again later.',null,null)});
+    },function(){put(REMIND,'off');paint()});
+  },standalone?2500:6000);
   if(canPush&&Notification.permission==='default'&&!get(ASKED)) setTimeout(function(){
     if(el||get(ASKED)) return;
     put(ASKED,'1');
-    bar('\ud83d\udd14 Want a ping when a new Scoop is out? You can turn it off any time at the bottom of a page.','Yes please',function(){
-      close();
-      turnOn().then(function(){bar('\u2705 Done! We\'ll tell you when the next issue is out.',null,null);paint()}).catch(function(e){if(e&&e.message!=='denied'&&e.message!=='default') bar('Sorry, that didn\'t work. Please try again later.',null,null);paint()});
+    bar('\ud83d\udd14 Want a ping when a new Scoop is out, and a nudge if you\'re not halfway by Friday?','Yes please',function(){
+      close(); put(REMIND,'on'); put(RASKED,'1');
+      turnOn().then(function(){bar('\u2705 Done! You can turn these off any time at the bottom of a page.',null,null);paint()}).catch(function(e){put(REMIND,'off');if(e&&e.message!=='denied'&&e.message!=='default') bar('Sorry, that didn\'t work. Please try again later.',null,null);paint()});
     },function(){put(PREF,'off');paint()});
   },standalone?2500:6000);
 
@@ -113,7 +146,32 @@
       }
       var t=isOn()?'\ud83d\udd14 New-issue alerts: ON \u00b7 tap to turn off':'\ud83d\udd15 New-issue alerts: OFF \u00b7 tap to turn on';
       if(b.textContent!==t){b.textContent=t; b.setAttribute('aria-pressed',isOn()?'true':'false')}
+      // Reminder switch: only shown while alerts are on, because it needs them.
+      var m=fs[i].querySelector('.scoop-remind'), on=get(REMIND)==='on';
+      if(!isOn()){ if(m) m.remove(); }
+      else {
+        if(!m){
+          m=document.createElement('button'); m.className='scoop-remind'; m.type='button';
+          m.style.cssText=b.style.cssText; m.style.marginLeft='0'; m.style.display='block';
+          m.onclick=flipRemind; b.insertAdjacentElement('afterend',m);
+        }
+        t=on?'\ud83d\udcda Reading reminders: ON \u00b7 tap to turn off':'\ud83d\udcda Reading reminders: OFF \u00b7 tap to turn on';
+        if(m.textContent!==t){m.textContent=t; m.setAttribute('aria-pressed',on?'true':'false')}
+      }
+      // Keep the privacy note true while reminders are on.
+      var ps=fs[i].querySelectorAll('p'), note=ps[1];
+      if(note){
+        if(!note.dataset.plain) note.dataset.plain=note.textContent;
+        t=note.dataset.plain+(isOn()&&on?' The one exception: because reading reminders are on, The Scoop is told when this device gets halfway through an issue, but not which stories were read or who read them.':'');
+        if(note.textContent!==t) note.textContent=t;
+      }
     }
+    tell();
+  }
+  function flipRemind(){
+    var on=get(REMIND)!=='on';
+    setRemind(on).then(function(){bar(on?'\u2705 Reminders are on! We\'ll nudge you on Friday, Saturday and Sunday if you haven\'t read half the issue.':'\ud83d\udcda Reminders are off.',null,null)})
+      .catch(function(){put(REMIND,on?'off':'on');paint();bar('Sorry, that didn\'t work. Please try again later.',null,null)});
   }
   function toggle(){
     if(isOn()){
